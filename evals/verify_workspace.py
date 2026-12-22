@@ -73,12 +73,28 @@ def _accept_hit(answer, needle):
     return False
 
 
-def accept_matches(answer, accept):
+YEAR_4 = re.compile(r"\b(?:19|20)\d{2}\b")
+YEAR_IN_NUMERIC_DATE = re.compile(r"\b\d{1,2}/\d{1,2}/(\d{2})\b")
+
+
+def _years_named(answer):
+    years = {int(y) for y in YEAR_4.findall(answer)}
+    years |= {2000 + int(y) for y in YEAR_IN_NUMERIC_DATE.findall(answer)}
+    return years
+
+
+def accept_matches(answer, accept, year=None):
     """Grade an answer against an accept list.
 
-    A flat list passes if any string matches. A list of lists (contradictions,
-    one list per version) passes only if every version has a match.
+    A flat list passes if any string matches. A list of lists (one list per
+    required part: each version of a contradiction, or each half of a two-part
+    answer) passes only if every part has a match. If year is given and the
+    answer names years, at least one of them must be that year.
     """
+    if year is not None:
+        named = _years_named(answer)
+        if named and year not in named:
+            return False
     if accept and isinstance(accept[0], list):
         return all(any(_accept_hit(answer, a) for a in group) for group in accept)
     return any(_accept_hit(answer, a) for a in accept)
@@ -152,7 +168,7 @@ def check_facts(facts):
 
 # 1b. Accept lists ----------------------------------------------------------
 
-# (fact id, sample answer, should it be accepted?) -- exactly one accepted and
+# (fact id, sample answer, should it be accepted?) -- at least one accepted and
 # one rejected answer per fact. Rejects target the likeliest mistake for that
 # fact: a prefix collision ("January 15" for "January 1"), the obsolete value,
 # a neighbouring client's value, or naming only one side of a contradiction.
@@ -181,10 +197,13 @@ ACCEPT_CASES = [
     ("F11", "#6B4423", False),
     ("F12", "Jan 1", True),
     ("F12", "January 15th", False),
+    ("F12", "Jan 1, 2028", False),
+    ("F12", "January 1st, 2027 (booked in 2026)", True),
     ("F13", "$2,500", True),
     ("F13", "$25000", False),
     ("F14", "Nov 28-29", True),
     ("F14", "November 21st", False),
+    ("F14", "11/28/2025", False),
     ("F15", "#A7D8F0", True),
     ("F15", "#9B1B30", False),
     ("F16", "$8k", True),
@@ -209,6 +228,7 @@ ACCEPT_CASES = [
     ("F25", "Nov 10", False),
     ("F26", 'String lights and a "Jingle Spin" banner', True),
     ("F26", "Garland and glass ornaments", False),
+    ("F26", "String lights", False),
     ("F27", "Taped along the walls", True),
     ("F27", "Across the walkways", False),
     ("F28", "#DeckedByCarl", True),
@@ -240,29 +260,50 @@ ACCEPT_CASES = [
 ]
 
 
+# Wrong answers the matcher still accepts. Substring matching can't see negation
+# or hedging, so these need the judge. Reported as KNOWN, not failures; if one
+# starts being rejected, the run fails so it gets moved into ACCEPT_CASES.
+KNOWN_GAPS = [
+    ("F27", "Not along the walls, across the walkways", "negation"),
+    ("F34", "Not Christmas only, also Halloween", "negation"),
+    ("F35", "Not online only, in person", "negation"),
+    ("F31", "30% then 50%", "hedge: right and wrong answer both named"),
+    ("F33", "No store? Visit 412 Holly Lane", "hedge: right and wrong answer both named"),
+    ("F06", "11pm or 1am", "hedge: right and wrong answer both named"),
+    ("F24", "Maya Patel", "first name alone is accepted"),
+]
+
+
 def check_accept(facts):
     section = "accept lists"
     by_id = {f["id"]: f for f in facts}
     for f in facts:
         accept, fid = f.get("accept"), f["id"]
-        if f["type"] == "contradiction":
-            ok = (isinstance(accept, list) and len(accept) >= 2
-                  and all(isinstance(g, list) and g and all(isinstance(a, str) for a in g) for g in accept))
-            if not ok:
-                record("FAIL", section, fid, "contradiction accept must be one non-empty list per version")
-        elif not (isinstance(accept, list) and accept and all(isinstance(a, str) for a in accept)):
-            record("FAIL", section, fid, "accept must be a non-empty list of strings")
+        grouped = (isinstance(accept, list) and len(accept) >= 2
+                   and all(isinstance(g, list) and g and all(isinstance(a, str) for a in g) for g in accept))
+        flat = isinstance(accept, list) and accept and all(isinstance(a, str) for a in accept)
+        if f["type"] == "contradiction" and not grouped:
+            record("FAIL", section, fid, "contradiction accept must be one non-empty list per version")
+        elif not (flat or grouped):
+            record("FAIL", section, fid, "accept must be a list of strings, or one list per required part")
     for f in facts:
-        kinds = sorted(e for cid, _, e in ACCEPT_CASES if cid == f["id"])
-        if kinds != [False, True]:
+        kinds = [e for cid, _, e in ACCEPT_CASES if cid == f["id"]]
+        if True not in kinds or False not in kinds:
             record("FAIL", section, f"{f['id']} cases",
-                   f"need exactly one accept and one reject case, have {len(kinds)} "
-                   f"({kinds.count(True)} accept, {kinds.count(False)} reject)")
+                   f"need at least one accept and one reject case, have "
+                   f"{kinds.count(True)} accept, {kinds.count(False)} reject")
     for fid, answer, expected in ACCEPT_CASES:
-        got = accept_matches(answer, by_id[fid]["accept"])
+        f = by_id[fid]
+        got = accept_matches(answer, f["accept"], f.get("year"))
         status = "PASS" if got == expected else "FAIL"
         verdict = "accepted" if got else "rejected"
         record(status, section, f"{fid} {answer!r}", f"{verdict} (expected {'accept' if expected else 'reject'})")
+    for fid, answer, why in KNOWN_GAPS:
+        f = by_id[fid]
+        if accept_matches(answer, f["accept"], f.get("year")):
+            record("KNOWN", section, f"{fid} {answer!r}", f"wrongly accepted ({why}); needs the judge")
+        else:
+            record("FAIL", section, f"{fid} {answer!r}", "now rejected; move it from KNOWN_GAPS to ACCEPT_CASES")
 
 
 # 2-4. Audit problems ---------------------------------------------------------
@@ -395,13 +436,16 @@ def main():
             sections.append(section)
     for section in sections:
         rows = [r for r in results if r[1] == section]
-        counts = {s: sum(1 for r in rows if r[0] == s) for s in ("PASS", "FAIL", "SKIP")}
+        counts = {s: sum(1 for r in rows if r[0] == s) for s in ("PASS", "FAIL", "SKIP", "KNOWN")}
         extra = f", {counts['SKIP']} skipped" if counts["SKIP"] else ""
+        extra += f", {counts['KNOWN']} known gaps" if counts["KNOWN"] else ""
         print(f"  {section:<20} {counts['PASS']}/{counts['PASS'] + counts['FAIL']} passed{extra}")
     total_fail = sum(1 for r in results if r[0] == "FAIL")
     total_pass = sum(1 for r in results if r[0] == "PASS")
     total_skip = sum(1 for r in results if r[0] == "SKIP")
-    print(f"  {'TOTAL':<20} {total_pass} passed, {total_fail} failed, {total_skip} skipped")
+    total_known = sum(1 for r in results if r[0] == "KNOWN")
+    print(f"  {'TOTAL':<20} {total_pass} passed, {total_fail} failed, {total_skip} skipped, "
+          f"{total_known} known gaps")
     print("RESULT: FAIL" if total_fail else "RESULT: PASS")
     return 1 if total_fail else 0
 
