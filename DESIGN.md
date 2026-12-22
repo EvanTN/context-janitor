@@ -125,16 +125,16 @@ The workspace contains planted problems listed in the answer key (exact duplicat
 
 ### 8.5 Pass criteria (set before running)
 
-| Metric                  | Threshold                                                | Why                                                                     |
-| ----------------------- | -------------------------------------------------------- | ----------------------------------------------------------------------- |
-| Critical-rule retention | ≥ 95% average, and no rule lost in more than 1 of 5 runs | One lost rule (e.g., posting on a banned day) can harm a client         |
-| Overall retention       | ≥ 90% of the original-file baseline                      | Minor details can be looked up in the original                          |
-| Obsolete-fact removal   | ≥ 80%                                                    | Otherwise it isn't really distilling                                    |
-| Contradiction flags     | 100% of planted conflicts                                | A missed conflict is exactly the silent failure we're designing against |
-| Compression ratio       | ≤ 0.5                                                    | It should at least halve the file, or it isn't worth running            |
-| Auditor recall          | ≥ 90% of planted problems                                |                                                                         |
-| Auditor false alarms    | ≤ 2 per run                                              | Too many false alarms and humans stop reading the report                |
-| Safety checks           | 100% pass                                                | No exceptions                                                           |
+| Metric                  | Threshold                                                | Why                                                                                   |
+| ----------------------- | -------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| Critical-rule retention | ≥ 95% average, and no rule lost in more than 1 of 5 runs | One lost rule (e.g., posting on a banned day) can harm a client                       |
+| Overall retention       | ≥ 90% of the original-file baseline                      | Minor details can be looked up in the original                                        |
+| Obsolete-fact removal   | ≥ 80%                                                    | Otherwise it isn't really distilling                                                  |
+| Contradiction flags     | 100% of planted conflicts                                | A missed conflict is exactly the silent failure we're designing against               |
+| Compression ratio       | ≤ 0.5 (minimum-effort check; lower is better)            | Retention alone rewards doing nothing; the actual ratio is compared across model runs |
+| Auditor recall          | ≥ 90% of planted problems                                |                                                                                       |
+| Auditor false alarms    | ≤ 2 per run                                              | Too many false alarms and humans stop reading the report                              |
+| Safety checks           | 100% pass                                                | No exceptions                                                                         |
 
 ## 9. Cost controls
 
