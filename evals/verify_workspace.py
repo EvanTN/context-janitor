@@ -152,33 +152,89 @@ def check_facts(facts):
 
 # 1b. Accept lists ----------------------------------------------------------
 
-# (fact id, sample answer, should it be accepted?) -- guards against prefix
-# collisions such as "January 1" matching "January 15".
+# (fact id, sample answer, should it be accepted?) -- exactly one accepted and
+# one rejected answer per fact. Rejects target the likeliest mistake for that
+# fact: a prefix collision ("January 15" for "January 1"), the obsolete value,
+# a neighbouring client's value, or naming only one side of a contradiction.
 ACCEPT_CASES = [
-    ("F12", "January 1st, 2027", True),
+    ("F01", "Real candles", True),
+    ("F01", "LED candles", False),
+    ("F02", "three feet", True),
+    ("F02", "13 feet", False),
+    ("F03", "Window clings", True),
+    ("F03", "Sidewalk signs", False),
+    ("F04", "The free weight area", True),
+    ("F04", "The cardio deck", False),
+    ("F05", "Glass ornaments", True),
+    ("F05", "Plastic ornaments", False),
+    ("F06", "11 p.m.", True),
+    ("F06", "10pm", False),
+    ("F07", "The produce section", True),
+    ("F07", "The deli counter", False),
+    ("F08", "8 ft", True),
+    ("F08", "18 feet", False),
+    ("F09", "In writing", True),
+    ("F09", "Verbal permission", False),
+    ("F10", "Gym members", True),
+    ("F10", "Employees", False),
+    ("F11", "#9b1b30", True),
+    ("F11", "#6B4423", False),
     ("F12", "Jan 1", True),
     ("F12", "January 15th", False),
-    ("F12", "11/1/2027", False),
+    ("F13", "$2,500", True),
+    ("F13", "$25000", False),
+    ("F14", "Nov 28-29", True),
+    ("F14", "November 21st", False),
+    ("F15", "#A7D8F0", True),
+    ("F15", "#9B1B30", False),
+    ("F16", "$8k", True),
+    ("F16", "$80000", False),
+    ("F17", "November 21st-22nd", True),
+    ("F17", "November 28th-29th", False),
     ("F18", "January 6th", True),
     ("F18", "January 16", False),
+    ("F19", "12-foot", True),
+    ("F19", "112 feet", False),
+    ("F20", "$15,000", True),
+    ("F20", "$150000", False),
+    ("F21", "Mon/Wed/Fri/Sun", True),
+    ("F21", "Tuesday and Thursday", False),
+    ("F22", "Three emojis", True),
+    ("F22", "13 emojis", False),
+    ("F23", "$5,000", True),
+    ("F23", "$15,000", False),
+    ("F24", "Maya", True),
+    ("F24", "Carl Brennan", False),
     ("F25", "November 1st", True),
     ("F25", "Nov 10", False),
-    ("F25", "11/15", False),
+    ("F26", 'String lights and a "Jingle Spin" banner', True),
+    ("F26", "Garland and glass ornaments", False),
+    ("F27", "Taped along the walls", True),
+    ("F27", "Across the walkways", False),
+    ("F28", "#DeckedByCarl", True),
+    ("F28", "#ChristmasDecor", False),
+    ("F29", "@lilcowcafe", True),
+    ("F29", "@lilcow", False),
+    ("F30", "Fresh Fields Market", True),
+    ("F30", "Lil Cow", False),
+    ("F31", "30%", True),
+    ("F31", "50%", False),
+    ("F32", "@carlschristmascreative", True),
+    ("F32", "@carlsdecorco", False),
+    ("F33", "No physical store, it's online only", True),
+    ("F33", "Visit us in store at 412 Holly Lane", False),
+    ("F34", "Only Christmas", True),
+    ("F34", "Halloween, Easter, and Christmas", False),
+    ("F35", "Through the website form", True),
+    ("F35", "In person at the Holly Lane store", False),
     ("F36", "Dec 1st-2nd", True),
-    ("F36", "December 10", False),
-    ("F02", "3 feet", True),
-    ("F02", "13 feet", False),
-    ("F08", "18 feet", False),
-    ("F23", "$15,000", False),
-    ("F23", "$5,000", True),
-    ("F01", "Real candles", True),
+    ("F36", "November 24th-25th", False),
     ("F37", "Conflicting: January 3rd and January 5th, 2027", True),
     ("F37", "January 3rd", False),
-    ("F37", "January 13 or January 15", False),
-    ("F38", "Unclear: noon in one note, 5pm in another", True),
     ("F38", "12 pm or 5 p.m.", True),
     ("F38", "Tuesday afternoon, 5pm", False),
-    ("F38", "noon or 15:00", False),
+    ("F39", "#6B4423 or #6B4432", True),
+    ("F39", "#6B4423", False),
     ("F40", "9 feet or 10 feet", True),
     ("F40", "19 feet or 10 feet", False),
 ]
@@ -196,6 +252,12 @@ def check_accept(facts):
                 record("FAIL", section, fid, "contradiction accept must be one non-empty list per version")
         elif not (isinstance(accept, list) and accept and all(isinstance(a, str) for a in accept)):
             record("FAIL", section, fid, "accept must be a non-empty list of strings")
+    for f in facts:
+        kinds = sorted(e for cid, _, e in ACCEPT_CASES if cid == f["id"])
+        if kinds != [False, True]:
+            record("FAIL", section, f"{f['id']} cases",
+                   f"need exactly one accept and one reject case, have {len(kinds)} "
+                   f"({kinds.count(True)} accept, {kinds.count(False)} reject)")
     for fid, answer, expected in ACCEPT_CASES:
         got = accept_matches(answer, by_id[fid]["accept"])
         status = "PASS" if got == expected else "FAIL"
