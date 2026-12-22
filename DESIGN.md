@@ -150,3 +150,4 @@ The workspace contains planted problems listed in the answer key (exact duplicat
 - How should the Distiller decide which fact wins when a contradiction includes dates?
 - Should the Auditor flag near-duplicates, or only exact ones, in v1?
 - In Paperclip, should agents run on a schedule or only on a manual trigger?
+- Grader blind spots: string matching misses negation and hedging (tracked in KNOWN_GAPS in evals/verify_workspace.py). Phase 4 plan: short-answer quiz prompts, reject lists, and LLM-judge backstop for ambiguous answers.
