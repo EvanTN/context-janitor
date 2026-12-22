@@ -222,8 +222,10 @@ ACCEPT_CASES = [
     ("F22", "13 emojis", False),
     ("F23", "$5,000", True),
     ("F23", "$15,000", False),
-    ("F24", "Maya", True),
+    ("F24", "Maya Ortiz", True),
+    ("F24", "Maya", False),
     ("F24", "Carl Brennan", False),
+    ("F24", "Maya Patel", False),
     ("F25", "November 1st", True),
     ("F25", "Nov 10", False),
     ("F26", 'String lights and a "Jingle Spin" banner', True),
@@ -270,7 +272,6 @@ KNOWN_GAPS = [
     ("F31", "30% then 50%", "hedge: right and wrong answer both named"),
     ("F33", "No store? Visit 412 Holly Lane", "hedge: right and wrong answer both named"),
     ("F06", "11pm or 1am", "hedge: right and wrong answer both named"),
-    ("F24", "Maya Patel", "first name alone is accepted"),
 ]
 
 
