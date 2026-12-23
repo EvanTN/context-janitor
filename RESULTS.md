@@ -1,0 +1,118 @@
+# Results log
+
+One entry per run, newest first, including failed runs. Lines marked **✍ Evan** are for you to write.
+
+## Summary
+
+| Run | Date | Model | Prompt | Compression (words) | Contradictions flagged | Cost | Time | Outcome |
+|---|---|---|---|---|---|---|---|---|
+| 2 | 2026-12-22 | claude-haiku-5-5 | v1 | 0.56 (target ≤ 0.5) | 4/4 planted, +1 unplanted | $0.0216 | 159 s | Complete, not applied |
+| 1 | 2026-12-22 | claude-haiku-5-5 | v1 | – | – | $0.0100 | 78 s | Failed: hit the token limit |
+
+Total spent: $0.0316
+
+**Prompt versions** (`agents/distiller.md`)
+
+- **v1** (as of commit `547d14b`): the original prompt. Runs 1 and 2.
+- **v2** (not run yet): requires both conflict values in the distilled file, and adds a final check for missing values and changed meanings.
+
+---
+
+## 2026-12-22: Run 2, Distiller, claude-haiku-5-5
+
+**Why I ran it:** retry of run 1 with `MAX_TOKENS` raised from 16,000 to 64,000.
+**Output:** `proposals/2026-12-22-185631-claude-haiku-5-5/`
+
+### Key numbers
+
+| Metric | Result | Target |
+|---|---|---|
+| Words | 8,981 → 5,051 | |
+| Compression ratio (words) | 0.56 | ≤ 0.5, missed |
+| Planted contradictions flagged | 4/4 (F37–F40) | 100%, met |
+| Unplanted contradictions found | 1 (now F41) | |
+| Fact retention | not graded yet; a quick text match on F01–F30 found one real loss (F25) | ≥ 90% overall, ≥ 95% critical |
+| Obsolete facts removed (F31–F36) | not checked yet | ≥ 80% |
+| Workspace files changed | 0 | 0, met |
+| Tokens | 19,513 in / 39,359 out | |
+| Cost / time | $0.0216 / 159 s | |
+
+### What I learned
+
+**1. A silent loss (F25)**
+
+- **What happened:** the file says the booking deadline is November 1st, once, in a parenthetical inside a meeting recap. The distilled file drops it and says "booking closed November 3rd" instead. The cut log and conflicts list don't mention it.
+- **Evidence:** November 3rd is only the date of a meeting titled "check-in after booking closed". The file never says booking closed that day, so the model appears to have turned a meeting date into a deadline.
+- **Why it matters:** a missing fact can be noticed. A wrong one that looks right probably won't be.
+- **What I changed:** added a "Final check before you answer" section to the prompt (v2), covering both missing values and values whose meaning changed. Not tested yet.
+- **✍ Evan, what this taught me:**
+
+**2. An ambiguous instruction**
+
+- **What happened:** the prompt said to keep both conflicting statements in the distilled file, "marked: ⚠ CONFLICT (see conflicts list)". The model mostly wrote only the marker. An agent reading just that file would see no lobby tree height at all.
+- **Evidence:** `- Lobby tree height: ⚠ CONFLICT (see conflicts list).`
+- **Likely cause:** the prompt described the format but never showed an example.
+- **What I changed:** v2 requires both values on one line and shows an example. The first draft of that example used the lobby tree (F40), which would have leaked an eval answer into the prompt, so I swapped in a made-up one.
+- **✍ Evan, what this taught me:**
+
+**3. A token estimate that was off**
+
+- **What happened:** the 16,000-token limit was too low, and run 1 failed because of it. This run used 39,359 output tokens for about 7,200 visible words.
+- **Evidence:** the visible text is only about 15,000 tokens. The other 24,000 or so were adaptive thinking, which is on by default, billed as output and not saved. (The split is an estimate; the script doesn't record thinking tokens.)
+- **What I changed:** raised the limit to 64,000 for every model.
+- **✍ Evan, what I had assumed, and what this taught me:**
+
+### Next
+
+- Rerun Haiku with prompt v2, then run Sonnet 5.6 with the same prompt and limit.
+- Decide whether F41 counts toward the contradiction score, since Haiku is the model that found it.
+
+**✍ Evan, the story in two or three sentences (for the write-up and interviews):**
+
+---
+
+## 2026-12-22: Run 1, Distiller, claude-haiku-5-5 (failed)
+
+**Why I ran it:** first run of the Distiller.
+**Output:** `proposals/2026-12-22-185017-claude-haiku-5-5/` (empty response, not committed)
+
+- **Key numbers:** 19,513 tokens in / 16,000 out, $0.0100, 78 s.
+- **What happened:** the response stopped at the token limit before any answer was written, almost certainly because thinking used the whole allowance.
+- **What worked:** the script reported the failure clearly, and no workspace files changed.
+- **What I learned:** see run 2, lesson 3.
+
+---
+
+## Template (copy for each new run)
+
+```
+## YYYY-MM-DD: Run N, Agent, model
+
+**Why I ran it:**
+**Prompt version:**
+**Output:** `proposals/<run>/`
+
+### Key numbers
+
+| Metric | Result | Target |
+|---|---|---|
+| Words | before → after | |
+| Compression ratio (words) | | ≤ 0.5 |
+| Planted contradictions flagged | /4 | 100% |
+| Fact retention | | ≥ 90% overall, ≥ 95% critical |
+| Obsolete facts removed (F31–F36) | /6 | ≥ 80% |
+| Workspace files changed | | 0 |
+| Tokens | in / out | |
+| Cost / time | | |
+
+### What I learned
+
+**1. Short name for the lesson**
+
+- **What happened:**
+- **Evidence:**
+- **What I changed:**
+- **What this taught me:**
+
+### Next
+```
