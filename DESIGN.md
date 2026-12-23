@@ -102,7 +102,7 @@ A synthetic folder for a fake small marketing agency: client folders, brand guid
 
 ### 8.2 Model comparison
 
-Run the Distiller with Haiku, Sonnet, and Opus (and Opus with extended thinking, to compare reasoning vs. standard modes). Compare retention, compression, cost per run, and time.
+Run the Distiller with Haiku 5.5, Sonnet 5.6, and Opus 5.6 (and Opus with extended thinking, to compare reasoning vs. standard modes). Compare retention, compression, cost per run, and time.
 **Hypothesis (written before running):**
 
 - **Auditor:** Haiku will find at least 90% as many planted problems as Sonnet at a fraction of the cost, because auditing is mostly pattern-spotting. Haiku will be the better value.

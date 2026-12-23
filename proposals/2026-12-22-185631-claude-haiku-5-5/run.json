@@ -1,0 +1,12 @@
+{
+  "model": "claude-haiku-5-5",
+  "input_file": "workspace/CLAUDE.md",
+  "input_sha256": "40550c6bbb11b75b47be6aacae7e29ad27cdae191b97f7ef36e166144348786e",
+  "input_tokens": 19513,
+  "output_tokens": 39359,
+  "cost_usd": 0.021631,
+  "duration_seconds": 159.34,
+  "input_words": 8981,
+  "distilled_words": 5051,
+  "compression_ratio": 0.5624
+}
