@@ -74,7 +74,7 @@ Total spent: $0.0316
 ## 2026-12-22: Run 1, Distiller, claude-haiku-5-5 (failed)
 
 **Why I ran it:** first run of the Distiller.
-**Output:** `proposals/2026-12-22-185017-claude-haiku-5-5/` (empty response, not committed)
+**Output:** `proposals/2026-12-22-185017-claude-haiku-5-5/` (empty response)
 
 - **Key numbers:** 19,513 tokens in / 16,000 out, $0.0100, 78 s.
 - **What happened:** the response stopped at the token limit before any answer was written, almost certainly because thinking used the whole allowance.

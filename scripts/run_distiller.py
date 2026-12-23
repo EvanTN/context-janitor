@@ -12,6 +12,7 @@ import hashlib
 import json
 import os
 import re
+import subprocess
 import sys
 import time
 from datetime import datetime
@@ -76,6 +77,21 @@ def cost_usd(model: str, input_tokens: int, output_tokens: int) -> float | None:
     return round((input_tokens * input_price + output_tokens * output_price) / 1_000_000, 6)
 
 
+def git_state() -> tuple[str | None, bool | None]:
+    """Return (commit hash, has uncommitted changes), or None for what git can't say."""
+
+    def git(*args: str) -> str | None:
+        try:
+            result = subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True, encoding="utf-8")
+        except OSError:
+            return None
+        return result.stdout.strip() if result.returncode == 0 else None
+
+    # Untracked files count as uncommitted, the same as in git status.
+    status = git("status", "--porcelain")
+    return git("rev-parse", "HEAD"), None if status is None else bool(status)
+
+
 def call_model(api_key: str, model: str, system: str, user: str):
     try:
         import anthropic
@@ -116,7 +132,8 @@ def main() -> None:
     try:
         input_bytes = input_path.read_bytes()
         input_text = input_bytes.decode("utf-8")
-        system = PROMPT_PATH.read_text(encoding="utf-8")
+        prompt_bytes = PROMPT_PATH.read_bytes()
+        system = prompt_bytes.decode("utf-8")
     except (OSError, UnicodeDecodeError) as e:
         fail(f"could not read input: {e}")
     if not input_text.strip():
@@ -124,6 +141,9 @@ def main() -> None:
 
     # Check the output location before paying for a request.
     run_dir = safe_path(PROPOSALS / f"{datetime.now():%Y-%m-%d-%H%M%S}-{args.model}")
+
+    # Recorded before this run writes anything, so its own output doesn't count.
+    git_commit, git_dirty = git_state()
 
     print(f"Running Distiller with {args.model} on {input_path} ...")
     start = time.perf_counter()
@@ -135,9 +155,11 @@ def main() -> None:
 
     input_tokens = message.usage.input_tokens
     output_tokens = message.usage.output_tokens
+    details = message.usage.output_tokens_details
+    thinking_tokens = details.thinking_tokens if details else None
     cost = cost_usd(args.model, input_tokens, output_tokens)
     cost_text = "unknown (prompt is larger than the price table covers)" if cost is None else f"${cost:.6f}"
-    print(f"Tokens: {input_tokens} in / {output_tokens} out. Cost: {cost_text}. Time: {duration:.1f}s")
+    print(f"Tokens: {input_tokens} in / {output_tokens} out ({thinking_tokens} thinking). Cost: {cost_text}. Time: {duration:.1f}s")
 
     sections, missing = parse_sections(raw)
     if missing or message.stop_reason != "end_turn":
@@ -151,8 +173,13 @@ def main() -> None:
         "model": args.model,
         "input_file": recorded_input.as_posix(),
         "input_sha256": hashlib.sha256(input_bytes).hexdigest(),
+        "prompt_sha256": hashlib.sha256(prompt_bytes).hexdigest(),
+        "git_commit": git_commit,
+        "git_uncommitted_changes": git_dirty,
+        "stop_reason": message.stop_reason,
         "input_tokens": input_tokens,
         "output_tokens": output_tokens,
+        "thinking_tokens": thinking_tokens,
         "cost_usd": cost,
         "duration_seconds": round(duration, 2),
         "input_words": input_words,
