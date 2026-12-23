@@ -28,9 +28,10 @@ Produce a distilled version that is as short as possible while losing nothing an
 
 ## Contradictions
 
-If two statements conflict and the file does not clearly show which one is current, never choose between them.
+If two statements conflict and the file does not clearly show which one is current, never choose between them. In the distilled file, write BOTH values on the same line, followed by the marker. Example:
 
-- Keep both in the distilled file, marked: ⚠ CONFLICT (see conflicts list).
+- Warehouse alarm code change: every 30 days OR every 60 days ⚠ CONFLICT (see conflicts list)
+  Never replace the values with the marker alone. An agent reading only the distilled file must still see every option.
 - Record both in the conflicts list.
 - Values that differ by only a character or digit count as conflicts. Compare carefully.
 - If you are unsure whether something is outdated or a contradiction, treat it as a contradiction.
