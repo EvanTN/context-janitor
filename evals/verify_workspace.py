@@ -259,6 +259,9 @@ ACCEPT_CASES = [
     ("F39", "#6B4423", False),
     ("F40", "9 feet or 10 feet", True),
     ("F40", "19 feet or 10 feet", False),
+    ("F41", "Conflicting: Carl's garage or straight to the store", True),
+    ("F41", "Carl's garage", False),
+    ("F41", "Straight to the store", False),
 ]
 
 
