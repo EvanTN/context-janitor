@@ -108,7 +108,7 @@ Run the Distiller with Haiku 5.5, Sonnet 5.6, and Opus 5.6 (and Opus with extend
 - **Auditor:** Haiku will find at least 90% as many planted problems as Sonnet at a fraction of the cost, because auditing is mostly pattern-spotting. Haiku will be the better value.
 - **Distiller:** Sonnet will clearly beat Haiku on retention, especially on buried facts and contradictions, because deciding what matters requires judgment.
 - **Proposer:** Sonnet will produce fewer pointless or unjustified changes.
-- **Extended thinking:** will improve contradiction detection more than overall retention.
+- **Extended thinking:** Thinking effort is set explicitly on every run and recorded in run.json (the API thinks by default, so leaving it unset would confound the comparison). Main comparison: Haiku 5.5 vs. Sonnet 5.6 at the same effort level. Secondary: Sonnet 5.6 at low vs. high effort on the Distiller (reasoning vs. less reasoning).
 
 ### 8.3 Auditor eval
 
