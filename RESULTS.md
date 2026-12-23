@@ -45,7 +45,7 @@ Total spent: $0.0316
 - **Evidence:** November 3rd is only the date of a meeting titled "check-in after booking closed". The file never says booking closed that day, so the model appears to have turned a meeting date into a deadline.
 - **Why it matters:** a missing fact can be noticed. A wrong one that looks right probably won't be.
 - **What I changed:** added a "Final check before you answer" section to the prompt (v2), covering both missing values and values whose meaning changed. Not tested yet.
-- **Conclusion** AI models can very easly miss information when scanning, and also make mistakes. However, those mistakes can be used to fortify the instructions and strengthen the behavior of the model.
+- **Conclusion** AI models can very easily miss information when scanning, and also make mistakes. However, those mistakes can be used to fortify the instructions and strengthen the behavior of the model.
 
 **2. An ambiguous instruction**
 
@@ -53,14 +53,14 @@ Total spent: $0.0316
 - **Evidence:** `- Lobby tree height: ⚠ CONFLICT (see conflicts list).`
 - **Likely cause:** the prompt described the format but never showed an example.
 - **What I changed:** v2 requires both values on one line and shows an example. The first draft of that example used the lobby tree (F40), which would have leaked an eval answer into the prompt, so I swapped in a made-up one.
-- **Conlcusion** AI models rely on exaclty what you say and instruct for it to do, thus the more specific the intructions the stronger the model will be for whatever task, and it keeps it further in check.
+- **Conclusion** AI models rely on exactly what you say and instruct for it to do, thus the more specific the instructions the stronger the model will be for whatever task, and it keeps it further in check.
 
 **3. A token estimate that was off**
 
 - **What happened:** the 16,000-token limit was too low, and run 1 failed because of it. This run used 39,359 output tokens for about 7,200 visible words.
 - **Evidence:** the visible text is only about 15,000 tokens. The other 24,000 or so were adaptive thinking, which is on by default, billed as output and not saved. (The split is an estimate; the script doesn't record thinking tokens.)
 - **What I changed:** raised the limit to 64,000 for every model.
-- **Conlclusion** I've learned how you can't think systematicly for the cost in tokens a AI model will use in a task given, because they utilize adaptive thinking. Thus, it seems much better to give a higher limit but a very reasonable.
+- **Conclusion** I've learned how you can't think systematically for the cost in tokens a AI model will use in a task given, because they utilize adaptive thinking. Thus, it seems much better to give a higher limit but a very reasonable one.
 
 ### Next
 

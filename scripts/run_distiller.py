@@ -1,6 +1,6 @@
 """Run the Distiller agent once and save its proposal under proposals/.
 
-Usage: python scripts/run_distiller.py [--model MODEL] [--input PATH]
+Usage: python scripts/run_distiller.py [--model MODEL] [--effort LEVEL] [--input PATH]
 
 The API key is read only from CONTEXT_JANITOR_API_KEY.
 """
@@ -25,6 +25,7 @@ PROMPT_PATH = ROOT / "agents" / "distiller.md"
 API_KEY_VAR = "CONTEXT_JANITOR_API_KEY"
 API_URL = "https://api.anthropic.com"
 MAX_TOKENS = 64000
+EFFORT_LEVELS = ("low", "medium", "high", "xhigh", "max")
 SECTIONS = ("distilled", "cut_log", "conflicts")
 
 # USD per million tokens: (input, output, largest prompt the price applies to).
@@ -92,7 +93,7 @@ def git_state() -> tuple[str | None, bool | None]:
     return git("rev-parse", "HEAD"), None if status is None else bool(status)
 
 
-def call_model(api_key: str, model: str, system: str, user: str):
+def call_model(api_key: str, model: str, effort: str, system: str, user: str):
     try:
         import anthropic
     except ImportError:
@@ -106,6 +107,8 @@ def call_model(api_key: str, model: str, system: str, user: str):
         with client.messages.stream(
             model=model,
             max_tokens=MAX_TOKENS,
+            thinking={"type": "adaptive"},
+            output_config={"effort": effort},
             system=system,
             messages=[{"role": "user", "content": user}],
         ) as stream:
@@ -121,6 +124,7 @@ def call_model(api_key: str, model: str, system: str, user: str):
 def main() -> None:
     parser = argparse.ArgumentParser(description="Run the Distiller agent once.")
     parser.add_argument("--model", default="claude-haiku-5-5", choices=list(PRICES))
+    parser.add_argument("--effort", default="medium", choices=EFFORT_LEVELS, help="thinking effort")
     parser.add_argument("--input", type=Path, default=ROOT / "workspace" / "CLAUDE.md")
     args = parser.parse_args()
 
@@ -145,9 +149,9 @@ def main() -> None:
     # Recorded before this run writes anything, so its own output doesn't count.
     git_commit, git_dirty = git_state()
 
-    print(f"Running Distiller with {args.model} on {input_path} ...")
+    print(f"Running Distiller with {args.model} at {args.effort} effort on {input_path} ...")
     start = time.perf_counter()
-    message = call_model(api_key, args.model, system, f"<file>\n{input_text}\n</file>")
+    message = call_model(api_key, args.model, args.effort, system, f"<file>\n{input_text}\n</file>")
     duration = time.perf_counter() - start
 
     raw = "".join(block.text for block in message.content if block.type == "text")
@@ -171,6 +175,7 @@ def main() -> None:
     recorded_input = input_path.relative_to(ROOT) if ROOT in input_path.parents else input_path
     run_info = {
         "model": args.model,
+        "effort": args.effort,
         "input_file": recorded_input.as_posix(),
         "input_sha256": hashlib.sha256(input_bytes).hexdigest(),
         "prompt_sha256": hashlib.sha256(prompt_bytes).hexdigest(),
