@@ -1,0 +1,18 @@
+{
+  "model": "claude-haiku-5-5",
+  "effort": "medium",
+  "input_file": "workspace/CLAUDE.md",
+  "input_sha256": "40550c6bbb11b75b47be6aacae7e29ad27cdae191b97f7ef36e166144348786e",
+  "prompt_sha256": "b4d3ccd797172d3dee899572c951dcecb180f25782f803117d34c83668d2c417",
+  "git_commit": "a5a2d5e729cd72a428940cf3d35dd1d1a9ce5aa0",
+  "git_uncommitted_changes": false,
+  "stop_reason": "end_turn",
+  "input_tokens": 19730,
+  "output_tokens": 41089,
+  "thinking_tokens": 25354,
+  "cost_usd": 0.022517,
+  "duration_seconds": 167.35,
+  "input_words": 8981,
+  "distilled_words": 4841,
+  "compression_ratio": 0.539
+}

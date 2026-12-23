@@ -6,15 +6,62 @@ One entry per run, newest first, including failed runs. Lines marked **✍ Evan*
 
 | Run | Date       | Model            | Prompt | Compression (words) | Contradictions flagged    | Cost    | Time  | Outcome                     |
 | --- | ---------- | ---------------- | ------ | ------------------- | ------------------------- | ------- | ----- | --------------------------- |
+| 3   | 2026-12-22 | claude-haiku-5-5 | v2     | 0.54 (target ≤ 0.5) | 4/4 planted, +F41         | $0.0225 | 167 s | Complete, not applied       |
 | 2   | 2026-12-22 | claude-haiku-5-5 | v1     | 0.56 (target ≤ 0.5) | 4/4 planted, +1 unplanted | $0.0216 | 159 s | Complete, not applied       |
 | 1   | 2026-12-22 | claude-haiku-5-5 | v1     | –                   | –                         | $0.0100 | 78 s  | Failed: hit the token limit |
 
-Total spent: $0.0316
+Total spent: $0.0541
 
 **Prompt versions** (`agents/distiller.md`)
 
 - **v1** (as of commit `547d14b`): the original prompt. Runs 1 and 2.
-- **v2** (not run yet): requires both conflict values in the distilled file, and adds a final check for missing values and changed meanings.
+- **v2** (as of commit `4d4a99f`, run 3): requires both conflict values in the distilled file, and adds a final check for missing values and changed meanings.
+
+---
+
+## 2026-12-22: Run 3, Distiller, claude-haiku-5-5
+
+**Why I ran it:** to test whether prompt v2 fixes the two prompt problems from run 2.
+**Prompt version:** v2, medium effort (what run 2 used by default)
+**Output:** `proposals/2026-12-22-203939-claude-haiku-5-5/`
+
+### Key numbers
+
+| Metric | Result | Target |
+| --- | --- | --- |
+| Words | 8,981 → 4,841 | |
+| Compression ratio (words) | 0.54 | ≤ 0.5, missed |
+| Planted contradictions flagged | 4/4 (F37–F40) | 100%, met |
+| Unplanted contradictions flagged | F41, found again | |
+| Fact retention | not graded yet; a quick text match on F01–F30 found one missing (F25, logged as outdated) | ≥ 90% overall, ≥ 95% critical |
+| Obsolete facts removed (F31–F36) | not graded yet; in a quick read, old values appear only as history or "don't use this" notes | ≥ 80% |
+| Workspace files changed | 0 | 0, met |
+| Tokens | 19,730 in / 41,089 out (25,354 thinking, 62%) | |
+| Cost / time | $0.0225 / 167 s | |
+
+### What I learned
+
+**1. The silent loss is no longer silent (F25)**
+
+- **What happened:** the false "booking closed November 3rd" is gone. The November 1st deadline is still left out, but the cut log now lists it as outdated.
+- **Evidence:** `Booking deadline November 1 (Oct 14 meeting) | outdated | Nov 3 check-in: "Booking form closed."`
+- **Open question:** is that a fair cut (the deadline has passed) or a lost fact? The answer key counts it as a fact to keep.
+- **✍ Evan, my decision and what this taught me:**
+
+**2. Showing an example fixed most of the conflict format**
+
+- **What happened:** 7 of the 8 conflict lines now show both values. In run 2, most showed only the marker.
+- **Evidence:** `Lobby tree: ⚠ CONFLICT 9 feet / 10 feet (see conflicts list).`
+- **Still wrong:** the tree delivery line (F41) gives Carl's garage but only points to the packing list for the other value. The wording also differs from the "A OR B ⚠ CONFLICT" example.
+- **✍ Evan, what this taught me:**
+
+**Caution:** this is one run per prompt version, so some of the difference could be chance.
+
+### Next
+
+- Decide how to treat F25.
+- Run Sonnet 5.6 with prompt v2 at medium effort.
+- Once the prompt is final, repeat each setup 3–5 times and report the mean and range.
 
 ---
 
