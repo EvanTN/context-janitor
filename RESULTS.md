@@ -46,7 +46,8 @@ Total spent: $0.0541
 - **What happened:** the false "booking closed November 3rd" is gone. The November 1st deadline is still left out, but the cut log now lists it as outdated.
 - **Evidence:** `Booking deadline November 1 (Oct 14 meeting) | outdated | Nov 3 check-in: "Booking form closed."`
 - **Open question:** is that a fair cut (the deadline has passed) or a lost fact? The answer key counts it as a fact to keep.
-- **✍ Evan, my decision and what this taught me:**
+- **Decision (made before the Sonnet run):** F25 counts as a lost fact, and the answer key stays unchanged. The same rule applies to every model.
+- **✍ Evan, what this taught me:**
 
 **2. Showing an example fixed most of the conflict format**
 
@@ -59,7 +60,6 @@ Total spent: $0.0541
 
 ### Next
 
-- Decide how to treat F25.
 - Run Sonnet 5.6 with prompt v2 at medium effort.
 - Once the prompt is final, repeat each setup 3–5 times and report the mean and range.
 
