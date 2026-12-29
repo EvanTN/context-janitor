@@ -1,0 +1,19 @@
+{
+  "model": "claude-sonnet-5-6",
+  "effort": "medium",
+  "input_file": "workspace/CLAUDE.md",
+  "input_sha256": "40550c6bbb11b75b47be6aacae7e29ad27cdae191b97f7ef36e166144348786e",
+  "prompt_sha256": "2129a2c090bf673ffd4c697c1b0e456171693fc4445b8c2a899794a44bdbe31b",
+  "git_commit": "bb2dd6c46346d1f095a1ba42c558ea348353816d",
+  "git_uncommitted_changes": false,
+  "stop_reason": "end_turn",
+  "unclosed_sections": [],
+  "input_tokens": 20115,
+  "output_tokens": 17889,
+  "thinking_tokens": 7644,
+  "cost_usd": 0.21912,
+  "duration_seconds": 109.55,
+  "input_words": 8981,
+  "distilled_words": 3607,
+  "compression_ratio": 0.4016
+}

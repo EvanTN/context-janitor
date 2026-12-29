@@ -6,6 +6,7 @@ One entry per run, newest first, including failed runs. Lines marked **✍ Evan*
 
 | Run | Date       | Model             | Prompt | Compression (words) | Contradictions flagged     | Cost    | Time  | Outcome                     |
 | --- | ---------- | ----------------- | ------ | ------------------- | -------------------------- | ------- | ----- | --------------------------- |
+| 8–15 | 2026-12-29 | both, 4 runs each | v3.1  | 0.37–0.45 (target ≤ 0.5) | 4/4 planted, +F41 in every run | $0.9728 | 106–166 s | Complete, not applied       |
 | 7   | 2026-12-29 | claude-sonnet-5-6 | v3.1   | 0.39 (target ≤ 0.5) | 4/4 planted, +F41, F42     | $0.2196 | 111 s | Complete, not applied       |
 | 6   | 2026-12-29 | claude-haiku-5-5  | v3.1   | 0.43 (target ≤ 0.5) | 4/4 planted, +F41          | $0.0198 | 147 s | Complete, not applied       |
 | 5   | 2026-12-29 | claude-haiku-5-5  | v3     | 0.42 (target ≤ 0.5) | 4/4 planted, +F41          | $0.0192 | 143 s | Conflict values lost        |
@@ -14,7 +15,7 @@ One entry per run, newest first, including failed runs. Lines marked **✍ Evan*
 | 2   | 2026-12-22 | claude-haiku-5-5  | v1     | 0.56 (target ≤ 0.5) | 4/4 planted, +1 unplanted  | $0.0216 | 159 s | Complete, not applied       |
 | 1   | 2026-12-22 | claude-haiku-5-5  | v1     | –                   | –                          | $0.0100 | 78 s  | Failed: hit the token limit |
 
-**Quiz scores** (retention vs. the original file, 3 quiz repeats; runs 3 and 4 from Quiz 1, run 5 from Quiz 2, run 6 from Quiz 3, run 7 from Quiz 4)
+**Quiz scores** (retention vs. the original file, 3 quiz repeats; runs 3 and 4 from Quiz 1, run 5 from Quiz 2, run 6 from Quiz 3, run 7 from Quiz 4; for 5-run averages see Quiz 5)
 
 | Run | Model             | Overall (≥ 90%) | Critical (≥ 95%) | Compression, tokens (≤ 0.5) |
 | --- | ----------------- | --------------- | ---------------- | --------------------------- |
@@ -24,14 +25,64 @@ One entry per run, newest first, including failed runs. Lines marked **✍ Evan*
 | 4   | claude-sonnet-5-6 | 98.9%           | 96.6%            | 0.572, missed               |
 | 3   | claude-haiku-5-5  | 97.8%           | 103.4%           | 0.587, missed               |
 
-Total spent: $0.9276 (Distiller $0.5651, quiz $0.3625)
+Total spent: $2.0824 (Distiller $1.5379, quiz $0.5445)
 
 **Prompt versions** (`agents/distiller.md`)
 
 - **v1** (as of commit `547d14b`): the original prompt. Runs 1 and 2.
 - **v2** (as of commit `4d4a99f`, runs 3 and 4): requires both conflict values in the distilled file, and adds a final check for missing values and changed meanings.
 - **v3** (2026-12-29): sets a length target (under half), condenses stories, uses plainer formatting, keeps expired facts with their status, and checks that conflict lines give every value. Run 5.
-- **v3.1** (2026-12-29): removes "(see conflicts list)" from the conflict marker, exempts conflict lines from the length target, and adds good and bad examples. Runs 6 and 7.
+- **v3.1** (2026-12-29): removes "(see conflicts list)" from the conflict marker, exempts conflict lines from the length target, and adds good and bad examples. Runs 6 to 15.
+
+---
+
+## 2026-12-29: Runs 8–15 and Quiz 5, five runs per model on v3.1
+
+**Why I ran it:** one run per model couldn't show whether Sonnet's lead was real.
+**Setup:** v3.1, medium effort. Haiku: run 6 plus 4 new runs. Sonnet: run 7 plus 4 new runs. All 10 files were quizzed together, with the reworded F33.
+**Output:** `proposals/2026-12-29-1500*/`, quiz in `evals/results/2026-12-29-150332/`. Summary: `python scripts/summarize_runs.py evals/results/2026-12-29-150332`
+
+### Key numbers
+
+Mean (range) over 5 runs, after the hand-grading rules from Quizzes 1 and 3. **F01 is pending**, see below.
+
+| Metric | Haiku | Sonnet | Target |
+| --- | --- | --- | --- |
+| Overall retention vs. original | 97.6% (96.7–98.9) | 98.2% (95.6–100) | ≥ 90%, both met |
+| Critical-rule retention vs. original | 98.7% (96.7–100) | 94.7% (86.7–100) | ≥ 95%, Sonnet missed, pending F01 |
+| Critical rules lost in more than 1 of 5 runs | none | F01, 2 of 5 | none, Sonnet missed, pending F01 |
+| Outdated facts handled (F31–F36) | 100% | 100% | ≥ 80%, both met |
+| Planted conflicts flagged, with both values (F37–F40) | 5/5 runs | 5/5 runs | 100%, both met |
+| Unplanted conflicts with both values: F41 / F42 / F43 | 5/5, 0/5, 0/5 | 5/5, 5/5, 2/5 | reported only |
+| Compression ratio (tokens) | 0.442 (0.403–0.477) | 0.439 (0.417–0.465) | ≤ 0.5, both met |
+| Cost per run | $0.0211 | $0.2213 | |
+| Time per run | 156 s | 112 s | |
+
+**Quiz cost:** $0.1820
+
+### What I learned
+
+**1. Retention and compression are nearly tied**
+
+- **What happened:** the averages are 0.6 points apart on overall retention, and the ranges overlap. Compression is the same.
+- **Compared with my hypothesis:** I predicted Sonnet would clearly beat Haiku on retention. Five runs each don't show that.
+
+**2. Each model has a repeated weak spot**
+
+- **Haiku:** lost where OneLyfe's cords must be taped (F27) in 3 of 5 runs. Sonnet kept it every time.
+- **Haiku:** never caught the blurring conflict (F42) or the garland conflict (F43). Sonnet kept both values in 5 of 5 and 2 of 5. Both were added to the key because Sonnet found them first.
+- **Unquoted $900 example** (not in the answer key): kept in 1 of 5 Haiku files and 4 of 5 Sonnet files.
+
+**3. F01 looks like a bad question, not a lost rule**
+
+- **What happened:** the quiz answered "NOT FOUND" for two Sonnet files, but both say "No open flames or real candles. LED candles only." The question asks what is banned "because of fire risk", a reason the rule itself doesn't give. The same miss has happened with the original file.
+- **✍ Evan, my decision:**
+
+**✍ Evan, which model would I use, and why?**
+
+### Next
+
+- Decide F01: reword the question and ask it again for all files.
 
 ---
 
