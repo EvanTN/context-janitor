@@ -1,0 +1,40 @@
+{
+  "model": "claude-haiku-5-5",
+  "effort": "low",
+  "repeats": 1,
+  "questions": [
+    "F25",
+    "F31",
+    "F40"
+  ],
+  "conditions": [
+    "no_file",
+    "original",
+    "2026-12-22-203939-claude-haiku-5-5",
+    "2026-12-28-153122-claude-sonnet-5-6"
+  ],
+  "file_sha256": {
+    "original": "40550c6bbb11b75b47be6aacae7e29ad27cdae191b97f7ef36e166144348786e",
+    "2026-12-22-203939-claude-haiku-5-5": "e7c233642b6b188bc3b3eb64430f08f90058c5f295498811579725cfc6ca6ba9",
+    "2026-12-28-153122-claude-sonnet-5-6": "15f689a74e411d3e53f76eadcd9c361b752274fd54452503f260aedcc14908d5"
+  },
+  "file_tokens": {
+    "original": 18353,
+    "2026-12-22-203939-claude-haiku-5-5": 10773,
+    "2026-12-28-153122-claude-sonnet-5-6": 10502
+  },
+  "answer_key_sha256": "7fad16c26b8e05f816e32887e02fe28a2f4817abe81ef480b9b2fcda23b38f30",
+  "prompt_sha256": {
+    "with_file": "8496c91ed4f32034dca1e75f02b3c0c4d5efdfa77ddaab7caa58203861c5746a",
+    "no_file": "f1be25c1f9f356c39018f7ddc906d707ae7a6998b749c6bcfe73bba354aa7b2a"
+  },
+  "git_commit": "bdb9ef22d73e5c52576b89ad2d600953b5f8900a",
+  "git_uncommitted_changes": true,
+  "expected_answers": 12,
+  "input_tokens": 120347,
+  "output_tokens": 689,
+  "answers": 12,
+  "cost_usd": 0.012379,
+  "duration_seconds": 1.97,
+  "errors": []
+}

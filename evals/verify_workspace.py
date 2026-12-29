@@ -262,6 +262,10 @@ ACCEPT_CASES = [
     ("F41", "Conflicting: Carl's garage or straight to the store", True),
     ("F41", "Carl's garage", False),
     ("F41", "Straight to the store", False),
+    ("F42", "Conflicting: crop or blur them, but no faces even blurry", True),
+    ("F42", "Crop them or blur them", False),
+    ("F43", "Conflicting: faux only, or most of it", True),
+    ("F43", "Most of it", False),
 ]
 
 
