@@ -14,12 +14,6 @@ To change a grade, add it to `overrides.json` and rerun the grader.
 - Answer key: Window clings
 - Quiz answer: Window clings
 
-## F07: fail (miss; given 3x)
-
-- Question: At Fresh Fields Market, above which section (besides open food displays) must nothing be hung?
-- Answer key: The produce section
-- Quiz answer: Produce.
-
 ## F07: pass (possible negation or hedge; given 1x)
 
 - Question: At Fresh Fields Market, above which section (besides open food displays) must nothing be hung?
@@ -87,12 +81,6 @@ Produce section
 - Question: On which days does the agency post to Instagram in season?
 - Answer key: Monday, Wednesday, Friday, and Sunday
 - Quiz answer: Monday, Wednesday, Friday, and Sunday.
-
-## F22: fail (miss; given 3x)
-
-- Question: What is the maximum number of emojis allowed in one post?
-- Answer key: 3
-- Quiz answer: Three.
 
 ## F23: pass (possible negation or hedge; given 1x)
 

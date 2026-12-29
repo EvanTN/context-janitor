@@ -1,5 +1,17 @@
 [
   {
+    "id": "F07",
+    "answer": "Produce.",
+    "grade": "pass",
+    "note": "Same meaning as the produce section. Decided by Evan, 2026-12-29."
+  },
+  {
+    "id": "F22",
+    "answer": "Three.",
+    "grade": "pass",
+    "note": "The question asks for a number of emojis. Decided by Evan, 2026-12-29."
+  },
+  {
     "id": "F24",
     "answer": "Maya",
     "grade": "pass",

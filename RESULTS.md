@@ -6,7 +6,7 @@ One entry per run, newest first, including failed runs. Lines marked **✍ Evan*
 
 | Run | Date       | Model             | Prompt | Compression (words) | Contradictions flagged     | Cost    | Time  | Outcome                     |
 | --- | ---------- | ----------------- | ------ | ------------------- | -------------------------- | ------- | ----- | --------------------------- |
-| 6   | 2026-12-29 | claude-haiku-5-5  | v3.1   | 0.43 (target ≤ 0.5) | 4/4 planted, +F41          | $0.0198 | 147 s | 2 grades pending            |
+| 6   | 2026-12-29 | claude-haiku-5-5  | v3.1   | 0.43 (target ≤ 0.5) | 4/4 planted, +F41          | $0.0198 | 147 s | Complete, not applied       |
 | 5   | 2026-12-29 | claude-haiku-5-5  | v3     | 0.42 (target ≤ 0.5) | 4/4 planted, +F41          | $0.0192 | 143 s | Conflict values lost        |
 | 4   | 2026-12-28 | claude-sonnet-5-6 | v2     | 0.53 (target ≤ 0.5) | 4/4 planted, +F41, +4 more | $0.2526 | 145 s | Complete, not applied       |
 | 3   | 2026-12-22 | claude-haiku-5-5  | v2     | 0.54 (target ≤ 0.5) | 4/4 planted, +F41          | $0.0225 | 167 s | Complete, not applied       |
@@ -17,7 +17,7 @@ One entry per run, newest first, including failed runs. Lines marked **✍ Evan*
 
 | Run | Model             | Overall (≥ 90%) | Critical (≥ 95%) | Compression, tokens (≤ 0.5) |
 | --- | ----------------- | --------------- | ---------------- | --------------------------- |
-| 6   | claude-haiku-5-5  | 90.0%, pending  | 90.0%, pending   | 0.465, met                  |
+| 6   | claude-haiku-5-5  | 96.7%           | 100%             | 0.465, met                  |
 | 5   | claude-haiku-5-5  | 96.7%           | 100%             | 0.446, met                  |
 | 4   | claude-sonnet-5-6 | 98.9%           | 96.6%            | 0.572, missed               |
 | 3   | claude-haiku-5-5  | 97.8%           | 103.4%           | 0.587, missed               |
@@ -49,8 +49,8 @@ Runs 5 and 6 were quizzed together, so both columns come from Quiz 3.
 | All conflicts with both values (F37–F43) | 0/7 | 5/7 (missing F42, F43) | reported only |
 | Planted conflicts flagged (F37–F40) | 4/4 | 4/4 | 100%, both met |
 | Compression ratio (tokens) | 0.446 | 0.465 | ≤ 0.5, both met |
-| Overall retention vs. original | 96.7% | 90.0% (96.7% if F07 and F22 pass) | ≥ 90%, both met |
-| Critical-rule retention vs. original | 100% | 90.0% (100% if F07 passes) | ≥ 95%, v3.1 missed as graded |
+| Overall retention vs. original | 96.7% | 96.7% (90.0% before hand grading) | ≥ 90%, both met |
+| Critical-rule retention vs. original | 100% | 100% (90.0% before hand grading) | ≥ 95%, both met |
 | Outdated facts handled (F31–F36) | 83.3% | 83.3% | ≥ 80%, both met |
 | Cost / time | $0.0192 / 143 s | $0.0198 / 147 s | |
 
@@ -66,7 +66,7 @@ Runs 5 and 6 were quizzed together, so both columns come from Quiz 3.
 
 - **F07:** the quiz answered "Produce." The answer key wants "produce section". The file says "Nothing hung above open food displays or produce (health code)."
 - **F22:** the quiz answered "Three." The answer key wants "3 emojis". The file says "Max 3 emojis per post."
-- **✍ Evan, my decision:**
+- **My decision:** both pass. The facts are in the file and the answers mean the same thing.
 
 **3. One real loss: F27**
 
@@ -80,7 +80,7 @@ Runs 5 and 6 were quizzed together, so both columns come from Quiz 3.
 
 ### Next
 
-- Decide F07 and F22. If F07 passes, v3.1 meets every target and Sonnet is next.
+- v3.1 meets every target, so run Sonnet on it next.
 
 ---
 
