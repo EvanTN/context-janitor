@@ -80,7 +80,7 @@ Runs 6 and 7 were quizzed together, so both columns come from Quiz 4. Graded by 
 ### Next
 
 - Freeze v3.1 and run each model 3–5 times, to see whether the gap is real.
-- Reword F33 first, since it fails even with the original file.
+- Reword F33 first, since it fails even with the original file. Done 2026-12-29: it now asks for the address or "no store". Earlier quizzes used the old question.
 
 ---
 
