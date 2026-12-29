@@ -24,6 +24,7 @@ Total spent: $0.4677 (Distiller $0.3066, quiz $0.1611)
 
 - **v1** (as of commit `547d14b`): the original prompt. Runs 1 and 2.
 - **v2** (as of commit `4d4a99f`, runs 3 and 4): requires both conflict values in the distilled file, and adds a final check for missing values and changed meanings.
+- **v3** (2026-12-29): sets a length target (under half), condenses stories, uses plainer formatting, keeps expired facts with their status, and checks that conflict lines give every value.
 
 ---
 
@@ -56,17 +57,17 @@ Graded by script, with 9 answers changed to passes by hand (`overrides.json`).
 
 - **What happened:** Sonnet got 88 of 90 answers right and Haiku 87 of 90. F25 is the only one of the 30 facts truly missing from either file; Haiku dropped it.
 - **Compared with my hypothesis:** I predicted Sonnet would clearly beat Haiku on retention. One run each doesn't show that. Sonnet did find more conflicts, but F42 and F43 were added to the key because Sonnet found them, so that count favors it.
-- **Conlusion:** Haiku missing those more complecated contradictions/conflicts can be a make or break for very important and valueable information you'd rather have a more expensive model like Sonnet scan through. However, their both relativley on the cheaper end overall.
+- **Conclusion:** Haiku missing those more complicated contradictions/conflicts can be make or break for very important and valuable information you'd rather have a more expensive model like Sonnet scan through. However, they're both relatively on the cheaper end overall.
 
 **2. The quiz has its own noise**
 
 - **What happened:** the quiz model missed F01 (real candles) once with the original file and twice with Sonnet's, although the rule is in all of them. That is why Haiku scores above 100% on critical rules and why Sonnet's raw critical score is 93.3%.
-- **Conlusion:** The quiz model is like the other LLM's, it's also misses information and isn't 100% reliable, and in a real world situation if your relying on it, it should be built or strongly reviewed by humans.
+- **Conclusion:** The quiz model is like the other LLMs: it also misses information and isn't 100% reliable, and in a real-world situation, if you're relying on it, it should be built or strongly reviewed by humans.
 
 **3. Flagging a conflict isn't the same as keeping both values**
 
 - **What happened:** Haiku flagged the tree delivery conflict (F41) in `conflicts.md`, but its distilled file leaves out the store delivery. All 3 quiz answers missed it.
-- **Conlusion:** Haiku understood only the first half of the prompt for flagging it as a conflict, but never wrote it in the distilled file. Thus, LLM's can still make mistakes reading your prompts to it. A conflict has to be flagged for the human and also kept, with both values, in the distilled file, because that's the file agents read. Haiku only did the first part for F41, even though the prompt asked for both.
+- **Conclusion:** Haiku understood only the first half of the prompt for flagging it as a conflict: it wrote the conflict marker in the distilled file but left out the second value. Thus, LLMs can still make mistakes reading your prompts to it. A conflict has to be flagged for the human and also kept, with both values, in the distilled file, because that's the file agents read. Haiku only did the first part for F41, even though the prompt asked for both.
 
 **4. Compression looks worse in tokens**
 
