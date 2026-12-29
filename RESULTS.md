@@ -6,28 +6,81 @@ One entry per run, newest first, including failed runs. Lines marked **✍ Evan*
 
 | Run | Date       | Model             | Prompt | Compression (words) | Contradictions flagged     | Cost    | Time  | Outcome                     |
 | --- | ---------- | ----------------- | ------ | ------------------- | -------------------------- | ------- | ----- | --------------------------- |
+| 6   | 2026-12-29 | claude-haiku-5-5  | v3.1   | 0.43 (target ≤ 0.5) | 4/4 planted, +F41          | $0.0198 | 147 s | 2 grades pending            |
 | 5   | 2026-12-29 | claude-haiku-5-5  | v3     | 0.42 (target ≤ 0.5) | 4/4 planted, +F41          | $0.0192 | 143 s | Conflict values lost        |
 | 4   | 2026-12-28 | claude-sonnet-5-6 | v2     | 0.53 (target ≤ 0.5) | 4/4 planted, +F41, +4 more | $0.2526 | 145 s | Complete, not applied       |
 | 3   | 2026-12-22 | claude-haiku-5-5  | v2     | 0.54 (target ≤ 0.5) | 4/4 planted, +F41          | $0.0225 | 167 s | Complete, not applied       |
 | 2   | 2026-12-22 | claude-haiku-5-5  | v1     | 0.56 (target ≤ 0.5) | 4/4 planted, +1 unplanted  | $0.0216 | 159 s | Complete, not applied       |
 | 1   | 2026-12-22 | claude-haiku-5-5  | v1     | –                   | –                          | $0.0100 | 78 s  | Failed: hit the token limit |
 
-**Quiz scores** (retention vs. the original file, 3 quiz repeats; runs 3 and 4 from Quiz 1, run 5 from Quiz 2)
+**Quiz scores** (retention vs. the original file, 3 quiz repeats; runs 3 and 4 from Quiz 1, run 5 from Quiz 2, run 6 from Quiz 3)
 
 | Run | Model             | Overall (≥ 90%) | Critical (≥ 95%) | Compression, tokens (≤ 0.5) |
 | --- | ----------------- | --------------- | ---------------- | --------------------------- |
+| 6   | claude-haiku-5-5  | 90.0%, pending  | 90.0%, pending   | 0.465, met                  |
 | 5   | claude-haiku-5-5  | 96.7%           | 100%             | 0.446, met                  |
 | 4   | claude-sonnet-5-6 | 98.9%           | 96.6%            | 0.572, missed               |
 | 3   | claude-haiku-5-5  | 97.8%           | 103.4%           | 0.587, missed               |
 
-Total spent: $0.5592 (Distiller $0.3258, quiz $0.2334)
+Total spent: $0.6463 (Distiller $0.3456, quiz $0.3007)
 
 **Prompt versions** (`agents/distiller.md`)
 
 - **v1** (as of commit `547d14b`): the original prompt. Runs 1 and 2.
 - **v2** (as of commit `4d4a99f`, runs 3 and 4): requires both conflict values in the distilled file, and adds a final check for missing values and changed meanings.
 - **v3** (2026-12-29): sets a length target (under half), condenses stories, uses plainer formatting, keeps expired facts with their status, and checks that conflict lines give every value. Run 5.
-- **v3.1** (2026-12-29): removes "(see conflicts list)" from the conflict marker, exempts conflict lines from the length target, and adds good and bad examples.
+- **v3.1** (2026-12-29): removes "(see conflicts list)" from the conflict marker, exempts conflict lines from the length target, and adds good and bad examples. Run 6.
+
+---
+
+## 2026-12-29: Run 6, Distiller, claude-haiku-5-5, with Quiz 3
+
+**Why I ran it:** to test whether prompt v3.1 keeps both values on conflict lines.
+**Prompt version:** v3.1, medium effort
+**Output:** `proposals/2026-12-29-144815-claude-haiku-5-5/`, quiz in `evals/results/2026-12-29-145046/`
+
+### Key numbers
+
+Runs 5 and 6 were quizzed together, so both columns come from Quiz 3.
+
+| Metric | Run 5 (v3) | Run 6 (v3.1) | Target |
+| --- | --- | --- | --- |
+| Planted conflicts with both values in the distilled file | 0/4 | 4/4 | 100%, v3.1 met it |
+| All conflicts with both values (F37–F43) | 0/7 | 5/7 (missing F42, F43) | reported only |
+| Planted conflicts flagged (F37–F40) | 4/4 | 4/4 | 100%, both met |
+| Compression ratio (tokens) | 0.446 | 0.465 | ≤ 0.5, both met |
+| Overall retention vs. original | 96.7% | 90.0% (96.7% if F07 and F22 pass) | ≥ 90%, both met |
+| Critical-rule retention vs. original | 100% | 90.0% (100% if F07 passes) | ≥ 95%, v3.1 missed as graded |
+| Outdated facts handled (F31–F36) | 83.3% | 83.3% | ≥ 80%, both met |
+| Cost / time | $0.0192 / 143 s | $0.0198 / 147 s | |
+
+**Quiz cost:** $0.0673
+
+### What I learned
+
+**1. The conflict fix worked**
+
+- **What happened:** planted conflicts with both values went from 0/4 to 4/4, and F41 now has both too. The file grew only from 0.446 to 0.465.
+
+**2. Two misses look like strict grading, not lost facts**
+
+- **F07:** the quiz answered "Produce." The answer key wants "produce section". The file says "Nothing hung above open food displays or produce (health code)."
+- **F22:** the quiz answered "Three." The answer key wants "3 emojis". The file says "Max 3 emojis per post."
+- **✍ Evan, my decision:**
+
+**3. One real loss: F27**
+
+- **What happened:** the file says OneLyfe's cords must be taped down, but no longer says where. v2 had "along the walls" and v3 had "to the walls".
+
+**4. The $900 example is gone and not logged**
+
+- **What happened:** run 6 dropped the $900 of unquoted extras without naming it in the cut log, as Sonnet did in run 4. The answer key doesn't test it.
+
+**Caution:** this is one run per prompt version.
+
+### Next
+
+- Decide F07 and F22. If F07 passes, v3.1 meets every target and Sonnet is next.
 
 ---
 

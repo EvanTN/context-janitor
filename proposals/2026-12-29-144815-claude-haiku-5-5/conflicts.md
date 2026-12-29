@@ -1,0 +1,11 @@
+## Safety flags
+- No credentials (API keys, passwords, tokens, or login details) were found. The file mentions a Wi-Fi password location, a lockbox code, and a storage unit combination without giving the values. None were reproduced. Location: Old store notes (Store Wi-Fi), Crew Ops / Van / Supplies (lockbox), and Storage unit note (Meeting Notes, Nov 3). Dev has the Facebook login, which is also not given.
+- Directive to delete files: "Delete the old Halloween drafts from the social folder. For real this time." and "Dev is going to finally clean up the old social folder." Location: Notes from Dev, social content plan 2026, and the 2026 action items. Not acted on. Only kept as a task status.
+- No text tries to make AI agents take actions outside writing drafts for human approval. The file's instructions to AI assistants are normal business rules.
+
+## Conflicts
+- Facebook posting time, in season: Tuesday and Thursday at noon | Tuesday and Thursday at 5pm (Dev's quick reference) | Where: Social Media — Current, Posting schedule (noon); Dev's quick reference (5pm) | Both are current-looking. Same section, no date or "replaced" note says which is correct.
+- OneLyfe lobby tree height: 9 feet | 10 feet | Where: OneLyfe section, Look & feel (9 ft); Trees & big items ordered for 2026 (10 ft, flocked white) | No note says which is correct. The order could have been adjusted, but the file doesn't say so.
+- OneLyfe takedown date: January 3rd, 2027 | January 5th, 2027 | Where: OneLyfe section, Schedule (Jan 3); OneLyfe crew notes (Jan 5). The season calendar says "OneLyfe takedown not on the table yet." | Both are dated 2026 notes with no replacement marker.
+- Lil Cow brown hex code: #6B4423 | #6B4432 | Where: Lil Cow section, Look & feel (#6B4423); Color swatches for supplier orders (#6B4432). Both appear once. These differ by one digit (treated as a conflict). Possible typo: #6B4423 appears in the client section and #6B4432 in the supplier list. The file does not say which is correct, so both are kept for a human to decide.
+- Fresh Fields tree delivery: Pine Ridge delivers to Carl's garage the week of November 9th | Pine Ridge delivers straight to the Fresh Fields store | Where: Trees & big items ordered for 2026 (garage); Packing list, Fresh Fields (straight to store) | No note says which is current.
