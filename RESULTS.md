@@ -113,7 +113,7 @@ Runs 3 and 5 were quizzed together, so both columns come from Quiz 2.
 
 - **What happened:** the conflict lines lost their values. For example, the file says "Brown ⚠ CONFLICT (see conflicts list)" with neither color code. The old target only checked `conflicts.md`.
 - **What I changed:** "Conflict values kept" is now an official target in `DESIGN.md`.
-- **✍ Evan, what this taught me:**
+- **Conclusion:** Passing every target doesn't mean the output is good, only that it passed what I thought to measure. v3 flagged all 4 planted conflicts in `conflicts.md`, but the distilled file, the one agents actually read, had lost their values. I only caught it because I also tracked a number that wasn't a target yet. Now it's an official target, and I read the actual output instead of trusting the scores alone.
 
 **2. The compression and F25 fixes worked**
 
