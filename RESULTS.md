@@ -6,16 +6,74 @@ One entry per run, newest first, including failed runs. Lines marked **✍ Evan*
 
 | Run | Date       | Model            | Prompt | Compression (words) | Contradictions flagged    | Cost    | Time  | Outcome                     |
 | --- | ---------- | ---------------- | ------ | ------------------- | ------------------------- | ------- | ----- | --------------------------- |
+| 4   | 2026-12-28 | claude-sonnet-5-6 | v2    | 0.53 (target ≤ 0.5) | 4/4 planted, +F41, +4 more | $0.2526 | 145 s | Complete, not applied       |
 | 3   | 2026-12-22 | claude-haiku-5-5 | v2     | 0.54 (target ≤ 0.5) | 4/4 planted, +F41         | $0.0225 | 167 s | Complete, not applied       |
 | 2   | 2026-12-22 | claude-haiku-5-5 | v1     | 0.56 (target ≤ 0.5) | 4/4 planted, +1 unplanted | $0.0216 | 159 s | Complete, not applied       |
 | 1   | 2026-12-22 | claude-haiku-5-5 | v1     | –                   | –                         | $0.0100 | 78 s  | Failed: hit the token limit |
 
-Total spent: $0.0541
+Total spent: $0.3066
 
 **Prompt versions** (`agents/distiller.md`)
 
 - **v1** (as of commit `547d14b`): the original prompt. Runs 1 and 2.
-- **v2** (as of commit `4d4a99f`, run 3): requires both conflict values in the distilled file, and adds a final check for missing values and changed meanings.
+- **v2** (as of commit `4d4a99f`, runs 3 and 4): requires both conflict values in the distilled file, and adds a final check for missing values and changed meanings.
+
+---
+
+## 2026-12-28: Run 4, Distiller, claude-sonnet-5-6
+
+**Why I ran it:** to compare Sonnet with Haiku (run 3) on the same prompt, input and effort.
+**Prompt version:** v2, medium effort
+**Output:** `proposals/2026-12-28-153122-claude-sonnet-5-6/`
+
+### Key numbers
+
+| Metric | Run 3 (Haiku) | Run 4 (Sonnet) | Target |
+| --- | --- | --- | --- |
+| Words | 8,981 → 4,841 | 8,981 → 4,803 | |
+| Compression ratio (words) | 0.54 | 0.53 | ≤ 0.5, both missed |
+| Quick text match on F01–F30 (not real grading) | 29/30 (F25 lost) | 30/30 | ≥ 90% overall, ≥ 95% critical |
+| Planted contradictions flagged | 4/4 (F37–F40) | 4/4 (F37–F40) | 100%, both met |
+| F41 flagged | yes | yes | |
+| Conflicts showing both values in the distilled file | all but F41 | 9/9 | |
+| Obsolete facts removed (F31–F36) | not graded yet | not graded yet; in a quick read, old values appear only as history, "never use" notes or cleanup tasks | ≥ 80% |
+| Tokens | 19,730 in / 41,089 out (25,354 thinking, 62%) | 19,730 in / 21,309 out (8,495 thinking, 40%) | |
+| Cost / time | $0.0225 / 167 s | $0.2526 / 145 s | |
+
+### What I learned
+
+**1. Sonnet kept the deadline Haiku dropped (F25)**
+
+- **Evidence:** `2026 booking deadline: November 1st. The form is closed (per Nov 3 check-in).`
+- **✍ Evan, what this taught me:**
+
+**2. Sonnet flagged four more possible conflicts**
+
+- **What they are:** van tires needed vs. done, "faux only" vs. "most of ours is fake", blurring gym members vs. "even blurry", and crew faces allowed if they agree vs. "no faces!"
+- **My decision (2026-12-29):** 2 real, 2 false alarms. Line numbers are from `workspace/CLAUDE.md`.
+  - **Blurring gym members: real.** Line 227 allows blurring, "especially the gym", but line 315 bans gym members' faces "even blurry".
+  - **Faux garland: real, minor.** Line 845 says "Faux only now", but line 236 says "most of ours is fake". Nothing in the file settles it, and the prompt says to treat unsure cases as contradictions.
+  - **Van tires: false alarm.** The 2026 goals mark them done "before the season" (line 722), which fits the Nov 20 deadline (line 382).
+  - **Crew faces: false alarm.** Lines 236 and 487 allow crew who say yes. "No faces!" (line 622) is shorthand in a generic install checklist, and both can be followed.
+- **Answer key:** unchanged. Decide whether to add the two real ones when building the quiz. If they're added, regrade Haiku's run 3 against them too.
+
+**3. Sonnet cost about 11 times as much as Haiku**
+
+- **What happened:** the price per token is 20 times higher, but Sonnet used about half as many output tokens.
+- **✍ Evan, is the difference worth it?**
+
+**4. Sonnet dropped a dollar amount without logging it**
+
+- **What happened:** the $900 of unquoted extras from the group chat is gone, and the cut log doesn't name it. The rule it led to (call Carl first) was kept. Haiku kept both.
+- **Why it matters:** prompt v2 says every dollar amount must be kept or logged. The answer key doesn't test this one.
+- **✍ Evan, what this taught me:**
+
+**Caution:** this is one run per model, so some of the difference could be chance.
+
+### Next
+
+- Build the quiz and grading step (`DESIGN.md` section 8.1), and decide whether to add the two real extra conflicts to the answer key.
+- Once the prompt is final, repeat each setup 3–5 times and report the mean and range.
 
 ---
 
