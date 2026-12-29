@@ -79,7 +79,7 @@ Mean (range) over 5 runs, after the hand-grading rules from Quizzes 1 and 3. F01
 - **My decision:** reword it and ask it again for every file. The new question is "Besides open flames, what else does Lil Cow's open-flame rule ban?" All 10 files and the original then scored 3/3.
 - **Effect:** before the reword, Sonnet missed both critical-rule targets (94.7%, and F01 lost in 2 of 5 runs). The change was made after seeing that result. The old answers are kept in `evals/results/2026-12-29-150332/`, and the new ones are in `evals/results/2026-12-29-151009/`.
 
-**Which model would I use, and why?** For the size and tests I've run with the two modles, Haiku and Sonnet, I'd lean heavily towards Sonnet for its more reliable answers, which outweights the small costs given our testing size. In a much larger pool of information it may be best for Haiku to have a heavier flag rate for human checking as it is a lot cheaper (Its almost 10x cost for sonnet on my given test runs).
+**Which model would I use, and why?** For the size and tests I've run with the two models, Haiku and Sonnet, I'd lean heavily towards Sonnet for its more reliable answers, which outweights the small costs given our testing size. In a much larger pool of information it may be best to use Haiku and have people review more of its output, as it is a lot cheaper (Sonnet cost about 10.5x as much on my test runs).
 
 ### Next
 
@@ -118,7 +118,7 @@ Runs 6 and 7 were quizzed together, so both columns come from Quiz 4. Graded by 
 
 - **What happened:** Sonnet's file is shorter and kept everything the quiz tests in F01–F30. Haiku lost one fact, where OneLyfe's cords must be taped (F27).
 - **Also:** Sonnet kept the $900 example that Haiku dropped without logging.
-- **Is Sonnet worth about 11 times the cost?** It depends on the size of infromation that needs to be scanned through, thus for the size I've tested the LLM's on, it is worth it as it costs about a 25 cents a run.
+- **Is Sonnet worth about 11 times the cost?** It depends on the size of information that needs to be scanned through, thus for the size I've tested the LLMs on, it is worth it as it costs about 22 cents a run.
 
 **2. Sonnet missed a conflict it found before**
 
