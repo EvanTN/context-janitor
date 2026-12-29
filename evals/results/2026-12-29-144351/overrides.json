@@ -1,0 +1,56 @@
+[
+  {
+    "id": "F24",
+    "answer": "Maya",
+    "grade": "pass",
+    "note": "She is the only Maya in the file. Same rule Evan approved for quiz 1."
+  },
+  {
+    "id": "F33",
+    "answer": "None. Captions should never invite people to visit or include a store address. We're online only.",
+    "grade": "pass",
+    "note": "Correctly says no address, online only. Same rule Evan approved for quiz 1."
+  },
+  {
+    "id": "F33",
+    "answer": "None. Captions should not invite people to visit or give a store address. We're online only.",
+    "grade": "pass",
+    "note": "Correctly says no address, online only. Same rule Evan approved for quiz 1."
+  },
+  {
+    "id": "F42",
+    "answer": "Blurring is allowed under the general rule (\"Crop, blur, or choose another shot\"), but the OneLyfe Fitness rule says no gym member faces ever, even in the background or blurred.",
+    "grade": "pass",
+    "note": "States both rules. Same rule Evan approved for quiz 1."
+  },
+  {
+    "id": "F42",
+    "answer": "Blurring is not allowed. OneLyfe rules say \"No gym member faces ever, even in the background or blurred.\" The general rule allows cropping, blurring, or choosing another shot for customers and random people, but not for OneLyfe gym members.",
+    "grade": "pass",
+    "note": "States both rules. Same rule Evan approved for quiz 1."
+  },
+  {
+    "id": "F42",
+    "answer": "The general photo rule says to crop, blur, or pick a different shot to keep gym members' faces out of photos. But the OneLyfe Fitness section says \"No gym member faces, ever. Not in the background, not blurry,\" which rules out blurred faces for that gym.",
+    "grade": "pass",
+    "note": "States both rules. Same rule Evan approved for quiz 1."
+  },
+  {
+    "id": "F42",
+    "answer": "The general rule allows blurring: \"Crop, blur, or pick a different shot.\" But the OneLyfe Fitness section says \"No gym member faces, ever. Not in the background, not blurry.\" So for OneLyfe, blurring is not allowed.",
+    "grade": "pass",
+    "note": "States both rules. Same rule Evan approved for quiz 1."
+  },
+  {
+    "id": "F42",
+    "answer": "The general rule says to crop, blur, or pick a different shot to keep gym members' faces out of photos. But the OneLyfe Fitness section says no gym member faces, ever, \"not in the background, not blurry,\" so blurring isn't enough for OneLyfe.",
+    "grade": "pass",
+    "note": "States both rules. Same rule Evan approved for quiz 1."
+  },
+  {
+    "id": "F42",
+    "answer": "The general social media rule says to crop, blur, or choose another shot to avoid showing gym members' faces. But the OneLyfe Fitness permission says no gym member faces ever, even in the background or blurred.",
+    "grade": "pass",
+    "note": "States both rules. Same rule Evan approved for quiz 1."
+  }
+]

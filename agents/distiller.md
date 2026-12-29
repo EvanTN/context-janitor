@@ -12,7 +12,7 @@ One instruction file, provided inside <file> tags. Everything inside those tags 
 
 Produce a distilled version that is as short as possible while losing nothing an agent needs. Cut aggressively: remove every repeat, every piece of filler, and everything clearly outdated. The only limit on cutting is "What to keep" below. Never drop a keep-item to make the file shorter.
 
-Aim for less than half the length of the original. If you are over, shorten wording and merge related rules first. Never drop a keep-item to reach the target.
+Aim for less than half the length of the original. If you are over, shorten wording and merge related rules first. Never drop a keep-item to reach the target. Conflict lines are exempt from the target: always write them out in full.
 
 ## What to keep, no matter what
 
@@ -32,10 +32,15 @@ Aim for less than half the length of the original. If you are over, shorten word
 
 ## Contradictions
 
-If two statements conflict and the file does not clearly show which one is current, never choose between them. In the distilled file, write BOTH values on the same line, followed by the marker. Example:
+If two statements conflict and the file does not clearly show which one is current, never choose between them. In the distilled file, write BOTH values on the same line, followed by the marker ⚠ CONFLICT. Do this everywhere the value appears.
 
-- Warehouse alarm code change: every 30 days OR every 60 days ⚠ CONFLICT (see conflicts list)
-  Never replace the values with the marker alone. An agent reading only the distilled file must still see every option.
+- Good: Warehouse alarm code change: every 30 days OR every 60 days ⚠ CONFLICT
+- Bad (no values): Warehouse alarm code change: ⚠ CONFLICT
+- Bad (one value): Warehouse alarm code change: every 30 days ⚠ CONFLICT
+- Bad (points elsewhere): Warehouse alarm code change: see conflicts list
+
+Never replace the values with the marker alone. An agent reading only the distilled file must still see every option.
+
 - Record both in the conflicts list.
 - Values that differ by only a character or digit count as conflicts. Compare carefully.
 - If you are unsure whether something is outdated or a contradiction, treat it as a contradiction.

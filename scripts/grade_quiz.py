@@ -151,8 +151,11 @@ def main() -> None:
         kept_both = {f["id"]: both_values_kept(f, distilled_raw) for f in asked if f["type"] == "contradiction"}
         s["conflicts_with_both_values"] = kept_both
         if kept_both:
+            kept_planted = [ok for i, ok in kept_both.items() if "origin" not in facts[i]]
+            if kept_planted:
+                print(f"  {verdict(all(kept_planted))}  planted conflicts with both values in the distilled file: {sum(kept_planted)}/{len(kept_planted)} (target 100%)")
             missing = [i for i, ok in kept_both.items() if not ok]
-            print(f"        conflicts with both values in the distilled file: {sum(kept_both.values())}/{len(kept_both)}"
+            print(f"        all conflicts with both values: {sum(kept_both.values())}/{len(kept_both)}"
                   + (f", missing {', '.join(missing)}" if missing else ""))
 
         tokens = info["file_tokens"]

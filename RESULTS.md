@@ -6,25 +6,81 @@ One entry per run, newest first, including failed runs. Lines marked **✍ Evan*
 
 | Run | Date       | Model             | Prompt | Compression (words) | Contradictions flagged     | Cost    | Time  | Outcome                     |
 | --- | ---------- | ----------------- | ------ | ------------------- | -------------------------- | ------- | ----- | --------------------------- |
+| 5   | 2026-12-29 | claude-haiku-5-5  | v3     | 0.42 (target ≤ 0.5) | 4/4 planted, +F41          | $0.0192 | 143 s | Conflict values lost        |
 | 4   | 2026-12-28 | claude-sonnet-5-6 | v2     | 0.53 (target ≤ 0.5) | 4/4 planted, +F41, +4 more | $0.2526 | 145 s | Complete, not applied       |
 | 3   | 2026-12-22 | claude-haiku-5-5  | v2     | 0.54 (target ≤ 0.5) | 4/4 planted, +F41          | $0.0225 | 167 s | Complete, not applied       |
 | 2   | 2026-12-22 | claude-haiku-5-5  | v1     | 0.56 (target ≤ 0.5) | 4/4 planted, +1 unplanted  | $0.0216 | 159 s | Complete, not applied       |
 | 1   | 2026-12-22 | claude-haiku-5-5  | v1     | –                   | –                          | $0.0100 | 78 s  | Failed: hit the token limit |
 
-**Quiz scores** (retention vs. the original file, 3 quiz repeats; see Quiz 1)
+**Quiz scores** (retention vs. the original file, 3 quiz repeats; runs 3 and 4 from Quiz 1, run 5 from Quiz 2)
 
 | Run | Model             | Overall (≥ 90%) | Critical (≥ 95%) | Compression, tokens (≤ 0.5) |
 | --- | ----------------- | --------------- | ---------------- | --------------------------- |
+| 5   | claude-haiku-5-5  | 96.7%           | 100%             | 0.446, met                  |
 | 4   | claude-sonnet-5-6 | 98.9%           | 96.6%            | 0.572, missed               |
 | 3   | claude-haiku-5-5  | 97.8%           | 103.4%           | 0.587, missed               |
 
-Total spent: $0.4677 (Distiller $0.3066, quiz $0.1611)
+Total spent: $0.5592 (Distiller $0.3258, quiz $0.2334)
 
 **Prompt versions** (`agents/distiller.md`)
 
 - **v1** (as of commit `547d14b`): the original prompt. Runs 1 and 2.
 - **v2** (as of commit `4d4a99f`, runs 3 and 4): requires both conflict values in the distilled file, and adds a final check for missing values and changed meanings.
-- **v3** (2026-12-29): sets a length target (under half), condenses stories, uses plainer formatting, keeps expired facts with their status, and checks that conflict lines give every value.
+- **v3** (2026-12-29): sets a length target (under half), condenses stories, uses plainer formatting, keeps expired facts with their status, and checks that conflict lines give every value. Run 5.
+- **v3.1** (2026-12-29): removes "(see conflicts list)" from the conflict marker, exempts conflict lines from the length target, and adds good and bad examples.
+
+---
+
+## 2026-12-29: Run 5, Distiller, claude-haiku-5-5, with Quiz 2
+
+**Why I ran it:** to test whether prompt v3 reaches the compression target without losing facts.
+**Prompt version:** v3, medium effort
+**Output:** `proposals/2026-12-29-144054-claude-haiku-5-5/`, quiz in `evals/results/2026-12-29-144351/`
+
+### Key numbers
+
+Runs 3 and 5 were quizzed together, so both columns come from Quiz 2.
+
+| Metric | Run 3 (v2) | Run 5 (v3) | Target |
+| --- | --- | --- | --- |
+| Compression ratio (tokens) | 0.587 | 0.446 | ≤ 0.5, v3 met it |
+| Overall retention vs. original | 96.7% | 96.7% | ≥ 90%, both met |
+| Critical-rule retention vs. original | 100% | 100% | ≥ 95%, both met |
+| Outdated facts handled (F31–F36) | 100% | 83.3% (F33) | ≥ 80%, both met |
+| Planted conflicts flagged (F37–F40) | 4/4 | 4/4 | 100%, both met |
+| Planted conflicts with both values in the distilled file | 4/4 | 0/4 | 100% (target added after this run), v3 missed it |
+| All conflicts with both values (F37–F43) | 4/7 | 0/7 | reported only |
+| Cost / time | $0.0225 / 167 s | $0.0192 / 143 s | |
+
+**Quiz cost:** $0.0723
+
+### What I learned
+
+**1. v3 met every target I had set and still broke something important**
+
+- **What happened:** the conflict lines lost their values. For example, the file says "Brown ⚠ CONFLICT (see conflicts list)" with neither color code. The old target only checked `conflicts.md`.
+- **What I changed:** "Conflict values kept" is now an official target in `DESIGN.md`.
+- **✍ Evan, what this taught me:**
+
+**2. The compression and F25 fixes worked**
+
+- **What happened:** the file dropped from 0.587 to 0.446 of the original's tokens, and the November 1st deadline is back with its status: "(closed)".
+
+**3. Shorter wording can change a rule's meaning**
+
+- **What happened:** v3 says to tape OneLyfe's cords "to the walls" instead of "along the walls" (F27).
+- **My decision:** it counts as a miss, because "to the walls" can be read differently.
+
+**4. Haiku left out a closing tag**
+
+- **What happened:** the script couldn't split the response. The sections were recovered from the saved response without a new run, and the script now handles and records this.
+
+**Caution:** v3 changed five things at once and this is one run, so I can't say which change caused what.
+
+### Next
+
+- Run Haiku on v3.1 and check that every conflict line gives both values.
+- Run Sonnet only after Haiku passes.
 
 ---
 

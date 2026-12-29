@@ -1,0 +1,22 @@
+{
+  "model": "claude-haiku-5-5",
+  "effort": "medium",
+  "input_file": "workspace/CLAUDE.md",
+  "input_sha256": "40550c6bbb11b75b47be6aacae7e29ad27cdae191b97f7ef36e166144348786e",
+  "prompt_sha256": "eb0e97e88870afe03e5e76afb1ceb702d2ef59c28e5322e66d90d199973455ab",
+  "git_commit": "6175bde6cbc2bfe48c0fe2576a9e905582ee1b24",
+  "git_uncommitted_changes": false,
+  "stop_reason": "end_turn",
+  "unclosed_sections": [
+    "distilled"
+  ],
+  "note": "Sections recovered from raw-response.txt after the run: the model left out the closing distilled tag.",
+  "input_tokens": 19983,
+  "output_tokens": 34434,
+  "thinking_tokens": 23447,
+  "cost_usd": 0.019215,
+  "duration_seconds": 143.2,
+  "input_words": 8981,
+  "distilled_words": 3787,
+  "compression_ratio": 0.4217
+}

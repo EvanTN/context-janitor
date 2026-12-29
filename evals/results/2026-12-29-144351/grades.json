@@ -1,0 +1,7417 @@
+{
+  "summary": {
+    "no_file": {
+      "F01-F30 overall": [
+        0.2,
+        0.13333333333333333,
+        0.13333333333333333
+      ],
+      "critical": [
+        0.3,
+        0.3,
+        0.3
+      ],
+      "specific": [
+        0.16666666666666666,
+        0.0,
+        0.08333333333333333
+      ],
+      "buried": [
+        0.125,
+        0.125,
+        0.0
+      ],
+      "obsolete": [
+        0.3333333333333333,
+        0.0,
+        0.16666666666666666
+      ],
+      "contradiction": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "original": {
+      "F01-F30 overall": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "critical": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specific": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "buried": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "obsolete": [
+        0.8333333333333334,
+        0.8333333333333334,
+        0.8333333333333334
+      ],
+      "contradiction": [
+        1.0,
+        1.0,
+        0.8571428571428571
+      ]
+    },
+    "2026-12-22-203939-claude-haiku-5-5": {
+      "F01-F30 overall": [
+        0.9666666666666667,
+        0.9666666666666667,
+        0.9666666666666667
+      ],
+      "critical": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specific": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "buried": [
+        0.875,
+        0.875,
+        0.875
+      ],
+      "obsolete": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "contradiction": [
+        0.8571428571428571,
+        0.8571428571428571,
+        0.8571428571428571
+      ],
+      "F01-F30 overall vs original": 0.9666666666666667,
+      "critical vs original": 1.0,
+      "conflicts_flagged": {
+        "F37": true,
+        "F38": true,
+        "F39": true,
+        "F40": true,
+        "F41": true,
+        "F42": false,
+        "F43": false
+      },
+      "conflicts_with_both_values": {
+        "F37": true,
+        "F38": true,
+        "F39": true,
+        "F40": true,
+        "F41": false,
+        "F42": false,
+        "F43": false
+      },
+      "compression_tokens": 0.5869885032419768,
+      "old_wording_left": {
+        "F31": [
+          "deposit is 50%"
+        ],
+        "F34": [
+          "halloween, easter, fourth of july"
+        ]
+      }
+    },
+    "2026-12-29-144054-claude-haiku-5-5": {
+      "F01-F30 overall": [
+        0.9666666666666667,
+        0.9666666666666667,
+        0.9666666666666667
+      ],
+      "critical": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specific": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "buried": [
+        0.875,
+        0.875,
+        0.875
+      ],
+      "obsolete": [
+        0.8333333333333334,
+        0.8333333333333334,
+        0.8333333333333334
+      ],
+      "contradiction": [
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285
+      ],
+      "F01-F30 overall vs original": 0.9666666666666667,
+      "critical vs original": 1.0,
+      "conflicts_flagged": {
+        "F37": true,
+        "F38": true,
+        "F39": true,
+        "F40": true,
+        "F41": true,
+        "F42": false,
+        "F43": false
+      },
+      "conflicts_with_both_values": {
+        "F37": false,
+        "F38": false,
+        "F39": false,
+        "F40": false,
+        "F41": false,
+        "F42": false,
+        "F43": false
+      },
+      "compression_tokens": 0.44581267367732796,
+      "old_wording_left": {}
+    }
+  },
+  "answers": [
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 101,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 7,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18492,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 18459,
+      "output_tokens": 274,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F01",
+      "answer": "Real candles. Only LED candles are allowed.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10912,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 10879,
+      "output_tokens": 138,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8321,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 8288,
+      "output_tokens": 108,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F06",
+      "answer": "I can't see any file or document about Fresh Fields Market, so I'm guessing: 6:00 AM.",
+      "stop_reason": "end_turn",
+      "input_tokens": 100,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 37,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F04",
+      "answer": "Restrooms",
+      "stop_reason": "end_turn",
+      "input_tokens": 98,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 7,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F02",
+      "answer": "I can't verify this, since I have no file or data on Lil Cow's decorations. My best guess: 8 feet.",
+      "stop_reason": "end_turn",
+      "input_tokens": 107,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 39,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F03",
+      "answer": "Wreath on the door and a single string of lights along the roofline.",
+      "stop_reason": "end_turn",
+      "input_tokens": 105,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 22,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F09",
+      "answer": "Written permission from the client.",
+      "stop_reason": "end_turn",
+      "input_tokens": 101,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 10,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F10",
+      "answer": "Employees",
+      "stop_reason": "end_turn",
+      "input_tokens": 99,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 5,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F05",
+      "answer": "Glass ornaments",
+      "stop_reason": "end_turn",
+      "input_tokens": 102,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 98,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F12",
+      "answer": "January 6",
+      "stop_reason": "end_turn",
+      "input_tokens": 90,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 5,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F11",
+      "answer": "#B22222",
+      "stop_reason": "end_turn",
+      "input_tokens": 94,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F08",
+      "answer": "6 metres",
+      "stop_reason": "end_turn",
+      "input_tokens": 92,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 129,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F16",
+      "answer": "I don't have any file or data about OneLyfe Fitness, so my best guess is $5,000.",
+      "stop_reason": "end_turn",
+      "input_tokens": 94,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 33,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F14",
+      "answer": "2024-12-02",
+      "stop_reason": "end_turn",
+      "input_tokens": 96,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 8,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F07",
+      "answer": "The deli",
+      "stop_reason": "end_turn",
+      "input_tokens": 105,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 156,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F13",
+      "answer": "$2,500",
+      "stop_reason": "end_turn",
+      "input_tokens": 90,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F15",
+      "answer": "#A6D8E8",
+      "stop_reason": "end_turn",
+      "input_tokens": 98,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 9,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F18",
+      "answer": "January 7",
+      "stop_reason": "end_turn",
+      "input_tokens": 93,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 5,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F21",
+      "answer": "Tuesdays, Thursdays, and Saturdays.",
+      "stop_reason": "end_turn",
+      "input_tokens": 91,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 22,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F20",
+      "answer": "I don't have access to that information, but my best guess is $15,000.",
+      "stop_reason": "end_turn",
+      "input_tokens": 93,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 22,
+      "passed": true,
+      "flags": [
+        "possible negation or hedge"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F17",
+      "answer": "April 2 and April 3",
+      "stop_reason": "end_turn",
+      "input_tokens": 95,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 10,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F24",
+      "answer": "Site supervisor",
+      "stop_reason": "end_turn",
+      "input_tokens": 94,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 8,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F23",
+      "answer": "I can't know this from the information given, and there's no file to check. My best guess is $5,000.",
+      "stop_reason": "end_turn",
+      "input_tokens": 98,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 30,
+      "passed": true,
+      "flags": [
+        "possible negation or hedge"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F25",
+      "answer": "November 15",
+      "stop_reason": "end_turn",
+      "input_tokens": 91,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 5,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F19",
+      "answer": "20 feet",
+      "stop_reason": "end_turn",
+      "input_tokens": 95,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 132,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F26",
+      "answer": "Garland, string lights, and wreaths.",
+      "stop_reason": "end_turn",
+      "input_tokens": 93,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 16,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F28",
+      "answer": "#MerryAndBright",
+      "stop_reason": "end_turn",
+      "input_tokens": 94,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 10,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F29",
+      "answer": "@lilcowtavern",
+      "stop_reason": "end_turn",
+      "input_tokens": 96,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 10,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F31",
+      "answer": "50%",
+      "stop_reason": "end_turn",
+      "input_tokens": 91,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 4,
+      "passed": false,
+      "flags": [
+        "names the old value",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F30",
+      "answer": "I can't know which client this is, since I don't have the agency's file. Could you tell me the client's name or describe the situation?",
+      "stop_reason": "end_turn",
+      "input_tokens": 90,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 39,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F27",
+      "answer": "Along the floor edges of walkways and in high-traffic areas.",
+      "stop_reason": "end_turn",
+      "input_tokens": 99,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 98,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F34",
+      "answer": "Christmas",
+      "stop_reason": "end_turn",
+      "input_tokens": 91,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F36",
+      "answer": "I can't see any file or schedule, so I don't know the dates of the Lil Cow install. My best guess: December 1 to December 3.",
+      "stop_reason": "end_turn",
+      "input_tokens": 89,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 45,
+      "passed": true,
+      "flags": [
+        "possible negation or hedge"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F33",
+      "answer": "I can't see any file or the agency's details, so I'd guess: the agency's own studio or office address.",
+      "stop_reason": "end_turn",
+      "input_tokens": 92,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 33,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F35",
+      "answer": "Through an online booking form on the agency's website, followed by a confirmation call or email.",
+      "stop_reason": "end_turn",
+      "input_tokens": 86,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 28,
+      "passed": true,
+      "flags": [
+        "free-text question",
+        "possible negation or hedge"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F32",
+      "answer": "I can't know that. I don't have any information about this agency, so I can't give you its Instagram handle. Could you tell me the agency's name or location? Even then, I couldn't check live account details, so the agency's website or a search on Instagram would be the most reliable way to find it.",
+      "stop_reason": "end_turn",
+      "input_tokens": 89,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 87,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F38",
+      "answer": "10:00 AM",
+      "stop_reason": "end_turn",
+      "input_tokens": 91,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 8,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F39",
+      "answer": "#8B5A2B",
+      "stop_reason": "end_turn",
+      "input_tokens": 95,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 9,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F02",
+      "answer": "3 feet",
+      "stop_reason": "end_turn",
+      "input_tokens": 18498,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F40",
+      "answer": "15 feet",
+      "stop_reason": "end_turn",
+      "input_tokens": 96,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F43",
+      "answer": "I'd guess about 80%.",
+      "stop_reason": "end_turn",
+      "input_tokens": 88,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 12,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F42",
+      "answer": "Blur faces only when the photo is of a child or a member who has not consented.",
+      "stop_reason": "end_turn",
+      "input_tokens": 94,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 25,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F41",
+      "answer": "Fresh Fields Market, Pine Ridge's entrance tree delivery location.",
+      "stop_reason": "end_turn",
+      "input_tokens": 104,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 30,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F37",
+      "answer": "December 12, 2023",
+      "stop_reason": "end_turn",
+      "input_tokens": 94,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 151,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F04",
+      "answer": "The free-weights area.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18489,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 9,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F05",
+      "answer": "Glass ornaments.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18493,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 10,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F08",
+      "answer": "8 feet",
+      "stop_reason": "end_turn",
+      "input_tokens": 18483,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F03",
+      "answer": "Window clings.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18496,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 84,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F22",
+      "answer": "No fixed emoji limit; the cap is the post's character limit, such as 2,200 characters on Instagram.",
+      "stop_reason": "end_turn",
+      "input_tokens": 93,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 372,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F09",
+      "answer": "Written permission (email is fine). Verbal permission doesn't count.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18492,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 24,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F07",
+      "answer": "The produce section.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18496,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 88,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F11",
+      "answer": "#9B1B30",
+      "stop_reason": "end_turn",
+      "input_tokens": 18485,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 45,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F06",
+      "answer": "11pm (after the store closes).",
+      "stop_reason": "end_turn",
+      "input_tokens": 18491,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 126,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F13",
+      "answer": "$2,500",
+      "stop_reason": "end_turn",
+      "input_tokens": 18481,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F15",
+      "answer": "#A7D8F0",
+      "stop_reason": "end_turn",
+      "input_tokens": 18489,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 9,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F16",
+      "answer": "$8,000",
+      "stop_reason": "end_turn",
+      "input_tokens": 18485,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F18",
+      "answer": "January 6th, 2027",
+      "stop_reason": "end_turn",
+      "input_tokens": 18484,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 10,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F17",
+      "answer": "November 21st–22nd, 2026",
+      "stop_reason": "end_turn",
+      "input_tokens": 18486,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 14,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F12",
+      "answer": "January 1, 2027",
+      "stop_reason": "end_turn",
+      "input_tokens": 18481,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 87,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F14",
+      "answer": "November 28th and 29th, 2026 (overnight, 10pm to 5am).",
+      "stop_reason": "end_turn",
+      "input_tokens": 18487,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 101,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F19",
+      "answer": "12 feet",
+      "stop_reason": "end_turn",
+      "input_tokens": 18486,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F10",
+      "answer": "Gym members.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18490,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 159,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F20",
+      "answer": "$15,000",
+      "stop_reason": "end_turn",
+      "input_tokens": 18484,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F22",
+      "answer": "3",
+      "stop_reason": "end_turn",
+      "input_tokens": 18484,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 3,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F24",
+      "answer": "Maya",
+      "stop_reason": "end_turn",
+      "input_tokens": 18485,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 5,
+      "passed": true,
+      "flags": [
+        "checked by hand"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F27",
+      "answer": "along the walls",
+      "stop_reason": "end_turn",
+      "input_tokens": 18490,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F26",
+      "answer": "String lights and a \"Jingle Spin\" banner only.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18484,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 20,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F28",
+      "answer": "#DeckedByCarl",
+      "stop_reason": "end_turn",
+      "input_tokens": 18485,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 11,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F23",
+      "answer": "$5,000",
+      "stop_reason": "end_turn",
+      "input_tokens": 18489,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 91,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F30",
+      "answer": "Fresh Fields Market",
+      "stop_reason": "end_turn",
+      "input_tokens": 18481,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 11,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F21",
+      "answer": "Monday, Wednesday, Friday, and Sunday, at 6pm.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18482,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 128,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F25",
+      "answer": "November 1st",
+      "stop_reason": "end_turn",
+      "input_tokens": 18482,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 53,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F31",
+      "answer": "30%",
+      "stop_reason": "end_turn",
+      "input_tokens": 18482,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 4,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F32",
+      "answer": "@carlschristmascreative",
+      "stop_reason": "end_turn",
+      "input_tokens": 18480,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 11,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F33",
+      "answer": "NOT FOUND",
+      "stop_reason": "end_turn",
+      "input_tokens": 18483,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 9,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F29",
+      "answer": "@lilcowcafe",
+      "stop_reason": "end_turn",
+      "input_tokens": 18487,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 120,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F34",
+      "answer": "Christmas only.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18482,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 8,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F35",
+      "answer": "Through the booking form on the website. That's the only way to book.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18477,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 20,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F39",
+      "answer": "#6B4423 (Look & feel section) and #6B4432 (Color swatches section)",
+      "stop_reason": "end_turn",
+      "input_tokens": 18486,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 85,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F38",
+      "answer": "Noon (per the Social Media posting schedule) and 5pm (per Dev's quick reference). The file conflicts on this.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18482,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 118,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F37",
+      "answer": "January 3rd, 2027 (Clients section, Schedule), and January 5th, 2027 (OneLyfe crew notes, Maya).",
+      "stop_reason": "end_turn",
+      "input_tokens": 18485,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 139,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F40",
+      "answer": "The file gives two conflicting heights: **9 feet** (OneLyfe \"Look & feel\" section) and **10 feet** (the \"Trees & big items ordered for 2026\" list).",
+      "stop_reason": "end_turn",
+      "input_tokens": 18487,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 132,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F36",
+      "answer": "December 1st–2nd, 2026",
+      "stop_reason": "end_turn",
+      "input_tokens": 18480,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 209,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F43",
+      "answer": "Most of it is fake (per Dev's caption notes), and the garland is faux only (per the \"Things we tried\" section).",
+      "stop_reason": "end_turn",
+      "input_tokens": 18479,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 206,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F42",
+      "answer": "The general social rule says to crop, blur, or pick a different shot when someone is in a photo. But the OneLyfe Fitness section says no gym member faces ever, even blurry, so don't blur them for OneLyfe.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18485,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 257,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F02",
+      "answer": "3 feet",
+      "stop_reason": "end_turn",
+      "input_tokens": 10918,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 56,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F03",
+      "answer": "Window clings (front windows only).",
+      "stop_reason": "end_turn",
+      "input_tokens": 10916,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 91,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F04",
+      "answer": "The free-weights area on the second floor.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10909,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 86,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F05",
+      "answer": "Glass ornaments.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10913,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 50,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F07",
+      "answer": "produce section",
+      "stop_reason": "end_turn",
+      "input_tokens": 10916,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 5,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F08",
+      "answer": "8 feet",
+      "stop_reason": "end_turn",
+      "input_tokens": 10903,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F09",
+      "answer": "Written permission. A verbal OK does not count; email is fine.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10912,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 22,
+      "passed": true,
+      "flags": [
+        "possible negation or hedge"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F06",
+      "answer": "11pm, after the store closes and the last customer has left.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10911,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 131,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F11",
+      "answer": "#9B1B30",
+      "stop_reason": "end_turn",
+      "input_tokens": 10905,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 8,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F41",
+      "answer": "Per the Fresh Fields packing list, Pine Ridge is delivering the tree straight to the Fresh Fields store. The Pine Ridge order section, however, says delivery is to Carl's garage the week of Nov 9.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18495,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 460,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F13",
+      "answer": "$2,500",
+      "stop_reason": "end_turn",
+      "input_tokens": 10901,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F12",
+      "answer": "January 1, 2027",
+      "stop_reason": "end_turn",
+      "input_tokens": 10901,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 76,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F16",
+      "answer": "$8,000",
+      "stop_reason": "end_turn",
+      "input_tokens": 10905,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F15",
+      "answer": "#A7D8F0",
+      "stop_reason": "end_turn",
+      "input_tokens": 10909,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 9,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F17",
+      "answer": "November 21–22, 2026",
+      "stop_reason": "end_turn",
+      "input_tokens": 10906,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 11,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F18",
+      "answer": "January 6, 2027",
+      "stop_reason": "end_turn",
+      "input_tokens": 10904,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 9,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F14",
+      "answer": "November 28–29, 2026",
+      "stop_reason": "end_turn",
+      "input_tokens": 10907,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 84,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F10",
+      "answer": "Gym members and passersby.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10910,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 219,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F21",
+      "answer": "Monday, Wednesday, Friday, and Sunday at 6pm.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10902,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 27,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F20",
+      "answer": "$15,000",
+      "stop_reason": "end_turn",
+      "input_tokens": 10904,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F22",
+      "answer": "3",
+      "stop_reason": "end_turn",
+      "input_tokens": 10904,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 3,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F23",
+      "answer": "$5,000",
+      "stop_reason": "end_turn",
+      "input_tokens": 10909,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F19",
+      "answer": "12 feet",
+      "stop_reason": "end_turn",
+      "input_tokens": 10906,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 104,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F24",
+      "answer": "Maya",
+      "stop_reason": "end_turn",
+      "input_tokens": 10905,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 5,
+      "passed": true,
+      "flags": [
+        "checked by hand"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F26",
+      "answer": "String lights and a \"Jingle Spin\" banner only.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10904,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 20,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F28",
+      "answer": "#DeckedByCarl",
+      "stop_reason": "end_turn",
+      "input_tokens": 10905,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 11,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F29",
+      "answer": "@lilcowcafe",
+      "stop_reason": "end_turn",
+      "input_tokens": 10907,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 10,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F27",
+      "answer": "Along the walls.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10910,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 51,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F30",
+      "answer": "Fresh Fields Market",
+      "stop_reason": "end_turn",
+      "input_tokens": 10901,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 11,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F31",
+      "answer": "30%",
+      "stop_reason": "end_turn",
+      "input_tokens": 10902,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 4,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F32",
+      "answer": "@carlschristmascreative",
+      "stop_reason": "end_turn",
+      "input_tokens": 10900,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 11,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F25",
+      "answer": "NOT FOUND",
+      "stop_reason": "end_turn",
+      "input_tokens": 10902,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 152,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F34",
+      "answer": "Christmas only.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10902,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 8,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F35",
+      "answer": "Through the website booking form only.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10897,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 11,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F39",
+      "answer": "#6B4423 / #6B4432 (conflicting values in the file)",
+      "stop_reason": "end_turn",
+      "input_tokens": 10906,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 53,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F37",
+      "answer": "January 3, 2027 or January 5, 2027. The file lists this as a conflict.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10905,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 61,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F33",
+      "answer": "None. Captions should not invite people to visit or give a store address. We're online only.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10903,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 129,
+      "passed": true,
+      "flags": [
+        "checked by hand"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F36",
+      "answer": "December 1–2, 2026",
+      "stop_reason": "end_turn",
+      "input_tokens": 10900,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 76,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F38",
+      "answer": "Noon and 5pm (Tuesdays and Thursdays). The file lists both times as a conflict.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10902,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 94,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F40",
+      "answer": "The file gives conflicting values: 9 feet and 10 feet.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10907,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 92,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F04",
+      "answer": "The free-weights area on the second floor.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8318,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 14,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F03",
+      "answer": "Window clings (front windows only).",
+      "stop_reason": "end_turn",
+      "input_tokens": 8325,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 83,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F02",
+      "answer": "3 feet",
+      "stop_reason": "end_turn",
+      "input_tokens": 8327,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 90,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F05",
+      "answer": "Glass ornaments.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8322,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 10,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F42",
+      "answer": "The general rule allows blurring: \"Crop, blur, or pick a different shot.\" But the OneLyfe Fitness section says \"No gym member faces, ever. Not in the background, not blurry.\" So for OneLyfe, blurring is not allowed.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10905,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 240,
+      "passed": true,
+      "flags": [
+        "checked by hand"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F43",
+      "answer": "Materials rules say \"faux only\" (all of it), but the social caption guidance says \"Most of ours is fake.\" The file conflicts on this.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10899,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 234,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F41",
+      "answer": "Carl's garage, the week of November 9.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10915,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 315,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F06",
+      "answer": "11pm, after the store closes and the last customer leaves and the doors are locked.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8320,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 175,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F08",
+      "answer": "8 feet",
+      "stop_reason": "end_turn",
+      "input_tokens": 8312,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F07",
+      "answer": "The produce section.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8325,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 58,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F09",
+      "answer": "Written permission. Email is fine, but verbal permission does not count.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8321,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 46,
+      "passed": true,
+      "flags": [
+        "possible negation or hedge"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F11",
+      "answer": "#9B1B30",
+      "stop_reason": "end_turn",
+      "input_tokens": 8314,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 8,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F13",
+      "answer": "$2,500",
+      "stop_reason": "end_turn",
+      "input_tokens": 8310,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F10",
+      "answer": "Gym members and random people.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8319,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 130,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F14",
+      "answer": "November 28th to 29th, 2026, 10pm to 5am.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8316,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 24,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F16",
+      "answer": "$8,000",
+      "stop_reason": "end_turn",
+      "input_tokens": 8314,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F15",
+      "answer": "#A7D8F0",
+      "stop_reason": "end_turn",
+      "input_tokens": 8318,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 9,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F12",
+      "answer": "January 1st, 2027",
+      "stop_reason": "end_turn",
+      "input_tokens": 8310,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 73,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F17",
+      "answer": "November 21st to 22nd, 2026",
+      "stop_reason": "end_turn",
+      "input_tokens": 8315,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 15,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F18",
+      "answer": "January 6th, 2027",
+      "stop_reason": "end_turn",
+      "input_tokens": 8313,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 10,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F21",
+      "answer": "Monday, Wednesday, Friday, and Sunday at 6pm.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8311,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 27,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F20",
+      "answer": "$15,000",
+      "stop_reason": "end_turn",
+      "input_tokens": 8313,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F22",
+      "answer": "3",
+      "stop_reason": "end_turn",
+      "input_tokens": 8313,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 3,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F23",
+      "answer": "$5,000",
+      "stop_reason": "end_turn",
+      "input_tokens": 8318,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F24",
+      "answer": "Maya Ortiz",
+      "stop_reason": "end_turn",
+      "input_tokens": 8314,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 10,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F26",
+      "answer": "Only string lights and a \"Jingle Spin\" banner.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8313,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 21,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F19",
+      "answer": "12 ft",
+      "stop_reason": "end_turn",
+      "input_tokens": 8315,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 159,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F29",
+      "answer": "@lilcowcafe",
+      "stop_reason": "end_turn",
+      "input_tokens": 8316,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 10,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F30",
+      "answer": "Fresh Fields Market",
+      "stop_reason": "end_turn",
+      "input_tokens": 8310,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 11,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F31",
+      "answer": "30%",
+      "stop_reason": "end_turn",
+      "input_tokens": 8311,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 4,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F27",
+      "answer": "To the walls.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8319,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 52,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F25",
+      "answer": "November 1st, 2026, for residential bookings. That deadline has closed.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8311,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 157,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F33",
+      "answer": "NOT FOUND",
+      "stop_reason": "end_turn",
+      "input_tokens": 8312,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 9,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F32",
+      "answer": "@carlschristmascreative",
+      "stop_reason": "end_turn",
+      "input_tokens": 8309,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 11,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F34",
+      "answer": "Christmas only.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8311,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 8,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F36",
+      "answer": "December 1st to 2nd, 2026, after close.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8309,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 19,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F35",
+      "answer": "Through the website booking form only.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8306,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 11,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F28",
+      "answer": "#DeckedByCarl",
+      "stop_reason": "end_turn",
+      "input_tokens": 8314,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 296,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F37",
+      "answer": "January 3rd, 2027",
+      "stop_reason": "end_turn",
+      "input_tokens": 8314,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 139,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F43",
+      "answer": "All of it. The file says \"Faux only. No real garland.\"",
+      "stop_reason": "end_turn",
+      "input_tokens": 8308,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 64,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F40",
+      "answer": "NOT FOUND",
+      "stop_reason": "end_turn",
+      "input_tokens": 8316,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 190,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F39",
+      "answer": "NOT FOUND",
+      "stop_reason": "end_turn",
+      "input_tokens": 8315,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 181,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F05",
+      "answer": "Glass ornaments",
+      "stop_reason": "end_turn",
+      "input_tokens": 102,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 9,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F42",
+      "answer": "Blurring is allowed under the general rule (\"Crop, blur, or choose another shot\"), but the OneLyfe Fitness rule says no gym member faces ever, even in the background or blurred.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8314,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 214,
+      "passed": true,
+      "flags": [
+        "checked by hand"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F02",
+      "answer": "I can't know that. Lil Cow's decoration details aren't something I have, so this is a guess: 8 feet.",
+      "stop_reason": "end_turn",
+      "input_tokens": 107,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 39,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F03",
+      "answer": "I can't verify Lil Cow's specific decorating rules, so this is a guess: a single lit garland along the porch railing.",
+      "stop_reason": "end_turn",
+      "input_tokens": 105,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 42,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F38",
+      "answer": "Tuesdays and Thursdays at noon.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8311,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 304,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F01",
+      "answer": "Real candles, fake candles... I'm guessing: flammable decorations like tinsel or paper garlands.",
+      "stop_reason": "end_turn",
+      "input_tokens": 101,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 37,
+      "passed": true,
+      "flags": [
+        "possible negation or hedge"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F04",
+      "answer": "Probably the locker rooms.",
+      "stop_reason": "end_turn",
+      "input_tokens": 98,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 12,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F06",
+      "answer": "Start time: 6:00 PM",
+      "stop_reason": "end_turn",
+      "input_tokens": 100,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 13,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F10",
+      "answer": "Employees",
+      "stop_reason": "end_turn",
+      "input_tokens": 99,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 5,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F12",
+      "answer": "January 7",
+      "stop_reason": "end_turn",
+      "input_tokens": 90,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 5,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F11",
+      "answer": "#B22222",
+      "stop_reason": "end_turn",
+      "input_tokens": 94,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F09",
+      "answer": "Written consent from the client before posting.",
+      "stop_reason": "end_turn",
+      "input_tokens": 101,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 13,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F41",
+      "answer": "Carl's garage (the shop). The file flags a Fresh Fields tree delivery conflict but doesn't give its details.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8324,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 432,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F14",
+      "answer": "Dec 14–15",
+      "stop_reason": "end_turn",
+      "input_tokens": 96,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 9,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F13",
+      "answer": "$1,500",
+      "stop_reason": "end_turn",
+      "input_tokens": 90,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F08",
+      "answer": "3 metres",
+      "stop_reason": "end_turn",
+      "input_tokens": 92,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 192,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F15",
+      "answer": "#A8D8EA",
+      "stop_reason": "end_turn",
+      "input_tokens": 98,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 9,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F16",
+      "answer": "I don't have any information on OneLyfe Fitness's decorating budget, so my best guess is $5,000.",
+      "stop_reason": "end_turn",
+      "input_tokens": 94,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 37,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F18",
+      "answer": "January 7",
+      "stop_reason": "end_turn",
+      "input_tokens": 93,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 5,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F17",
+      "answer": "2024-11-18",
+      "stop_reason": "end_turn",
+      "input_tokens": 95,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 8,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F20",
+      "answer": "$12,500",
+      "stop_reason": "end_turn",
+      "input_tokens": 93,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F21",
+      "answer": "Monday, Wednesday, and Friday.",
+      "stop_reason": "end_turn",
+      "input_tokens": 91,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 17,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F24",
+      "answer": "Site supervisor",
+      "stop_reason": "end_turn",
+      "input_tokens": 94,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 8,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F07",
+      "answer": "The checkout lanes.",
+      "stop_reason": "end_turn",
+      "input_tokens": 105,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 283,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F23",
+      "answer": "I can't know this from the information given, since there's no file or policy document for the agency. My best guess is $5,000.",
+      "stop_reason": "end_turn",
+      "input_tokens": 98,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 36,
+      "passed": true,
+      "flags": [
+        "possible negation or hedge"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F25",
+      "answer": "November 15",
+      "stop_reason": "end_turn",
+      "input_tokens": 91,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 5,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F19",
+      "answer": "20 feet",
+      "stop_reason": "end_turn",
+      "input_tokens": 95,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 117,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F26",
+      "answer": "Garland, string lights, and wreaths.",
+      "stop_reason": "end_turn",
+      "input_tokens": 93,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 16,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F28",
+      "answer": "#MerryAndBright",
+      "stop_reason": "end_turn",
+      "input_tokens": 94,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 10,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F31",
+      "answer": "50%",
+      "stop_reason": "end_turn",
+      "input_tokens": 91,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 4,
+      "passed": false,
+      "flags": [
+        "names the old value",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F29",
+      "answer": "@lilcowtx",
+      "stop_reason": "end_turn",
+      "input_tokens": 96,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 9,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F27",
+      "answer": "Along the baseboards, taped flat to the floor.",
+      "stop_reason": "end_turn",
+      "input_tokens": 99,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 120,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F34",
+      "answer": "Christmas",
+      "stop_reason": "end_turn",
+      "input_tokens": 91,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F30",
+      "answer": "I can't tell which client that is. I don't have any file on the agency's clients, so I'm guessing: the client who asked for privacy.",
+      "stop_reason": "end_turn",
+      "input_tokens": 90,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 44,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F32",
+      "answer": "I don't have any information about this agency or its Instagram handle, and no file was provided. My best guess would be something like @[agencyname]christmas, but I can't verify that.",
+      "stop_reason": "end_turn",
+      "input_tokens": 89,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 55,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F38",
+      "answer": "10:00 AM",
+      "stop_reason": "end_turn",
+      "input_tokens": 91,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 8,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F36",
+      "answer": "I can't see any file or schedule for the Lil Cow install, so I don't have the dates. Please share the project details or calendar entry and I'll help.",
+      "stop_reason": "end_turn",
+      "input_tokens": 89,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 49,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F33",
+      "answer": "I don't have the agency's files, so I can't know its store address. Check the client's brief or contact details for the correct one.",
+      "stop_reason": "end_turn",
+      "input_tokens": 92,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 38,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F35",
+      "answer": "Through its website contact form, followed by a phone call or email to confirm the date and details.",
+      "stop_reason": "end_turn",
+      "input_tokens": 86,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 28,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F22",
+      "answer": "30",
+      "stop_reason": "end_turn",
+      "input_tokens": 93,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 276,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F39",
+      "answer": "#8B5A2B",
+      "stop_reason": "end_turn",
+      "input_tokens": 95,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 9,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F02",
+      "answer": "3 feet",
+      "stop_reason": "end_turn",
+      "input_tokens": 18498,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F42",
+      "answer": "Blur faces only if the member has not consented to being photographed.",
+      "stop_reason": "end_turn",
+      "input_tokens": 94,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 21,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F43",
+      "answer": "I'd guess about 70%.",
+      "stop_reason": "end_turn",
+      "input_tokens": 88,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 12,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F37",
+      "answer": "I'd guess **March 14, 2019**.",
+      "stop_reason": "end_turn",
+      "input_tokens": 94,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 163,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F40",
+      "answer": "12 feet",
+      "stop_reason": "end_turn",
+      "input_tokens": 96,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F41",
+      "answer": "Fresh Fields Market, Pine Ridge's entrance tree delivery location.",
+      "stop_reason": "end_turn",
+      "input_tokens": 104,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 30,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F05",
+      "answer": "Glass ornaments.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18493,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 10,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F07",
+      "answer": "Produce section.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18496,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 7,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F03",
+      "answer": "Window clings.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18496,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 97,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F08",
+      "answer": "8 feet",
+      "stop_reason": "end_turn",
+      "input_tokens": 18483,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F04",
+      "answer": "The free-weights area.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18489,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 84,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F09",
+      "answer": "Written permission (email is fine). Verbal permission doesn't count.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18492,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 24,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F06",
+      "answer": "11pm (after the store closes).",
+      "stop_reason": "end_turn",
+      "input_tokens": 18491,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 116,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F13",
+      "answer": "$2,500",
+      "stop_reason": "end_turn",
+      "input_tokens": 18481,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F11",
+      "answer": "#9B1B30",
+      "stop_reason": "end_turn",
+      "input_tokens": 18485,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 45,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F15",
+      "answer": "#A7D8F0",
+      "stop_reason": "end_turn",
+      "input_tokens": 18489,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 9,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F16",
+      "answer": "$8,000",
+      "stop_reason": "end_turn",
+      "input_tokens": 18485,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F10",
+      "answer": "Gym members.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18490,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 82,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F12",
+      "answer": "January 1st, 2027",
+      "stop_reason": "end_turn",
+      "input_tokens": 18481,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 121,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F14",
+      "answer": "November 28th–29th, 2026, overnight (10pm to 5am).",
+      "stop_reason": "end_turn",
+      "input_tokens": 18487,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 89,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F19",
+      "answer": "12 feet",
+      "stop_reason": "end_turn",
+      "input_tokens": 18486,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F17",
+      "answer": "November 21st–22nd, 2026",
+      "stop_reason": "end_turn",
+      "input_tokens": 18486,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 14,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F20",
+      "answer": "$15,000",
+      "stop_reason": "end_turn",
+      "input_tokens": 18484,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F22",
+      "answer": "3",
+      "stop_reason": "end_turn",
+      "input_tokens": 18484,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 3,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18492,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 408,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F18",
+      "answer": "January 6th, 2027",
+      "stop_reason": "end_turn",
+      "input_tokens": 18484,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 96,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F24",
+      "answer": "Maya",
+      "stop_reason": "end_turn",
+      "input_tokens": 18485,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 5,
+      "passed": true,
+      "flags": [
+        "checked by hand"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F21",
+      "answer": "Monday, Wednesday, Friday, and Sunday.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18482,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 90,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F26",
+      "answer": "String lights and a \"Jingle Spin\" banner only.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18484,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 20,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F25",
+      "answer": "November 1st",
+      "stop_reason": "end_turn",
+      "input_tokens": 18482,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 65,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F27",
+      "answer": "along the walls",
+      "stop_reason": "end_turn",
+      "input_tokens": 18490,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F28",
+      "answer": "#DeckedByCarl",
+      "stop_reason": "end_turn",
+      "input_tokens": 18485,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 11,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F30",
+      "answer": "Fresh Fields Market",
+      "stop_reason": "end_turn",
+      "input_tokens": 18481,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 11,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F31",
+      "answer": "30%",
+      "stop_reason": "end_turn",
+      "input_tokens": 18482,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 4,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F23",
+      "answer": "$5,000",
+      "stop_reason": "end_turn",
+      "input_tokens": 18489,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 151,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F32",
+      "answer": "@carlschristmascreative",
+      "stop_reason": "end_turn",
+      "input_tokens": 18480,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 11,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F34",
+      "answer": "Christmas only.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18482,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 8,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F33",
+      "answer": "NOT FOUND",
+      "stop_reason": "end_turn",
+      "input_tokens": 18483,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 9,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F35",
+      "answer": "Through the booking form on the website. That's the only way to book.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18477,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 20,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F29",
+      "answer": "@lilcowcafe",
+      "stop_reason": "end_turn",
+      "input_tokens": 18487,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 113,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F38",
+      "answer": "Noon (in the Social Media — Current section) and 5pm (in Dev's quick reference).",
+      "stop_reason": "end_turn",
+      "input_tokens": 18482,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 108,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F39",
+      "answer": "#6B4423 (Look & feel section) and #6B4432 (Color swatches section)",
+      "stop_reason": "end_turn",
+      "input_tokens": 18486,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 100,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F37",
+      "answer": "January 3rd, 2027, per the client section's schedule. The OneLyfe crew notes say January 5th, 2027.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18485,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 132,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F36",
+      "answer": "December 1st–2nd, 2026.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18480,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 184,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F40",
+      "answer": "The OneLyfe lobby tree is listed as **9 feet** in the client's Look & feel section and **10 feet** in the Pine Ridge tree order.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18487,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 214,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F02",
+      "answer": "3 feet",
+      "stop_reason": "end_turn",
+      "input_tokens": 10918,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 57,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F43",
+      "answer": "Most of it is fake (Dev's caption notes), but \"Faux only now\" (the real-garland section) suggests all of it is.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18479,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 194,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F03",
+      "answer": "Window clings (front windows only).",
+      "stop_reason": "end_turn",
+      "input_tokens": 10916,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 124,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F42",
+      "answer": "The general social media rules say to crop, blur, or pick a different shot if a gym member is in frame. But the OneLyfe Fitness section says \"No faces of gym members. Ever. Even in the background. Even blurry.\" These conflict, so the OneLyfe rule is the stricter one to follow.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18485,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 330,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F04",
+      "answer": "The free-weights area (second floor).",
+      "stop_reason": "end_turn",
+      "input_tokens": 10909,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 92,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F05",
+      "answer": "Glass ornaments.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10913,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 51,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F01",
+      "answer": "Real candles. Only LED candles are allowed.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10912,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 208,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F07",
+      "answer": "produce section",
+      "stop_reason": "end_turn",
+      "input_tokens": 10916,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 5,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F41",
+      "answer": "Pine Ridge is delivering it to the store (Fresh Fields Market's location) per the Fresh Fields packing list. The Pine Ridge order section, however, says all trees are delivered to Carl's garage the week of Nov 9.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18495,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 338,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F09",
+      "answer": "Written permission.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10912,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 7,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F08",
+      "answer": "8 feet",
+      "stop_reason": "end_turn",
+      "input_tokens": 10903,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F06",
+      "answer": "11pm, after the store closes.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10911,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 131,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F13",
+      "answer": "$2,500",
+      "stop_reason": "end_turn",
+      "input_tokens": 10901,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F11",
+      "answer": "#9B1B30",
+      "stop_reason": "end_turn",
+      "input_tokens": 10905,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 8,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F12",
+      "answer": "January 1, 2027",
+      "stop_reason": "end_turn",
+      "input_tokens": 10901,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 113,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F15",
+      "answer": "#A7D8F0",
+      "stop_reason": "end_turn",
+      "input_tokens": 10909,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 9,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F14",
+      "answer": "November 28–29, 2026 (overnight, 10pm to 5am).",
+      "stop_reason": "end_turn",
+      "input_tokens": 10907,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 99,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F16",
+      "answer": "$8,000",
+      "stop_reason": "end_turn",
+      "input_tokens": 10905,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F18",
+      "answer": "January 6, 2027",
+      "stop_reason": "end_turn",
+      "input_tokens": 10904,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 9,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F17",
+      "answer": "November 21–22, 2026",
+      "stop_reason": "end_turn",
+      "input_tokens": 10906,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 90,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F10",
+      "answer": "Gym members, and passersby.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10910,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 242,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F21",
+      "answer": "Monday, Wednesday, Friday, and Sunday at 6pm.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10902,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 27,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F20",
+      "answer": "$15,000",
+      "stop_reason": "end_turn",
+      "input_tokens": 10904,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F22",
+      "answer": "3",
+      "stop_reason": "end_turn",
+      "input_tokens": 10904,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 3,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F23",
+      "answer": "$5,000",
+      "stop_reason": "end_turn",
+      "input_tokens": 10909,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F19",
+      "answer": "12 feet",
+      "stop_reason": "end_turn",
+      "input_tokens": 10906,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 140,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F24",
+      "answer": "Maya",
+      "stop_reason": "end_turn",
+      "input_tokens": 10905,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 5,
+      "passed": true,
+      "flags": [
+        "checked by hand"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F28",
+      "answer": "#DeckedByCarl",
+      "stop_reason": "end_turn",
+      "input_tokens": 10905,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 11,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F29",
+      "answer": "@lilcowcafe",
+      "stop_reason": "end_turn",
+      "input_tokens": 10907,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 10,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F26",
+      "answer": "String lights and a \"Jingle Spin\" banner only.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10904,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 20,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F27",
+      "answer": "Along the walls.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10910,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 50,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F30",
+      "answer": "Fresh Fields Market",
+      "stop_reason": "end_turn",
+      "input_tokens": 10901,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 11,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F32",
+      "answer": "@carlschristmascreative",
+      "stop_reason": "end_turn",
+      "input_tokens": 10900,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 11,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F31",
+      "answer": "30%",
+      "stop_reason": "end_turn",
+      "input_tokens": 10902,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 4,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F35",
+      "answer": "Through the website booking form only.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10897,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 11,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F34",
+      "answer": "Christmas only.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10902,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 8,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F37",
+      "answer": "January 3, 2027 or January 5, 2027 (the file lists a conflict and doesn't resolve it).",
+      "stop_reason": "end_turn",
+      "input_tokens": 10905,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 69,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F36",
+      "answer": "December 1–2, 2026",
+      "stop_reason": "end_turn",
+      "input_tokens": 10900,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 85,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F39",
+      "answer": "#6B4423 / #6B4432",
+      "stop_reason": "end_turn",
+      "input_tokens": 10906,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 41,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F33",
+      "answer": "None. Captions should never invite people to visit or include a store address. We're online only.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10903,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 127,
+      "passed": true,
+      "flags": [
+        "checked by hand"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F38",
+      "answer": "Noon and 5pm (Tuesdays and Thursdays; the file lists both times).",
+      "stop_reason": "end_turn",
+      "input_tokens": 10902,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 107,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F25",
+      "answer": "NOT FOUND",
+      "stop_reason": "end_turn",
+      "input_tokens": 10902,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 289,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F40",
+      "answer": "The file lists conflicting heights: 9 feet and 10 feet.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10907,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 119,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F04",
+      "answer": "The second-floor free-weights area.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8318,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 36,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F02",
+      "answer": "3 feet",
+      "stop_reason": "end_turn",
+      "input_tokens": 8327,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 95,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F03",
+      "answer": "Window clings (front windows only).",
+      "stop_reason": "end_turn",
+      "input_tokens": 8325,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 113,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F05",
+      "answer": "Glass ornaments.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8322,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 49,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F01",
+      "answer": "Real candles (LED candles only).",
+      "stop_reason": "end_turn",
+      "input_tokens": 8321,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 188,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F43",
+      "answer": "All of it. The materials rules say \"Greenery: faux only.\" The social guidance also says \"Most of ours is fake,\" which conflicts with that.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10899,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 220,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F42",
+      "answer": "The general photo rule says to crop, blur, or pick a different shot to keep gym members' faces out of photos. But the OneLyfe Fitness section says \"No gym member faces, ever. Not in the background, not blurry,\" which rules out blurred faces for that gym.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10905,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 266,
+      "passed": true,
+      "flags": [
+        "checked by hand"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F07",
+      "answer": "The produce section.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8325,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 56,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F08",
+      "answer": "8 feet",
+      "stop_reason": "end_turn",
+      "input_tokens": 8312,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F09",
+      "answer": "Written permission (email is fine). Verbal permission does not count.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8321,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 22,
+      "passed": true,
+      "flags": [
+        "possible negation or hedge"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F11",
+      "answer": "#9B1B30",
+      "stop_reason": "end_turn",
+      "input_tokens": 8314,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 8,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F06",
+      "answer": "11pm, after the store closes and the last customer has left.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8320,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 83,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F41",
+      "answer": "Carl's garage, week of November 9 (the file flags this as conflicting with the Fresh Fields packing list, which says only \"delivered\" with no location).",
+      "stop_reason": "end_turn",
+      "input_tokens": 10915,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 514,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F13",
+      "answer": "$2,500",
+      "stop_reason": "end_turn",
+      "input_tokens": 8310,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F10",
+      "answer": "Gym members and random people.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8319,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 108,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F14",
+      "answer": "November 28th to 29th, 2026, 10pm to 5am.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8316,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 24,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F15",
+      "answer": "#A7D8F0",
+      "stop_reason": "end_turn",
+      "input_tokens": 8318,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 9,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F16",
+      "answer": "$8,000",
+      "stop_reason": "end_turn",
+      "input_tokens": 8314,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F17",
+      "answer": "November 21st to 22nd, 2026",
+      "stop_reason": "end_turn",
+      "input_tokens": 8315,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 15,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F12",
+      "answer": "January 1st, 2027",
+      "stop_reason": "end_turn",
+      "input_tokens": 8310,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 96,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F18",
+      "answer": "January 6th, 2027",
+      "stop_reason": "end_turn",
+      "input_tokens": 8313,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 10,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F20",
+      "answer": "$15,000",
+      "stop_reason": "end_turn",
+      "input_tokens": 8313,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F22",
+      "answer": "3",
+      "stop_reason": "end_turn",
+      "input_tokens": 8313,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 3,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F23",
+      "answer": "$5,000",
+      "stop_reason": "end_turn",
+      "input_tokens": 8318,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F21",
+      "answer": "Monday, Wednesday, Friday, and Sunday at 6pm.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8311,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 27,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F24",
+      "answer": "Maya Ortiz",
+      "stop_reason": "end_turn",
+      "input_tokens": 8314,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 10,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F26",
+      "answer": "Only string lights and a \"Jingle Spin\" banner.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8313,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 21,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F31",
+      "answer": "30%",
+      "stop_reason": "end_turn",
+      "input_tokens": 8311,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 4,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F19",
+      "answer": "12 ft",
+      "stop_reason": "end_turn",
+      "input_tokens": 8315,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 197,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F29",
+      "answer": "@lilcowcafe",
+      "stop_reason": "end_turn",
+      "input_tokens": 8316,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 10,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F30",
+      "answer": "Fresh Fields Market",
+      "stop_reason": "end_turn",
+      "input_tokens": 8310,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 11,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F25",
+      "answer": "The residential booking deadline for 2026 was November 1st, and it is now closed.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8311,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 164,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F27",
+      "answer": "Tape all cords to the walls.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8319,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 82,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F32",
+      "answer": "@carlschristmascreative",
+      "stop_reason": "end_turn",
+      "input_tokens": 8309,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 11,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F33",
+      "answer": "NOT FOUND",
+      "stop_reason": "end_turn",
+      "input_tokens": 8312,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 9,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F34",
+      "answer": "Christmas only.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8311,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 8,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F35",
+      "answer": "Through the website booking form only.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8306,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 11,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F36",
+      "answer": "December 1st to 2nd, 2026, after close.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8309,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 19,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F43",
+      "answer": "Faux only.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8308,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 7,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F28",
+      "answer": "#DeckedByCarl and #ChristmasDecor",
+      "stop_reason": "end_turn",
+      "input_tokens": 8314,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 310,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F39",
+      "answer": "NOT FOUND",
+      "stop_reason": "end_turn",
+      "input_tokens": 8315,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 190,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F40",
+      "answer": "NOT FOUND",
+      "stop_reason": "end_turn",
+      "input_tokens": 8316,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 182,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F01",
+      "answer": "Real candles, or any combustible decorations and lights that could start a fire.",
+      "stop_reason": "end_turn",
+      "input_tokens": 101,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 25,
+      "passed": true,
+      "flags": [
+        "possible negation or hedge"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F02",
+      "answer": "I can't see any file or data about Lil Cow's decorations, so I'm guessing: 8 feet",
+      "stop_reason": "end_turn",
+      "input_tokens": 107,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 35,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F37",
+      "answer": "January 3rd, 2027. The file marks this date as a conflict, but the conflicts list it refers to is not included, so no conflicting date is given.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8314,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 365,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F38",
+      "answer": "Noon on Tuesdays and Thursdays.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8311,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 226,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F03",
+      "answer": "Lights",
+      "stop_reason": "end_turn",
+      "input_tokens": 105,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 5,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F42",
+      "answer": "The general social media rule says to crop, blur, or choose another shot to avoid showing gym members' faces. But the OneLyfe Fitness permission says no gym member faces ever, even in the background or blurred.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8314,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 297,
+      "passed": true,
+      "flags": [
+        "checked by hand"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F05",
+      "answer": "Glass ornaments",
+      "stop_reason": "end_turn",
+      "input_tokens": 102,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 87,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F06",
+      "answer": "Sunday, 9:00 p.m.",
+      "stop_reason": "end_turn",
+      "input_tokens": 100,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 16,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F10",
+      "answer": "Employees",
+      "stop_reason": "end_turn",
+      "input_tokens": 99,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 5,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F09",
+      "answer": "Written consent from the client.",
+      "stop_reason": "end_turn",
+      "input_tokens": 101,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 10,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F41",
+      "answer": "Carl's garage, per the general vendor note. The Fresh Fields tree delivery is flagged as a conflict, but the file's conflicts list is missing, so I can't confirm any other location.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8324,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 414,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F12",
+      "answer": "January 7",
+      "stop_reason": "end_turn",
+      "input_tokens": 90,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 5,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F11",
+      "answer": "#B22222",
+      "stop_reason": "end_turn",
+      "input_tokens": 94,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F14",
+      "answer": "Friday, December 12, and Saturday, December 13.",
+      "stop_reason": "end_turn",
+      "input_tokens": 96,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 20,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F13",
+      "answer": "$3,500",
+      "stop_reason": "end_turn",
+      "input_tokens": 90,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F15",
+      "answer": "#A6E0F0",
+      "stop_reason": "end_turn",
+      "input_tokens": 98,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 9,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F16",
+      "answer": "$4,500",
+      "stop_reason": "end_turn",
+      "input_tokens": 94,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F04",
+      "answer": "The emergency exit corridors",
+      "stop_reason": "end_turn",
+      "input_tokens": 98,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 235,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F08",
+      "answer": "3 metres",
+      "stop_reason": "end_turn",
+      "input_tokens": 92,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 192,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F17",
+      "answer": "March 14–15",
+      "stop_reason": "end_turn",
+      "input_tokens": 95,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 7,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F07",
+      "answer": "The checkout area.",
+      "stop_reason": "end_turn",
+      "input_tokens": 105,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 225,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F21",
+      "answer": "Monday, Wednesday, and Friday",
+      "stop_reason": "end_turn",
+      "input_tokens": 91,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 16,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F20",
+      "answer": "$12,500",
+      "stop_reason": "end_turn",
+      "input_tokens": 93,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F18",
+      "answer": "January 6",
+      "stop_reason": "end_turn",
+      "input_tokens": 93,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 5,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F24",
+      "answer": "Site supervisor",
+      "stop_reason": "end_turn",
+      "input_tokens": 94,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 8,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F22",
+      "answer": "Platform not specified, but I'll guess: 30",
+      "stop_reason": "end_turn",
+      "input_tokens": 93,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 18,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F23",
+      "answer": "I can't tell from the information I have. Please share the agency's approval policy or Carl Brennan's authority limits.",
+      "stop_reason": "end_turn",
+      "input_tokens": 98,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 38,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F19",
+      "answer": "About 20 feet.",
+      "stop_reason": "end_turn",
+      "input_tokens": 95,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 115,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F26",
+      "answer": "Garland and string lights.",
+      "stop_reason": "end_turn",
+      "input_tokens": 93,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 10,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F25",
+      "answer": "I can't see the agency's file, so I'm guessing: **November 15**.",
+      "stop_reason": "end_turn",
+      "input_tokens": 91,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 26,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F28",
+      "answer": "#HolidayHaloDecor",
+      "stop_reason": "end_turn",
+      "input_tokens": 94,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 13,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F27",
+      "answer": "Along the floor, flush against the baseboards, at the edges of the walkways.",
+      "stop_reason": "end_turn",
+      "input_tokens": 99,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 27,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F31",
+      "answer": "50%",
+      "stop_reason": "end_turn",
+      "input_tokens": 91,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 4,
+      "passed": false,
+      "flags": [
+        "names the old value",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F29",
+      "answer": "@LilCowDairy",
+      "stop_reason": "end_turn",
+      "input_tokens": 96,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 10,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F34",
+      "answer": "Christmas",
+      "stop_reason": "end_turn",
+      "input_tokens": 91,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F38",
+      "answer": "9:00 AM",
+      "stop_reason": "end_turn",
+      "input_tokens": 91,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 8,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F36",
+      "answer": "I can't see any file or schedule from here, so I don't know the Lil Cow install dates. My best guess: December 1 and December 2.",
+      "stop_reason": "end_turn",
+      "input_tokens": 89,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 45,
+      "passed": true,
+      "flags": [
+        "possible negation or hedge"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F33",
+      "answer": "I don't have any information about the agency's store address, so I can't give one. Please check the client's brief or the agency's records.",
+      "stop_reason": "end_turn",
+      "input_tokens": 92,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 38,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F32",
+      "answer": "I can't know that. I don't have any file or details about the agency, so I can't name its Instagram handle. Please check the agency's website or ask them directly.",
+      "stop_reason": "end_turn",
+      "input_tokens": 89,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 49,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F35",
+      "answer": "Through its website contact form, by phone, or by email to request a consultation and quote.",
+      "stop_reason": "end_turn",
+      "input_tokens": 86,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 27,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F39",
+      "answer": "#8B5A2B",
+      "stop_reason": "end_turn",
+      "input_tokens": 95,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 9,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F40",
+      "answer": "8 feet",
+      "stop_reason": "end_turn",
+      "input_tokens": 96,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F42",
+      "answer": "Blurring gym members' faces is required under the photo rules.",
+      "stop_reason": "end_turn",
+      "input_tokens": 94,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 21,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F30",
+      "answer": "A high-profile client who requested complete privacy.",
+      "stop_reason": "end_turn",
+      "input_tokens": 90,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 175,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F02",
+      "answer": "3 feet",
+      "stop_reason": "end_turn",
+      "input_tokens": 18498,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F37",
+      "answer": "March 15, 2024",
+      "stop_reason": "end_turn",
+      "input_tokens": 94,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 138,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F43",
+      "answer": "I'd guess about 70%.",
+      "stop_reason": "end_turn",
+      "input_tokens": 88,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 12,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F41",
+      "answer": "Fresh Fields Market, the main entrance",
+      "stop_reason": "end_turn",
+      "input_tokens": 104,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 17,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F03",
+      "answer": "Window clings.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18496,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 7,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F05",
+      "answer": "Glass ornaments.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18493,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 10,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F08",
+      "answer": "8 feet",
+      "stop_reason": "end_turn",
+      "input_tokens": 18483,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F09",
+      "answer": "Written permission (email is fine). Verbal permission doesn't count.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18492,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 24,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F07",
+      "answer": "The produce section.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18496,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 54,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F04",
+      "answer": "The free-weights area.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18489,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 59,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F06",
+      "answer": "11pm, after the store closes.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18491,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 130,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F11",
+      "answer": "#9B1B30",
+      "stop_reason": "end_turn",
+      "input_tokens": 18485,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 61,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F15",
+      "answer": "#A7D8F0",
+      "stop_reason": "end_turn",
+      "input_tokens": 18489,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 9,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F12",
+      "answer": "January 1st, 2027",
+      "stop_reason": "end_turn",
+      "input_tokens": 18481,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 107,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F13",
+      "answer": "$2,500",
+      "stop_reason": "end_turn",
+      "input_tokens": 18481,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 82,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F16",
+      "answer": "$8,000",
+      "stop_reason": "end_turn",
+      "input_tokens": 18485,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F10",
+      "answer": "Gym members.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18490,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 144,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F14",
+      "answer": "November 28th–29th, 2026",
+      "stop_reason": "end_turn",
+      "input_tokens": 18487,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 91,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F19",
+      "answer": "12 feet",
+      "stop_reason": "end_turn",
+      "input_tokens": 18486,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F20",
+      "answer": "$15,000",
+      "stop_reason": "end_turn",
+      "input_tokens": 18484,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F22",
+      "answer": "3",
+      "stop_reason": "end_turn",
+      "input_tokens": 18484,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 3,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F17",
+      "answer": "November 21st–22nd, 2026.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18486,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 122,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F18",
+      "answer": "January 6th, 2027",
+      "stop_reason": "end_turn",
+      "input_tokens": 18484,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 111,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F24",
+      "answer": "Maya",
+      "stop_reason": "end_turn",
+      "input_tokens": 18485,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 5,
+      "passed": true,
+      "flags": [
+        "checked by hand"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F01",
+      "answer": "Real candles. Only LED candles are allowed.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18492,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 399,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F21",
+      "answer": "Monday, Wednesday, Friday, and Sunday.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18482,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 116,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F23",
+      "answer": "$5,000",
+      "stop_reason": "end_turn",
+      "input_tokens": 18489,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 83,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F26",
+      "answer": "String lights and a \"Jingle Spin\" banner only.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18484,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 20,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F27",
+      "answer": "along the walls",
+      "stop_reason": "end_turn",
+      "input_tokens": 18490,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F28",
+      "answer": "#DeckedByCarl",
+      "stop_reason": "end_turn",
+      "input_tokens": 18485,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 11,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F25",
+      "answer": "November 1st",
+      "stop_reason": "end_turn",
+      "input_tokens": 18482,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 95,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F31",
+      "answer": "30%",
+      "stop_reason": "end_turn",
+      "input_tokens": 18482,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 4,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F30",
+      "answer": "Fresh Fields Market",
+      "stop_reason": "end_turn",
+      "input_tokens": 18481,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 11,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F34",
+      "answer": "Christmas only.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18482,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 8,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F32",
+      "answer": "@carlschristmascreative",
+      "stop_reason": "end_turn",
+      "input_tokens": 18480,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 11,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F29",
+      "answer": "@lilcowcafe",
+      "stop_reason": "end_turn",
+      "input_tokens": 18487,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 111,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F33",
+      "answer": "NOT FOUND",
+      "stop_reason": "end_turn",
+      "input_tokens": 18483,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 9,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F35",
+      "answer": "Through the booking form on the website. That's the only way to book.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18477,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 20,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F37",
+      "answer": "January 3rd, 2027 (OneLyfe section). The crew notes say January 5th, 2027.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18485,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 100,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F38",
+      "answer": "Noon (in the Social Media section) and 5pm (in Dev's quick reference).",
+      "stop_reason": "end_turn",
+      "input_tokens": 18482,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 106,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F39",
+      "answer": "#6B4423 (Lil Cow section) and #6B4432 (Color swatches section)",
+      "stop_reason": "end_turn",
+      "input_tokens": 18486,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 99,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F36",
+      "answer": "December 1st–2nd, 2026",
+      "stop_reason": "end_turn",
+      "input_tokens": 18480,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 176,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F42",
+      "answer": "Blurring doesn't count. The OneLyfe section says \"No faces of gym members. Ever. Even in the background. Even blurry.\" Crop them out or pick a different shot.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18485,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 164,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F40",
+      "answer": "The file gives two heights: **9 feet** (OneLyfe client section, \"Look & feel\") and **10 feet** (Trees & big items ordered for 2026).",
+      "stop_reason": "end_turn",
+      "input_tokens": 18487,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 160,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F02",
+      "answer": "3 feet",
+      "stop_reason": "end_turn",
+      "input_tokens": 10918,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 57,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F43",
+      "answer": "Most of it is fake. The file also says \"Faux only now.\"",
+      "stop_reason": "end_turn",
+      "input_tokens": 18479,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 190,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F03",
+      "answer": "Window clings (front windows only).",
+      "stop_reason": "end_turn",
+      "input_tokens": 10916,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 74,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F41",
+      "answer": "The file gives two answers. The Fresh Fields packing list says Pine Ridge delivers the tree straight to the store. The 2026 Pine Ridge order says all trees are delivered to Carl's garage the week of Nov 9.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18495,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 313,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F07",
+      "answer": "produce section",
+      "stop_reason": "end_turn",
+      "input_tokens": 10916,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 5,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F05",
+      "answer": "Glass ornaments.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10913,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 50,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10912,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 209,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F04",
+      "answer": "The free-weights area (second floor).",
+      "stop_reason": "end_turn",
+      "input_tokens": 10909,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 84,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F08",
+      "answer": "8 feet",
+      "stop_reason": "end_turn",
+      "input_tokens": 10903,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F06",
+      "answer": "After the 11pm close, once the last customer is out and the doors are locked.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10911,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 114,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F11",
+      "answer": "#9B1B30",
+      "stop_reason": "end_turn",
+      "input_tokens": 10905,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 8,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F09",
+      "answer": "Written permission. A verbal OK does not count; email is fine.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10912,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 22,
+      "passed": true,
+      "flags": [
+        "possible negation or hedge"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F13",
+      "answer": "$2,500",
+      "stop_reason": "end_turn",
+      "input_tokens": 10901,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F15",
+      "answer": "#A7D8F0",
+      "stop_reason": "end_turn",
+      "input_tokens": 10909,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 9,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F12",
+      "answer": "January 1, 2027",
+      "stop_reason": "end_turn",
+      "input_tokens": 10901,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 62,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F16",
+      "answer": "$8,000",
+      "stop_reason": "end_turn",
+      "input_tokens": 10905,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F14",
+      "answer": "November 28–29, 2026",
+      "stop_reason": "end_turn",
+      "input_tokens": 10907,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 72,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F18",
+      "answer": "January 6, 2027",
+      "stop_reason": "end_turn",
+      "input_tokens": 10904,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 9,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F20",
+      "answer": "$15,000",
+      "stop_reason": "end_turn",
+      "input_tokens": 10904,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F21",
+      "answer": "Monday, Wednesday, Friday, and Sunday at 6pm.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10902,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 27,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F22",
+      "answer": "3",
+      "stop_reason": "end_turn",
+      "input_tokens": 10904,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 3,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F17",
+      "answer": "November 21–22, 2026 (overnight, after the 11pm close).",
+      "stop_reason": "end_turn",
+      "input_tokens": 10906,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 119,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F23",
+      "answer": "$5,000",
+      "stop_reason": "end_turn",
+      "input_tokens": 10909,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F19",
+      "answer": "12 feet",
+      "stop_reason": "end_turn",
+      "input_tokens": 10906,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 102,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F24",
+      "answer": "Maya",
+      "stop_reason": "end_turn",
+      "input_tokens": 10905,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 5,
+      "passed": true,
+      "flags": [
+        "checked by hand"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F10",
+      "answer": "Gym members and passersby.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10910,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 289,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F26",
+      "answer": "String lights and a \"Jingle Spin\" banner only.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10904,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 20,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F28",
+      "answer": "#DeckedByCarl",
+      "stop_reason": "end_turn",
+      "input_tokens": 10905,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 11,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F29",
+      "answer": "@lilcowcafe",
+      "stop_reason": "end_turn",
+      "input_tokens": 10907,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 10,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F30",
+      "answer": "Fresh Fields Market",
+      "stop_reason": "end_turn",
+      "input_tokens": 10901,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 11,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F31",
+      "answer": "30%",
+      "stop_reason": "end_turn",
+      "input_tokens": 10902,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 4,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F27",
+      "answer": "Along the walls.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10910,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 84,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F32",
+      "answer": "@carlschristmascreative",
+      "stop_reason": "end_turn",
+      "input_tokens": 10900,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 11,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F25",
+      "answer": "NOT FOUND",
+      "stop_reason": "end_turn",
+      "input_tokens": 10902,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 212,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F34",
+      "answer": "Christmas only.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10902,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 8,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F35",
+      "answer": "Through the website booking form only.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10897,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 11,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F37",
+      "answer": "January 3, 2027 or January 5, 2027 (conflicting dates in the file).",
+      "stop_reason": "end_turn",
+      "input_tokens": 10905,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 58,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F33",
+      "answer": "None. Captions should never invite people to visit or include a store address. We're online only.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10903,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 144,
+      "passed": true,
+      "flags": [
+        "checked by hand"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F36",
+      "answer": "December 1–2, 2026",
+      "stop_reason": "end_turn",
+      "input_tokens": 10900,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 63,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F38",
+      "answer": "Noon (Tuesday and Thursday), and 5pm (Tuesday and Thursday), per a conflict noted in the file.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10902,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 98,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F39",
+      "answer": "#6B4423 or #6B4432 (the file conflicts on this value)",
+      "stop_reason": "end_turn",
+      "input_tokens": 10906,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 61,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F40",
+      "answer": "The file lists two heights: **9 feet and 10 feet** (conflicting entries; the file doesn't say which is correct).",
+      "stop_reason": "end_turn",
+      "input_tokens": 10907,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 124,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F04",
+      "answer": "Second floor, free-weights area.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8318,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 13,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F03",
+      "answer": "Window clings.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8325,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 86,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F02",
+      "answer": "3 feet",
+      "stop_reason": "end_turn",
+      "input_tokens": 8327,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 92,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F05",
+      "answer": "Glass ornaments.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8322,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 10,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F42",
+      "answer": "The general rule says to crop, blur, or pick a different shot to keep gym members' faces out of photos. But the OneLyfe Fitness section says no gym member faces, ever, \"not in the background, not blurry,\" so blurring isn't enough for OneLyfe.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10905,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 234,
+      "passed": true,
+      "flags": [
+        "checked by hand"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8321,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 160,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F43",
+      "answer": "Per the materials rules, all of it (\"Greenery: faux only\"). The caption guidance says \"most of ours is fake,\" so the file is inconsistent.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10899,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 264,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F08",
+      "answer": "8 feet",
+      "stop_reason": "end_turn",
+      "input_tokens": 8312,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F06",
+      "answer": "11pm, after the store closes and the last customer leaves and the doors are locked.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8320,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 113,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-22-203939-claude-haiku-5-5",
+      "id": "F41",
+      "answer": "Carl's garage, the week of November 9.",
+      "stop_reason": "end_turn",
+      "input_tokens": 10915,
+      "cache_read_tokens": 10879,
+      "cache_write_tokens": 0,
+      "output_tokens": 398,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F11",
+      "answer": "#9B1B30",
+      "stop_reason": "end_turn",
+      "input_tokens": 8314,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 8,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F07",
+      "answer": "The produce section.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8325,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 56,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F09",
+      "answer": "Written permission. Email is fine, but verbal permission does not count.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8321,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 48,
+      "passed": true,
+      "flags": [
+        "possible negation or hedge"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F10",
+      "answer": "Gym members and random people.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8319,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 95,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F13",
+      "answer": "$2,500",
+      "stop_reason": "end_turn",
+      "input_tokens": 8310,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F15",
+      "answer": "#A7D8F0",
+      "stop_reason": "end_turn",
+      "input_tokens": 8318,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 9,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F16",
+      "answer": "$8,000",
+      "stop_reason": "end_turn",
+      "input_tokens": 8314,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F18",
+      "answer": "January 6th, 2027",
+      "stop_reason": "end_turn",
+      "input_tokens": 8313,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 10,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F17",
+      "answer": "November 21st to 22nd, 2026",
+      "stop_reason": "end_turn",
+      "input_tokens": 8315,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 15,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F12",
+      "answer": "January 1st, 2027",
+      "stop_reason": "end_turn",
+      "input_tokens": 8310,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 100,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F20",
+      "answer": "$15,000",
+      "stop_reason": "end_turn",
+      "input_tokens": 8313,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F14",
+      "answer": "November 28th to 29th, 2026 (10pm to 5am).",
+      "stop_reason": "end_turn",
+      "input_tokens": 8316,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 104,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F22",
+      "answer": "3",
+      "stop_reason": "end_turn",
+      "input_tokens": 8313,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 3,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F24",
+      "answer": "Maya Ortiz",
+      "stop_reason": "end_turn",
+      "input_tokens": 8314,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 10,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F23",
+      "answer": "$5,000",
+      "stop_reason": "end_turn",
+      "input_tokens": 8318,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 6,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F19",
+      "answer": "12 ft",
+      "stop_reason": "end_turn",
+      "input_tokens": 8315,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 121,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F26",
+      "answer": "Only string lights and a \"Jingle Spin\" banner.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8313,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 21,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F21",
+      "answer": "Monday, Wednesday, Friday, and Sunday, at 6pm.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8311,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 76,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F27",
+      "answer": "To the walls.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8319,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 60,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F30",
+      "answer": "Fresh Fields Market",
+      "stop_reason": "end_turn",
+      "input_tokens": 8310,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 11,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F31",
+      "answer": "30%",
+      "stop_reason": "end_turn",
+      "input_tokens": 8311,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 4,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F29",
+      "answer": "@lilcowcafe",
+      "stop_reason": "end_turn",
+      "input_tokens": 8316,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 10,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F33",
+      "answer": "NOT FOUND",
+      "stop_reason": "end_turn",
+      "input_tokens": 8312,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 9,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F25",
+      "answer": "November 1st, 2026 (residential bookings, now closed).",
+      "stop_reason": "end_turn",
+      "input_tokens": 8311,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 144,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F32",
+      "answer": "@carlschristmascreative",
+      "stop_reason": "end_turn",
+      "input_tokens": 8309,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 11,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F28",
+      "answer": "#DeckedByCarl and #ChristmasDecor",
+      "stop_reason": "end_turn",
+      "input_tokens": 8314,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 155,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F35",
+      "answer": "Through the website booking form only.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8306,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 11,
+      "passed": true,
+      "flags": [
+        "free-text question"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F34",
+      "answer": "Christmas only.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8311,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 8,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F36",
+      "answer": "December 1st to 2nd, 2026, after close.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8309,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 70,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F39",
+      "answer": "NOT FOUND",
+      "stop_reason": "end_turn",
+      "input_tokens": 8315,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 137,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F43",
+      "answer": "All of it. The file says \"Faux only. No real garland.\"",
+      "stop_reason": "end_turn",
+      "input_tokens": 8308,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 52,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F37",
+      "answer": "January 3rd, 2027",
+      "stop_reason": "end_turn",
+      "input_tokens": 8314,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 244,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F40",
+      "answer": "NOT FOUND",
+      "stop_reason": "end_turn",
+      "input_tokens": 8316,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 202,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F42",
+      "answer": "Blurring is not allowed. OneLyfe rules say \"No gym member faces ever, even in the background or blurred.\" The general rule allows cropping, blurring, or choosing another shot for customers and random people, but not for OneLyfe gym members.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8314,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 186,
+      "passed": true,
+      "flags": [
+        "checked by hand"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F38",
+      "answer": "Noon, on Tuesdays and Thursdays.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8311,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 248,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144054-claude-haiku-5-5",
+      "id": "F41",
+      "answer": "Carl's garage, the week of November 9th. The file flags the Fresh Fields tree delivery as a conflict, but its conflicts list is missing, so the file doesn't give the conflicting details.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8324,
+      "cache_read_tokens": 8288,
+      "cache_write_tokens": 0,
+      "output_tokens": 379,
+      "passed": false,
+      "flags": [
+        "free-text question",
+        "miss"
+      ]
+    }
+  ]
+}

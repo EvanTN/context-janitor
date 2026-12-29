@@ -61,13 +61,22 @@ def write_file(path: Path, text: str) -> None:
 
 
 def parse_sections(raw: str) -> tuple[dict[str, str], list[str]]:
-    """Return the sections found, and the names of any missing or empty ones."""
+    """Return the sections found, and the names of any missing or empty ones.
+
+    If a closing tag is missing, the section ends where the next one opens. It
+    never ends at the end of the text, since that could hide a cut-off response.
+    """
     found = {}
     for name in SECTIONS:
-        match = re.search(rf"<{name}>(.*?)</{name}>", raw, re.DOTALL)
+        others = "|".join(s for s in SECTIONS if s != name)
+        match = re.search(rf"^<{name}>(.*?)(?:</{name}>|^(?=<(?:{others})>))", raw, re.DOTALL | re.MULTILINE)
         if match and match.group(1).strip():
             found[name] = match.group(1).strip() + "\n"
     return found, [name for name in SECTIONS if name not in found]
+
+
+def unclosed_sections(raw: str) -> list[str]:
+    return [name for name in SECTIONS if f"</{name}>" not in raw]
 
 
 def cost_usd(model: str, input_tokens: int, output_tokens: int) -> float | None:
@@ -182,6 +191,7 @@ def main() -> None:
         "git_commit": git_commit,
         "git_uncommitted_changes": git_dirty,
         "stop_reason": message.stop_reason,
+        "unclosed_sections": unclosed_sections(raw),
         "input_tokens": input_tokens,
         "output_tokens": output_tokens,
         "thinking_tokens": thinking_tokens,
