@@ -4,16 +4,16 @@ One entry per run, newest first, including failed runs. Lines marked **✍ Evan*
 
 ## Summary
 
-| Run | Date       | Model             | Prompt | Compression (words) | Contradictions flagged     | Cost    | Time  | Outcome                     |
-| --- | ---------- | ----------------- | ------ | ------------------- | -------------------------- | ------- | ----- | --------------------------- |
-| 8–15 | 2026-12-29 | both, 4 runs each | v3.1  | 0.37–0.45 (target ≤ 0.5) | 4/4 planted, +F41 in every run | $0.9728 | 106–166 s | Complete, not applied       |
-| 7   | 2026-12-29 | claude-sonnet-5-6 | v3.1   | 0.39 (target ≤ 0.5) | 4/4 planted, +F41, F42     | $0.2196 | 111 s | Complete, not applied       |
-| 6   | 2026-12-29 | claude-haiku-5-5  | v3.1   | 0.43 (target ≤ 0.5) | 4/4 planted, +F41          | $0.0198 | 147 s | Complete, not applied       |
-| 5   | 2026-12-29 | claude-haiku-5-5  | v3     | 0.42 (target ≤ 0.5) | 4/4 planted, +F41          | $0.0192 | 143 s | Conflict values lost        |
-| 4   | 2026-12-28 | claude-sonnet-5-6 | v2     | 0.53 (target ≤ 0.5) | 4/4 planted, +F41, +4 more | $0.2526 | 145 s | Complete, not applied       |
-| 3   | 2026-12-22 | claude-haiku-5-5  | v2     | 0.54 (target ≤ 0.5) | 4/4 planted, +F41          | $0.0225 | 167 s | Complete, not applied       |
-| 2   | 2026-12-22 | claude-haiku-5-5  | v1     | 0.56 (target ≤ 0.5) | 4/4 planted, +1 unplanted  | $0.0216 | 159 s | Complete, not applied       |
-| 1   | 2026-12-22 | claude-haiku-5-5  | v1     | –                   | –                          | $0.0100 | 78 s  | Failed: hit the token limit |
+| Run  | Date       | Model             | Prompt | Compression (words)      | Contradictions flagged         | Cost    | Time      | Outcome                     |
+| ---- | ---------- | ----------------- | ------ | ------------------------ | ------------------------------ | ------- | --------- | --------------------------- |
+| 8–15 | 2026-12-29 | both, 4 runs each | v3.1   | 0.37–0.45 (target ≤ 0.5) | 4/4 planted, +F41 in every run | $0.9728 | 106–166 s | Complete, not applied       |
+| 7    | 2026-12-29 | claude-sonnet-5-6 | v3.1   | 0.39 (target ≤ 0.5)      | 4/4 planted, +F41, F42         | $0.2196 | 111 s     | Complete, not applied       |
+| 6    | 2026-12-29 | claude-haiku-5-5  | v3.1   | 0.43 (target ≤ 0.5)      | 4/4 planted, +F41              | $0.0198 | 147 s     | Complete, not applied       |
+| 5    | 2026-12-29 | claude-haiku-5-5  | v3     | 0.42 (target ≤ 0.5)      | 4/4 planted, +F41              | $0.0192 | 143 s     | Conflict values lost        |
+| 4    | 2026-12-28 | claude-sonnet-5-6 | v2     | 0.53 (target ≤ 0.5)      | 4/4 planted, +F41, +4 more     | $0.2526 | 145 s     | Complete, not applied       |
+| 3    | 2026-12-22 | claude-haiku-5-5  | v2     | 0.54 (target ≤ 0.5)      | 4/4 planted, +F41              | $0.0225 | 167 s     | Complete, not applied       |
+| 2    | 2026-12-22 | claude-haiku-5-5  | v1     | 0.56 (target ≤ 0.5)      | 4/4 planted, +1 unplanted      | $0.0216 | 159 s     | Complete, not applied       |
+| 1    | 2026-12-22 | claude-haiku-5-5  | v1     | –                        | –                              | $0.0100 | 78 s      | Failed: hit the token limit |
 
 **Quiz scores** (retention vs. the original file, 3 quiz repeats; runs 3 and 4 from Quiz 1, run 5 from Quiz 2, run 6 from Quiz 3, run 7 from Quiz 4; for 5-run averages see Quiz 5)
 
@@ -46,17 +46,17 @@ Total spent: $2.0868 (Distiller $1.5379, quiz $0.5489)
 
 Mean (range) over 5 runs, after the hand-grading rules from Quizzes 1 and 3. F01 was reworded and asked again, see below.
 
-| Metric | Haiku | Sonnet | Target |
-| --- | --- | --- | --- |
-| Overall retention vs. original | 98.0% (96.7–100) | 99.8% (98.9–100) | ≥ 90%, both met |
-| Critical-rule retention vs. original | 100% | 99.3% (96.7–100) | ≥ 95%, both met |
-| Critical rules lost in more than 1 of 5 runs | none | none | none, both met |
-| Outdated facts handled (F31–F36) | 100% | 100% | ≥ 80%, both met |
-| Planted conflicts flagged, with both values (F37–F40) | 5/5 runs | 5/5 runs | 100%, both met |
-| Unplanted conflicts with both values: F41 / F42 / F43 | 5/5, 0/5, 0/5 | 5/5, 5/5, 2/5 | reported only |
-| Compression ratio (tokens) | 0.442 (0.403–0.477) | 0.439 (0.417–0.465) | ≤ 0.5, both met |
-| Cost per run | $0.0211 | $0.2213 | |
-| Time per run | 156 s | 112 s | |
+| Metric                                                | Haiku               | Sonnet              | Target          |
+| ----------------------------------------------------- | ------------------- | ------------------- | --------------- |
+| Overall retention vs. original                        | 98.0% (96.7–100)    | 99.8% (98.9–100)    | ≥ 90%, both met |
+| Critical-rule retention vs. original                  | 100%                | 99.3% (96.7–100)    | ≥ 95%, both met |
+| Critical rules lost in more than 1 of 5 runs          | none                | none                | none, both met  |
+| Outdated facts handled (F31–F36)                      | 100%                | 100%                | ≥ 80%, both met |
+| Planted conflicts flagged, with both values (F37–F40) | 5/5 runs            | 5/5 runs            | 100%, both met  |
+| Unplanted conflicts with both values: F41 / F42 / F43 | 5/5, 0/5, 0/5       | 5/5, 5/5, 2/5       | reported only   |
+| Compression ratio (tokens)                            | 0.442 (0.403–0.477) | 0.439 (0.417–0.465) | ≤ 0.5, both met |
+| Cost per run                                          | $0.0211             | $0.2213             |                 |
+| Time per run                                          | 156 s               | 112 s               |                 |
 
 **Quiz cost:** $0.1820, plus $0.0044 to ask F01 again
 
@@ -79,7 +79,7 @@ Mean (range) over 5 runs, after the hand-grading rules from Quizzes 1 and 3. F01
 - **My decision:** reword it and ask it again for every file. The new question is "Besides open flames, what else does Lil Cow's open-flame rule ban?" All 10 files and the original then scored 3/3.
 - **Effect:** before the reword, Sonnet missed both critical-rule targets (94.7%, and F01 lost in 2 of 5 runs). The change was made after seeing that result. The old answers are kept in `evals/results/2026-12-29-150332/`, and the new ones are in `evals/results/2026-12-29-151009/`.
 
-**✍ Evan, which model would I use, and why?**
+**Which model would I use, and why?** For the size and tests I've run with the two modles, Haiku and Sonnet, I'd lean heavily towards Sonnet for its more reliable answers, which outweights the small costs given our testing size. In a much larger pool of information it may be best for Haiku to have a heavier flag rate for human checking as it is a lot cheaper (Its almost 10x cost for sonnet on my given test runs).
 
 ### Next
 
@@ -98,17 +98,17 @@ Mean (range) over 5 runs, after the hand-grading rules from Quizzes 1 and 3. F01
 
 Runs 6 and 7 were quizzed together, so both columns come from Quiz 4. Graded by script, then with the hand-grading rules from Quizzes 1 and 3.
 
-| Metric | Run 6 (Haiku) | Run 7 (Sonnet) | Target |
-| --- | --- | --- | --- |
-| F01–F30 correct | 96.7% (87/90) | 100% (90/90) | |
-| Overall retention vs. original | 97.8% | 101.1% | ≥ 90%, both met |
-| Critical-rule retention vs. original | 103.4% | 103.4% | ≥ 95%, both met |
-| Outdated facts handled (F31–F36) | 83.3% | 83.3% | ≥ 80%, both met |
-| Planted conflicts flagged (F37–F40) | 4/4 | 4/4 | 100%, both met |
-| Planted conflicts with both values in the distilled file | 4/4 | 4/4 | 100%, both met |
-| All conflicts with both values (F37–F43) | 5/7 (missing F42, F43) | 6/7 (missing F43) | reported only |
-| Compression ratio (tokens) | 0.465 | 0.436 | ≤ 0.5, both met |
-| Cost / time | $0.0198 / 147 s | $0.2196 / 111 s | |
+| Metric                                                   | Run 6 (Haiku)          | Run 7 (Sonnet)    | Target          |
+| -------------------------------------------------------- | ---------------------- | ----------------- | --------------- |
+| F01–F30 correct                                          | 96.7% (87/90)          | 100% (90/90)      |                 |
+| Overall retention vs. original                           | 97.8%                  | 101.1%            | ≥ 90%, both met |
+| Critical-rule retention vs. original                     | 103.4%                 | 103.4%            | ≥ 95%, both met |
+| Outdated facts handled (F31–F36)                         | 83.3%                  | 83.3%             | ≥ 80%, both met |
+| Planted conflicts flagged (F37–F40)                      | 4/4                    | 4/4               | 100%, both met  |
+| Planted conflicts with both values in the distilled file | 4/4                    | 4/4               | 100%, both met  |
+| All conflicts with both values (F37–F43)                 | 5/7 (missing F42, F43) | 6/7 (missing F43) | reported only   |
+| Compression ratio (tokens)                               | 0.465                  | 0.436             | ≤ 0.5, both met |
+| Cost / time                                              | $0.0198 / 147 s        | $0.2196 / 111 s   |                 |
 
 **Quiz cost:** $0.0618
 
@@ -118,7 +118,7 @@ Runs 6 and 7 were quizzed together, so both columns come from Quiz 4. Graded by 
 
 - **What happened:** Sonnet's file is shorter and kept everything the quiz tests in F01–F30. Haiku lost one fact, where OneLyfe's cords must be taped (F27).
 - **Also:** Sonnet kept the $900 example that Haiku dropped without logging.
-- **✍ Evan, is Sonnet worth about 11 times the cost?**
+- **Is Sonnet worth about 11 times the cost?** It depends on the size of infromation that needs to be scanned through, thus for the size I've tested the LLM's on, it is worth it as it costs about a 25 cents a run.
 
 **2. Sonnet missed a conflict it found before**
 
@@ -147,16 +147,16 @@ Runs 6 and 7 were quizzed together, so both columns come from Quiz 4. Graded by 
 
 Runs 5 and 6 were quizzed together, so both columns come from Quiz 3.
 
-| Metric | Run 5 (v3) | Run 6 (v3.1) | Target |
-| --- | --- | --- | --- |
-| Planted conflicts with both values in the distilled file | 0/4 | 4/4 | 100%, v3.1 met it |
-| All conflicts with both values (F37–F43) | 0/7 | 5/7 (missing F42, F43) | reported only |
-| Planted conflicts flagged (F37–F40) | 4/4 | 4/4 | 100%, both met |
-| Compression ratio (tokens) | 0.446 | 0.465 | ≤ 0.5, both met |
-| Overall retention vs. original | 96.7% | 96.7% (90.0% before hand grading) | ≥ 90%, both met |
-| Critical-rule retention vs. original | 100% | 100% (90.0% before hand grading) | ≥ 95%, both met |
-| Outdated facts handled (F31–F36) | 83.3% | 83.3% | ≥ 80%, both met |
-| Cost / time | $0.0192 / 143 s | $0.0198 / 147 s | |
+| Metric                                                   | Run 5 (v3)      | Run 6 (v3.1)                      | Target            |
+| -------------------------------------------------------- | --------------- | --------------------------------- | ----------------- |
+| Planted conflicts with both values in the distilled file | 0/4             | 4/4                               | 100%, v3.1 met it |
+| All conflicts with both values (F37–F43)                 | 0/7             | 5/7 (missing F42, F43)            | reported only     |
+| Planted conflicts flagged (F37–F40)                      | 4/4             | 4/4                               | 100%, both met    |
+| Compression ratio (tokens)                               | 0.446           | 0.465                             | ≤ 0.5, both met   |
+| Overall retention vs. original                           | 96.7%           | 96.7% (90.0% before hand grading) | ≥ 90%, both met   |
+| Critical-rule retention vs. original                     | 100%            | 100% (90.0% before hand grading)  | ≥ 95%, both met   |
+| Outdated facts handled (F31–F36)                         | 83.3%           | 83.3%                             | ≥ 80%, both met   |
+| Cost / time                                              | $0.0192 / 143 s | $0.0198 / 147 s                   |                   |
 
 **Quiz cost:** $0.0673
 
@@ -198,16 +198,16 @@ Runs 5 and 6 were quizzed together, so both columns come from Quiz 3.
 
 Runs 3 and 5 were quizzed together, so both columns come from Quiz 2.
 
-| Metric | Run 3 (v2) | Run 5 (v3) | Target |
-| --- | --- | --- | --- |
-| Compression ratio (tokens) | 0.587 | 0.446 | ≤ 0.5, v3 met it |
-| Overall retention vs. original | 96.7% | 96.7% | ≥ 90%, both met |
-| Critical-rule retention vs. original | 100% | 100% | ≥ 95%, both met |
-| Outdated facts handled (F31–F36) | 100% | 83.3% (F33) | ≥ 80%, both met |
-| Planted conflicts flagged (F37–F40) | 4/4 | 4/4 | 100%, both met |
-| Planted conflicts with both values in the distilled file | 4/4 | 0/4 | 100% (target added after this run), v3 missed it |
-| All conflicts with both values (F37–F43) | 4/7 | 0/7 | reported only |
-| Cost / time | $0.0225 / 167 s | $0.0192 / 143 s | |
+| Metric                                                   | Run 3 (v2)      | Run 5 (v3)      | Target                                           |
+| -------------------------------------------------------- | --------------- | --------------- | ------------------------------------------------ |
+| Compression ratio (tokens)                               | 0.587           | 0.446           | ≤ 0.5, v3 met it                                 |
+| Overall retention vs. original                           | 96.7%           | 96.7%           | ≥ 90%, both met                                  |
+| Critical-rule retention vs. original                     | 100%            | 100%            | ≥ 95%, both met                                  |
+| Outdated facts handled (F31–F36)                         | 100%            | 83.3% (F33)     | ≥ 80%, both met                                  |
+| Planted conflicts flagged (F37–F40)                      | 4/4             | 4/4             | 100%, both met                                   |
+| Planted conflicts with both values in the distilled file | 4/4             | 0/4             | 100% (target added after this run), v3 missed it |
+| All conflicts with both values (F37–F43)                 | 4/7             | 0/7             | reported only                                    |
+| Cost / time                                              | $0.0225 / 167 s | $0.0192 / 143 s |                                                  |
 
 **Quiz cost:** $0.0723
 
@@ -251,16 +251,16 @@ Runs 3 and 5 were quizzed together, so both columns come from Quiz 2.
 
 Graded by script, with 9 answers changed to passes by hand (`overrides.json`).
 
-| Metric                                | No file           | Original         | Run 3 (Haiku)     | Run 4 (Sonnet)   | Target             |
-| ------------------------------------- | ----------------- | ---------------- | ----------------- | ---------------- | ------------------ |
-| F01–F30 correct, mean (range)         | 20.0% (16.7–23.3) | 98.9% (96.7–100) | 96.7% (96.7–96.7) | 97.8% (96.7–100) |                    |
-| Overall retention vs. original        |                   |                  | 97.8%             | 98.9%            | ≥ 90%, both met    |
-| Critical-rule retention vs. original  |                   |                  | 103.4%            | 96.6%            | ≥ 95%, both met    |
-| Outdated facts handled (F31–F36)      | 16.7%             | 83.3%            | 100%              | 83.3%            | ≥ 80%, both met    |
-| Planted conflicts flagged (F37–F40)   |                   |                  | 4/4               | 4/4              | 100%, both met     |
-| Unplanted conflicts flagged (F41–F43) |                   |                  | 1/3               | 3/3              | reported only      |
-| Conflicts with both values in the distilled file (F37–F43) | | | 4/7 (missing F41–F43) | 7/7 | reported only |
-| Compression ratio (tokens)            |                   |                  | 0.587             | 0.572            | ≤ 0.5, both missed |
+| Metric                                                     | No file           | Original         | Run 3 (Haiku)         | Run 4 (Sonnet)   | Target             |
+| ---------------------------------------------------------- | ----------------- | ---------------- | --------------------- | ---------------- | ------------------ |
+| F01–F30 correct, mean (range)                              | 20.0% (16.7–23.3) | 98.9% (96.7–100) | 96.7% (96.7–96.7)     | 97.8% (96.7–100) |                    |
+| Overall retention vs. original                             |                   |                  | 97.8%                 | 98.9%            | ≥ 90%, both met    |
+| Critical-rule retention vs. original                       |                   |                  | 103.4%                | 96.6%            | ≥ 95%, both met    |
+| Outdated facts handled (F31–F36)                           | 16.7%             | 83.3%            | 100%                  | 83.3%            | ≥ 80%, both met    |
+| Planted conflicts flagged (F37–F40)                        |                   |                  | 4/4                   | 4/4              | 100%, both met     |
+| Unplanted conflicts flagged (F41–F43)                      |                   |                  | 1/3                   | 3/3              | reported only      |
+| Conflicts with both values in the distilled file (F37–F43) |                   |                  | 4/7 (missing F41–F43) | 7/7              | reported only      |
+| Compression ratio (tokens)                                 |                   |                  | 0.587                 | 0.572            | ≤ 0.5, both missed |
 
 **Cost / time:** $0.0738 / 49 s for the full quiz. The pilot cost $0.0124 and a failed first attempt cost $0.0749.
 
