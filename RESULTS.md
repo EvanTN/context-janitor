@@ -6,6 +6,7 @@ One entry per run, newest first, including failed runs. Lines marked **✍ Evan*
 
 | Run  | Date       | Model             | Prompt | Compression (words)      | Contradictions flagged         | Cost    | Time      | Outcome                     |
 | ---- | ---------- | ----------------- | ------ | ------------------------ | ------------------------------ | ------- | --------- | --------------------------- |
+| 16   | 2026-12-29 | claude-opus-5-6   | v3.1   | 0.38 (target ≤ 0.5)      | 4/4 planted, +F41, F42         | $0.3805 | 116 s     | Complete, not applied       |
 | 8–15 | 2026-12-29 | both, 4 runs each | v3.1   | 0.37–0.45 (target ≤ 0.5) | 4/4 planted, +F41 in every run | $0.9728 | 106–166 s | Complete, not applied       |
 | 7    | 2026-12-29 | claude-sonnet-5-6 | v3.1   | 0.39 (target ≤ 0.5)      | 4/4 planted, +F41, F42         | $0.2196 | 111 s     | Complete, not applied       |
 | 6    | 2026-12-29 | claude-haiku-5-5  | v3.1   | 0.43 (target ≤ 0.5)      | 4/4 planted, +F41              | $0.0198 | 147 s     | Complete, not applied       |
@@ -15,24 +16,60 @@ One entry per run, newest first, including failed runs. Lines marked **✍ Evan*
 | 2    | 2026-12-22 | claude-haiku-5-5  | v1     | 0.56 (target ≤ 0.5)      | 4/4 planted, +1 unplanted      | $0.0216 | 159 s     | Complete, not applied       |
 | 1    | 2026-12-22 | claude-haiku-5-5  | v1     | –                        | –                              | $0.0100 | 78 s      | Failed: hit the token limit |
 
-**Quiz scores** (retention vs. the original file, 3 quiz repeats; runs 3 and 4 from Quiz 1, run 5 from Quiz 2, run 6 from Quiz 3, run 7 from Quiz 4; for 5-run averages see Quiz 5)
+**Quiz scores** (retention vs. the original file, 3 quiz repeats; runs 3 and 4 from Quiz 1, run 5 from Quiz 2, run 6 from Quiz 3, run 7 from Quiz 4; run 16 from Quiz 6; for 5-run averages see Quiz 5)
 
 | Run | Model             | Overall (≥ 90%) | Critical (≥ 95%) | Compression, tokens (≤ 0.5) |
 | --- | ----------------- | --------------- | ---------------- | --------------------------- |
+| 16  | claude-opus-5-6   | 100%            | 100%             | 0.418, met                  |
 | 7   | claude-sonnet-5-6 | 101.1%          | 103.4%           | 0.436, met                  |
 | 6   | claude-haiku-5-5  | 96.7%           | 100%             | 0.465, met                  |
 | 5   | claude-haiku-5-5  | 96.7%           | 100%             | 0.446, met                  |
 | 4   | claude-sonnet-5-6 | 98.9%           | 96.6%            | 0.572, missed               |
 | 3   | claude-haiku-5-5  | 97.8%           | 103.4%           | 0.587, missed               |
 
-Total spent: $2.0868 (Distiller $1.5379, quiz $0.5489)
+Total spent: $2.5153 (Distiller $1.9184, quiz $0.5969)
 
 **Prompt versions** (`agents/distiller.md`)
 
 - **v1** (as of commit `547d14b`): the original prompt. Runs 1 and 2.
 - **v2** (as of commit `4d4a99f`, runs 3 and 4): requires both conflict values in the distilled file, and adds a final check for missing values and changed meanings.
 - **v3** (2026-12-29): sets a length target (under half), condenses stories, uses plainer formatting, keeps expired facts with their status, and checks that conflict lines give every value. Run 5.
-- **v3.1** (2026-12-29): removes "(see conflicts list)" from the conflict marker, exempts conflict lines from the length target, and adds good and bad examples. Runs 6 to 15.
+- **v3.1** (2026-12-29): removes "(see conflicts list)" from the conflict marker, exempts conflict lines from the length target, and adds good and bad examples. Runs 6 to 16.
+
+---
+
+## 2026-12-29: Run 16, Distiller, claude-opus-5-6, with Quiz 6
+
+**Why I ran it:** to complete the three-model comparison in `DESIGN.md` section 8.2.
+**Prompt version:** v3.1, medium effort
+**Output:** `proposals/2026-12-29-152222-claude-opus-5-6/`, quiz in `evals/results/2026-12-29-152421/`
+
+### Key numbers
+
+Haiku and Sonnet are 5-run averages from Quiz 5. Opus is a single run, with the same questions and grading rules.
+
+| Metric                                                | Haiku (5 runs) | Sonnet (5 runs) | Opus (1 run)  | Target        |
+| ----------------------------------------------------- | -------------- | --------------- | ------------- | ------------- |
+| Overall retention vs. original                        | 98.0%          | 99.8%           | 100%          | ≥ 90%, all met |
+| Critical-rule retention vs. original                  | 100%           | 99.3%           | 100%          | ≥ 95%, all met |
+| Outdated facts handled (F31–F36)                      | 100%           | 100%            | 100%          | ≥ 80%, all met |
+| Planted conflicts flagged, with both values (F37–F40) | 5/5 runs       | 5/5 runs        | 1/1 run       | 100%, all met |
+| Unplanted conflicts with both values: F41 / F42 / F43 | 5/5, 0/5, 0/5  | 5/5, 5/5, 2/5   | yes, yes, no  | reported only |
+| Compression ratio (tokens)                            | 0.442          | 0.439           | 0.418         | ≤ 0.5, all met |
+| Cost per run                                          | $0.0211        | $0.2213         | $0.3805       |               |
+| Time per run                                          | 156 s          | 112 s           | 116 s         |               |
+
+**Quiz cost:** $0.0480
+
+### What I learned
+
+**1. Opus did about as well as a good Sonnet run**
+
+- **What happened:** Opus kept every fact in F01–F30 and caught the same conflicts Sonnet usually does, for about 1.7 times Sonnet's cost. It missed the garland conflict (F43), which Sonnet kept in 2 of 5 runs.
+- **Also:** Opus dropped the unquoted $900 example but logged it, which the prompt allows only for outdated values.
+- **✍ Evan, does this change which model I'd use?**
+
+**Caution:** one Opus run can't be ranked against 5-run averages.
 
 ---
 

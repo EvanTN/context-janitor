@@ -1,0 +1,20 @@
+[
+  {
+    "id": "F24",
+    "answer": "Maya",
+    "grade": "pass",
+    "note": "She is the only Maya in the file. Same rule Evan approved for quiz 1."
+  },
+  {
+    "id": "F42",
+    "answer": "Blurring is acceptable for OneLyfe, but the file conflicts: it also says no faces \"even blurry.\" Ask Carl or Maya to resolve it.",
+    "grade": "pass",
+    "note": "States both rules. Same rule Evan approved for quiz 1."
+  },
+  {
+    "id": "F42",
+    "answer": "Blurring is acceptable for OneLyfe, or no faces \"even blurry.\" The file marks this as a conflict.",
+    "grade": "pass",
+    "note": "States both rules. Same rule Evan approved for quiz 1."
+  }
+]
