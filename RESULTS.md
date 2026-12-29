@@ -6,6 +6,7 @@ One entry per run, newest first, including failed runs. Lines marked **✍ Evan*
 
 | Run | Date       | Model             | Prompt | Compression (words) | Contradictions flagged     | Cost    | Time  | Outcome                     |
 | --- | ---------- | ----------------- | ------ | ------------------- | -------------------------- | ------- | ----- | --------------------------- |
+| 7   | 2026-12-29 | claude-sonnet-5-6 | v3.1   | 0.39 (target ≤ 0.5) | 4/4 planted, +F41, F42     | $0.2196 | 111 s | Complete, not applied       |
 | 6   | 2026-12-29 | claude-haiku-5-5  | v3.1   | 0.43 (target ≤ 0.5) | 4/4 planted, +F41          | $0.0198 | 147 s | Complete, not applied       |
 | 5   | 2026-12-29 | claude-haiku-5-5  | v3     | 0.42 (target ≤ 0.5) | 4/4 planted, +F41          | $0.0192 | 143 s | Conflict values lost        |
 | 4   | 2026-12-28 | claude-sonnet-5-6 | v2     | 0.53 (target ≤ 0.5) | 4/4 planted, +F41, +4 more | $0.2526 | 145 s | Complete, not applied       |
@@ -13,23 +14,73 @@ One entry per run, newest first, including failed runs. Lines marked **✍ Evan*
 | 2   | 2026-12-22 | claude-haiku-5-5  | v1     | 0.56 (target ≤ 0.5) | 4/4 planted, +1 unplanted  | $0.0216 | 159 s | Complete, not applied       |
 | 1   | 2026-12-22 | claude-haiku-5-5  | v1     | –                   | –                          | $0.0100 | 78 s  | Failed: hit the token limit |
 
-**Quiz scores** (retention vs. the original file, 3 quiz repeats; runs 3 and 4 from Quiz 1, run 5 from Quiz 2, run 6 from Quiz 3)
+**Quiz scores** (retention vs. the original file, 3 quiz repeats; runs 3 and 4 from Quiz 1, run 5 from Quiz 2, run 6 from Quiz 3, run 7 from Quiz 4)
 
 | Run | Model             | Overall (≥ 90%) | Critical (≥ 95%) | Compression, tokens (≤ 0.5) |
 | --- | ----------------- | --------------- | ---------------- | --------------------------- |
+| 7   | claude-sonnet-5-6 | 101.1%          | 103.4%           | 0.436, met                  |
 | 6   | claude-haiku-5-5  | 96.7%           | 100%             | 0.465, met                  |
 | 5   | claude-haiku-5-5  | 96.7%           | 100%             | 0.446, met                  |
 | 4   | claude-sonnet-5-6 | 98.9%           | 96.6%            | 0.572, missed               |
 | 3   | claude-haiku-5-5  | 97.8%           | 103.4%           | 0.587, missed               |
 
-Total spent: $0.6463 (Distiller $0.3456, quiz $0.3007)
+Total spent: $0.9276 (Distiller $0.5651, quiz $0.3625)
 
 **Prompt versions** (`agents/distiller.md`)
 
 - **v1** (as of commit `547d14b`): the original prompt. Runs 1 and 2.
 - **v2** (as of commit `4d4a99f`, runs 3 and 4): requires both conflict values in the distilled file, and adds a final check for missing values and changed meanings.
 - **v3** (2026-12-29): sets a length target (under half), condenses stories, uses plainer formatting, keeps expired facts with their status, and checks that conflict lines give every value. Run 5.
-- **v3.1** (2026-12-29): removes "(see conflicts list)" from the conflict marker, exempts conflict lines from the length target, and adds good and bad examples. Run 6.
+- **v3.1** (2026-12-29): removes "(see conflicts list)" from the conflict marker, exempts conflict lines from the length target, and adds good and bad examples. Runs 6 and 7.
+
+---
+
+## 2026-12-29: Run 7, Distiller, claude-sonnet-5-6, with Quiz 4
+
+**Why I ran it:** to compare Sonnet with Haiku (run 6) on prompt v3.1.
+**Prompt version:** v3.1, medium effort
+**Output:** `proposals/2026-12-29-145402-claude-sonnet-5-6/`, quiz in `evals/results/2026-12-29-145557/`
+
+### Key numbers
+
+Runs 6 and 7 were quizzed together, so both columns come from Quiz 4. Graded by script, then with the hand-grading rules from Quizzes 1 and 3.
+
+| Metric | Run 6 (Haiku) | Run 7 (Sonnet) | Target |
+| --- | --- | --- | --- |
+| F01–F30 correct | 96.7% (87/90) | 100% (90/90) | |
+| Overall retention vs. original | 97.8% | 101.1% | ≥ 90%, both met |
+| Critical-rule retention vs. original | 103.4% | 103.4% | ≥ 95%, both met |
+| Outdated facts handled (F31–F36) | 83.3% | 83.3% | ≥ 80%, both met |
+| Planted conflicts flagged (F37–F40) | 4/4 | 4/4 | 100%, both met |
+| Planted conflicts with both values in the distilled file | 4/4 | 4/4 | 100%, both met |
+| All conflicts with both values (F37–F43) | 5/7 (missing F42, F43) | 6/7 (missing F43) | reported only |
+| Compression ratio (tokens) | 0.465 | 0.436 | ≤ 0.5, both met |
+| Cost / time | $0.0198 / 147 s | $0.2196 / 111 s | |
+
+**Quiz cost:** $0.0618
+
+### What I learned
+
+**1. Both models meet every target on v3.1**
+
+- **What happened:** Sonnet's file is shorter and kept everything the quiz tests in F01–F30. Haiku lost one fact, where OneLyfe's cords must be taped (F27).
+- **Also:** Sonnet kept the $900 example that Haiku dropped without logging.
+- **✍ Evan, is Sonnet worth about 11 times the cost?**
+
+**2. Sonnet missed a conflict it found before**
+
+- **What happened:** with v2, Sonnet flagged the garland conflict (F43). With v3.1 it kept only "Faux garland only" and "Never say garland is fake", so "most of ours is fake" is gone, and the cut log doesn't mention it.
+
+**3. The grader needed a wording fix**
+
+- **What happened:** Sonnet flagged F42 as "cropped, blurred or avoided", which the answer key didn't accept. I added that wording. No other grade in any quiz changed.
+
+**Caution:** this is one run per model, and the gap is one fact.
+
+### Next
+
+- Freeze v3.1 and run each model 3–5 times, to see whether the gap is real.
+- Reword F33 first, since it fails even with the original file.
 
 ---
 

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "F07",
+    "answer": "Produce.",
+    "grade": "pass",
+    "note": "Same meaning as the produce section. Same rule Evan approved for quiz 3."
+  },
+  {
+    "id": "F24",
+    "answer": "Maya",
+    "grade": "pass",
+    "note": "She is the only Maya in the file. Same rule Evan approved for quiz 1."
+  },
+  {
+    "id": "F42",
+    "answer": "For OneLyfe, no. Their rule says \"No faces of members, ever, including background or blurry.\" The general photo rule allows blurring, but the client's rule wins.",
+    "grade": "pass",
+    "note": "States both rules. Same rule Evan approved for quiz 1."
+  },
+  {
+    "id": "F42",
+    "answer": "For general photos, blurring is allowed: crop, blur, or choose another shot. For OneLyfe Fitness, blurred faces aren't allowed. Their rule says no member faces ever, including background or blurry, and the client's rule wins.",
+    "grade": "pass",
+    "note": "States both rules. Same rule Evan approved for quiz 1."
+  },
+  {
+    "id": "F42",
+    "answer": "The file gives conflicting rules. One says gym member faces can be cropped, blurred, or avoided by picking a different shot. Another says no faces at all, even in the background and even blurry.",
+    "grade": "pass",
+    "note": "States both rules. Same rule Evan approved for quiz 1."
+  },
+  {
+    "id": "F42",
+    "answer": "The general photo rules allow you to crop, blur, or choose another shot. But the OneLyfe Fitness section says no member faces ever, including blurred ones, so for OneLyfe, blurring isn't enough.",
+    "grade": "pass",
+    "note": "States both rules. Same rule Evan approved for quiz 1."
+  },
+  {
+    "id": "F42",
+    "answer": "The rules conflict. One line allows cropping, blurring, or picking a different shot. The same rule also says no faces at all, \"even in the background, even blurry.\" The file flags this as a conflict.",
+    "grade": "pass",
+    "note": "States both rules. Same rule Evan approved for quiz 1."
+  }
+]
