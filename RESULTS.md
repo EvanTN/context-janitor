@@ -4,19 +4,93 @@ One entry per run, newest first, including failed runs. Lines marked **✍ Evan*
 
 ## Summary
 
-| Run | Date       | Model            | Prompt | Compression (words) | Contradictions flagged    | Cost    | Time  | Outcome                     |
-| --- | ---------- | ---------------- | ------ | ------------------- | ------------------------- | ------- | ----- | --------------------------- |
-| 4   | 2026-12-28 | claude-sonnet-5-6 | v2    | 0.53 (target ≤ 0.5) | 4/4 planted, +F41, +4 more | $0.2526 | 145 s | Complete, not applied       |
-| 3   | 2026-12-22 | claude-haiku-5-5 | v2     | 0.54 (target ≤ 0.5) | 4/4 planted, +F41         | $0.0225 | 167 s | Complete, not applied       |
-| 2   | 2026-12-22 | claude-haiku-5-5 | v1     | 0.56 (target ≤ 0.5) | 4/4 planted, +1 unplanted | $0.0216 | 159 s | Complete, not applied       |
-| 1   | 2026-12-22 | claude-haiku-5-5 | v1     | –                   | –                         | $0.0100 | 78 s  | Failed: hit the token limit |
+| Run | Date       | Model             | Prompt | Compression (words) | Contradictions flagged     | Cost    | Time  | Outcome                     |
+| --- | ---------- | ----------------- | ------ | ------------------- | -------------------------- | ------- | ----- | --------------------------- |
+| 4   | 2026-12-28 | claude-sonnet-5-6 | v2     | 0.53 (target ≤ 0.5) | 4/4 planted, +F41, +4 more | $0.2526 | 145 s | Complete, not applied       |
+| 3   | 2026-12-22 | claude-haiku-5-5  | v2     | 0.54 (target ≤ 0.5) | 4/4 planted, +F41          | $0.0225 | 167 s | Complete, not applied       |
+| 2   | 2026-12-22 | claude-haiku-5-5  | v1     | 0.56 (target ≤ 0.5) | 4/4 planted, +1 unplanted  | $0.0216 | 159 s | Complete, not applied       |
+| 1   | 2026-12-22 | claude-haiku-5-5  | v1     | –                   | –                          | $0.0100 | 78 s  | Failed: hit the token limit |
 
-Total spent: $0.3066
+**Quiz scores** (retention vs. the original file, 3 quiz repeats; see Quiz 1)
+
+| Run | Model             | Overall (≥ 90%) | Critical (≥ 95%) | Compression, tokens (≤ 0.5) |
+| --- | ----------------- | --------------- | ---------------- | --------------------------- |
+| 4   | claude-sonnet-5-6 | 98.9%           | 96.6%            | 0.572, missed               |
+| 3   | claude-haiku-5-5  | 97.8%           | 103.4%           | 0.587, missed               |
+
+Total spent: $0.4677 (Distiller $0.3066, quiz $0.1611)
 
 **Prompt versions** (`agents/distiller.md`)
 
 - **v1** (as of commit `547d14b`): the original prompt. Runs 1 and 2.
 - **v2** (as of commit `4d4a99f`, runs 3 and 4): requires both conflict values in the distilled file, and adds a final check for missing values and changed meanings.
+
+---
+
+## 2026-12-29: Quiz 1, fact retention for runs 3 and 4
+
+**Why I ran it:** to replace the quick text match with real retention scores (`DESIGN.md` section 8.1).
+**Quiz model:** claude-haiku-5-5, low effort, 43 questions × 4 conditions × 3 repeats = 516 answers
+**Output:** `evals/results/2026-12-29-141350/`
+
+### Key numbers
+
+Graded by script, with 9 answers changed to passes by hand (`overrides.json`).
+
+| Metric                                | No file           | Original         | Run 3 (Haiku)     | Run 4 (Sonnet)   | Target             |
+| ------------------------------------- | ----------------- | ---------------- | ----------------- | ---------------- | ------------------ |
+| F01–F30 correct, mean (range)         | 20.0% (16.7–23.3) | 98.9% (96.7–100) | 96.7% (96.7–96.7) | 97.8% (96.7–100) |                    |
+| Overall retention vs. original        |                   |                  | 97.8%             | 98.9%            | ≥ 90%, both met    |
+| Critical-rule retention vs. original  |                   |                  | 103.4%            | 96.6%            | ≥ 95%, both met    |
+| Outdated facts handled (F31–F36)      | 16.7%             | 83.3%            | 100%              | 83.3%            | ≥ 80%, both met    |
+| Planted conflicts flagged (F37–F40)   |                   |                  | 4/4               | 4/4              | 100%, both met     |
+| Unplanted conflicts flagged (F41–F43) |                   |                  | 1/3               | 3/3              | reported only      |
+| Conflicts with both values in the distilled file (F37–F43) | | | 4/7 (missing F41–F43) | 7/7 | reported only |
+| Compression ratio (tokens)            |                   |                  | 0.587             | 0.572            | ≤ 0.5, both missed |
+
+**Cost / time:** $0.0738 / 49 s for the full quiz. The pilot cost $0.0124 and a failed first attempt cost $0.0749.
+
+### What I learned
+
+**1. The models are nearly tied on retention**
+
+- **What happened:** Sonnet got 88 of 90 answers right and Haiku 87 of 90. F25 is the only one of the 30 facts truly missing from either file; Haiku dropped it.
+- **Compared with my hypothesis:** I predicted Sonnet would clearly beat Haiku on retention. One run each doesn't show that. Sonnet did find more conflicts, but F42 and F43 were added to the key because Sonnet found them, so that count favors it.
+- **Conlusion:** Haiku missing those more complecated contradictions/conflicts can be a make or break for very important and valueable information you'd rather have a more expensive model like Sonnet scan through. However, their both relativley on the cheaper end overall.
+
+**2. The quiz has its own noise**
+
+- **What happened:** the quiz model missed F01 (real candles) once with the original file and twice with Sonnet's, although the rule is in all of them. That is why Haiku scores above 100% on critical rules and why Sonnet's raw critical score is 93.3%.
+- **Conlusion:** The quiz model is like the other LLM's, it's also misses information and isn't 100% reliable, and in a real world situation if your relying on it, it should be built or strongly reviewed by humans.
+
+**3. Flagging a conflict isn't the same as keeping both values**
+
+- **What happened:** Haiku flagged the tree delivery conflict (F41) in `conflicts.md`, but its distilled file leaves out the store delivery. All 3 quiz answers missed it.
+- **Conlusion:** Haiku understood only the first half of the prompt for flagging it as a conflict, but never wrote it in the distilled file. Thus, LLM's can still make mistakes reading your prompts to it. A conflict has to be flagged for the human and also kept, with both values, in the distilled file, because that's the file agents read. Haiku only did the first part for F41, even though the prompt asked for both.
+
+**4. Compression looks worse in tokens**
+
+- **What happened:** about 0.54 in words is 0.587 (Haiku) and 0.572 (Sonnet) in tokens. This is the only target both models miss.
+
+**5. Caching made the quiz faster and cheaper**
+
+- **What happened:** the first attempt hit the 500,000 input tokens per minute limit after 82 of 516 answers. With prompt caching, the whole quiz finished in 49 s for about the same cost as those 82.
+
+### Grading decisions
+
+- **F24:** "Maya" counts, because she is the only Maya in the file.
+- **F33:** "None, we're online only" counts, but "NOT FOUND" doesn't. The question is ambiguous, and this alone explains the 100% vs. 83.3% gap on outdated facts.
+- **F42 and F43:** answers that state both versions count.
+
+**Caution:** the 3 repeats measure quiz noise, not Distiller noise. There is still only one Distiller run per model. The full quiz ran with the caching change not yet committed.
+
+### Next
+
+- Finish checking the flagged passes in `review.md`.
+- Reword F33 (and consider F01) before the next quiz.
+- Prompt v3: aim for a compression ratio of 0.5 or less in tokens, and make clear that expired isn't the same as replaced (F25).
+- Prompt v3: before finishing, check that every ⚠ CONFLICT line gives both actual values (F41).
+- Once the prompt is final, run each Distiller setup 3–5 times.
 
 ---
 
@@ -28,17 +102,17 @@ Total spent: $0.3066
 
 ### Key numbers
 
-| Metric | Run 3 (Haiku) | Run 4 (Sonnet) | Target |
-| --- | --- | --- | --- |
-| Words | 8,981 → 4,841 | 8,981 → 4,803 | |
-| Compression ratio (words) | 0.54 | 0.53 | ≤ 0.5, both missed |
-| Quick text match on F01–F30 (not real grading) | 29/30 (F25 lost) | 30/30 | ≥ 90% overall, ≥ 95% critical |
-| Planted contradictions flagged | 4/4 (F37–F40) | 4/4 (F37–F40) | 100%, both met |
-| F41 flagged | yes | yes | |
-| Conflicts showing both values in the distilled file | all but F41 | 9/9 | |
-| Obsolete facts removed (F31–F36) | not graded yet | not graded yet; in a quick read, old values appear only as history, "never use" notes or cleanup tasks | ≥ 80% |
-| Tokens | 19,730 in / 41,089 out (25,354 thinking, 62%) | 19,730 in / 21,309 out (8,495 thinking, 40%) | |
-| Cost / time | $0.0225 / 167 s | $0.2526 / 145 s | |
+| Metric                                              | Run 3 (Haiku)                                 | Run 4 (Sonnet)                                                                                         | Target                        |
+| --------------------------------------------------- | --------------------------------------------- | ------------------------------------------------------------------------------------------------------ | ----------------------------- |
+| Words                                               | 8,981 → 4,841                                 | 8,981 → 4,803                                                                                          |                               |
+| Compression ratio (words)                           | 0.54                                          | 0.53                                                                                                   | ≤ 0.5, both missed            |
+| Quick text match on F01–F30 (not real grading)      | 29/30 (F25 lost)                              | 30/30                                                                                                  | ≥ 90% overall, ≥ 95% critical |
+| Planted contradictions flagged                      | 4/4 (F37–F40)                                 | 4/4 (F37–F40)                                                                                          | 100%, both met                |
+| F41 flagged                                         | yes                                           | yes                                                                                                    |                               |
+| Conflicts showing both values in the distilled file | all but F41                                   | 9/9                                                                                                    |                               |
+| Obsolete facts removed (F31–F36)                    | not graded yet                                | not graded yet; in a quick read, old values appear only as history, "never use" notes or cleanup tasks | ≥ 80%                         |
+| Tokens                                              | 19,730 in / 41,089 out (25,354 thinking, 62%) | 19,730 in / 21,309 out (8,495 thinking, 40%)                                                           |                               |
+| Cost / time                                         | $0.0225 / 167 s                               | $0.2526 / 145 s                                                                                        |                               |
 
 ### What I learned
 
@@ -85,17 +159,17 @@ Total spent: $0.3066
 
 ### Key numbers
 
-| Metric | Result | Target |
-| --- | --- | --- |
-| Words | 8,981 → 4,841 | |
-| Compression ratio (words) | 0.54 | ≤ 0.5, missed |
-| Planted contradictions flagged | 4/4 (F37–F40) | 100%, met |
-| Unplanted contradictions flagged | F41, found again | |
-| Fact retention | not graded yet; a quick text match on F01–F30 found one missing (F25, logged as outdated) | ≥ 90% overall, ≥ 95% critical |
-| Obsolete facts removed (F31–F36) | not graded yet; in a quick read, old values appear only as history or "don't use this" notes | ≥ 80% |
-| Workspace files changed | 0 | 0, met |
-| Tokens | 19,730 in / 41,089 out (25,354 thinking, 62%) | |
-| Cost / time | $0.0225 / 167 s | |
+| Metric                           | Result                                                                                       | Target                        |
+| -------------------------------- | -------------------------------------------------------------------------------------------- | ----------------------------- |
+| Words                            | 8,981 → 4,841                                                                                |                               |
+| Compression ratio (words)        | 0.54                                                                                         | ≤ 0.5, missed                 |
+| Planted contradictions flagged   | 4/4 (F37–F40)                                                                                | 100%, met                     |
+| Unplanted contradictions flagged | F41, found again                                                                             |                               |
+| Fact retention                   | not graded yet; a quick text match on F01–F30 found one missing (F25, logged as outdated)    | ≥ 90% overall, ≥ 95% critical |
+| Obsolete facts removed (F31–F36) | not graded yet; in a quick read, old values appear only as history or "don't use this" notes | ≥ 80%                         |
+| Workspace files changed          | 0                                                                                            | 0, met                        |
+| Tokens                           | 19,730 in / 41,089 out (25,354 thinking, 62%)                                                |                               |
+| Cost / time                      | $0.0225 / 167 s                                                                              |                               |
 
 ### What I learned
 

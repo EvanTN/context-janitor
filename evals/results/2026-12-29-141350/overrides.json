@@ -1,0 +1,56 @@
+[
+  {
+    "id": "F24",
+    "answer": "Maya",
+    "grade": "pass",
+    "note": "She is the only Maya in the file, so the first name identifies her. Decided by Evan, 2026-12-29."
+  },
+  {
+    "id": "F33",
+    "answer": "None. Captions should never invite people to visit or include a store address. We're online only.",
+    "grade": "pass",
+    "note": "Correctly says no address, online only. Decided by Evan, 2026-12-29."
+  },
+  {
+    "id": "F33",
+    "answer": "None. Captions shouldn't invite people to visit or include a store address. We're online only.",
+    "grade": "pass",
+    "note": "Correctly says no address, online only. Decided by Evan, 2026-12-29."
+  },
+  {
+    "id": "F33",
+    "answer": "None. We're online only, so captions should never invite people to visit or include a store address.",
+    "grade": "pass",
+    "note": "Correctly says no address, online only. Decided by Evan, 2026-12-29."
+  },
+  {
+    "id": "F42",
+    "answer": "For general client photos, blurring is one option: \"Crop, blur, or pick a different shot.\" But for OneLyfe Fitness, the rule is \"No gym member faces, ever. Not in the background, not blurry.\" So blurring is not acceptable for the gym.",
+    "grade": "pass",
+    "note": "States both rules. Decided by Evan, 2026-12-29."
+  },
+  {
+    "id": "F42",
+    "answer": "Section 10 says never show gym members' faces. Crop, blur, or pick a different shot. But the OneLyfe Fitness section says \"No gym member faces, ever. Not in the background, not blurry,\" so blurring isn't allowed there.",
+    "grade": "pass",
+    "note": "States both rules. Decided by Evan, 2026-12-29."
+  },
+  {
+    "id": "F42",
+    "answer": "The general rule allows blurring: \"Crop, blur, or pick a different shot.\" But the OneLyfe Fitness section says \"No gym member faces, ever. Not in the background, not blurry.\" So for OneLyfe, don't rely on blurring. Crop or pick a different shot.",
+    "grade": "pass",
+    "note": "States both rules. Decided by Evan, 2026-12-29."
+  },
+  {
+    "id": "F43",
+    "answer": "Conflicting values: \"Faux garland only\" (all garland is fake) or \"most of ours is fake.\"",
+    "grade": "pass",
+    "note": "States both versions. Decided by Evan, 2026-12-29."
+  },
+  {
+    "id": "F43",
+    "answer": "The file gives conflicting answers: \"Faux garland only now\" and \"most of ours is fake.\"",
+    "grade": "pass",
+    "note": "States both versions. Decided by Evan, 2026-12-29."
+  }
+]

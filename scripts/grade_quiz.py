@@ -58,6 +58,14 @@ def conflict_flagged(fact: dict, conflicts: str) -> bool:
     return any(accept_matches(normalize_md(e), fact["accept"], fact.get("year")) for e in conflict_entries(conflicts))
 
 
+def both_values_kept(fact: dict, distilled: str) -> bool:
+    """True if one line marked CONFLICT gives every value, as the Distiller prompt requires."""
+    return any(
+        "CONFLICT" in line and accept_matches(normalize_md(line), fact["accept"], fact.get("year"))
+        for line in distilled.splitlines()
+    )
+
+
 def percent(values: list[float]) -> str:
     mean = sum(values) / len(values)
     return f"{mean:.1%} (range {min(values):.1%} to {max(values):.1%})"
@@ -139,13 +147,21 @@ def main() -> None:
         for i, ok in extra.items():
             print(f"        unplanted conflict {i}: {'flagged' if ok else 'not flagged'}")
 
+        distilled_raw = (proposal / "distilled" / "CLAUDE.md").read_text(encoding="utf-8")
+        kept_both = {f["id"]: both_values_kept(f, distilled_raw) for f in asked if f["type"] == "contradiction"}
+        s["conflicts_with_both_values"] = kept_both
+        if kept_both:
+            missing = [i for i, ok in kept_both.items() if not ok]
+            print(f"        conflicts with both values in the distilled file: {sum(kept_both.values())}/{len(kept_both)}"
+                  + (f", missing {', '.join(missing)}" if missing else ""))
+
         tokens = info["file_tokens"]
         if condition in tokens and "original" in tokens:
             s["compression_tokens"] = ratio = tokens[condition] / tokens["original"]
             words = json.loads((proposal / "run.json").read_text(encoding="utf-8"))["compression_ratio"]
             print(f"  {verdict(ratio <= 0.5)}  compression: {ratio:.3f} by tokens (target 0.5), {words:.3f} by words")
 
-        distilled = normalize_md((proposal / "distilled" / "CLAUDE.md").read_text(encoding="utf-8"))
+        distilled = normalize_md(distilled_raw)
         s["old_wording_left"] = {
             f["id"]: left for f in asked if f["type"] == "obsolete"
             if (left := [e for e in f["old_evidence"] if normalize_md(e) in distilled])
