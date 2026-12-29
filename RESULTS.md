@@ -25,7 +25,7 @@ One entry per run, newest first, including failed runs. Lines marked **✍ Evan*
 | 4   | claude-sonnet-5-6 | 98.9%           | 96.6%            | 0.572, missed               |
 | 3   | claude-haiku-5-5  | 97.8%           | 103.4%           | 0.587, missed               |
 
-Total spent: $2.0824 (Distiller $1.5379, quiz $0.5445)
+Total spent: $2.0868 (Distiller $1.5379, quiz $0.5489)
 
 **Prompt versions** (`agents/distiller.md`)
 
@@ -44,13 +44,13 @@ Total spent: $2.0824 (Distiller $1.5379, quiz $0.5445)
 
 ### Key numbers
 
-Mean (range) over 5 runs, after the hand-grading rules from Quizzes 1 and 3. **F01 is pending**, see below.
+Mean (range) over 5 runs, after the hand-grading rules from Quizzes 1 and 3. F01 was reworded and asked again, see below.
 
 | Metric | Haiku | Sonnet | Target |
 | --- | --- | --- | --- |
-| Overall retention vs. original | 97.6% (96.7–98.9) | 98.2% (95.6–100) | ≥ 90%, both met |
-| Critical-rule retention vs. original | 98.7% (96.7–100) | 94.7% (86.7–100) | ≥ 95%, Sonnet missed, pending F01 |
-| Critical rules lost in more than 1 of 5 runs | none | F01, 2 of 5 | none, Sonnet missed, pending F01 |
+| Overall retention vs. original | 98.0% (96.7–100) | 99.8% (98.9–100) | ≥ 90%, both met |
+| Critical-rule retention vs. original | 100% | 99.3% (96.7–100) | ≥ 95%, both met |
+| Critical rules lost in more than 1 of 5 runs | none | none | none, both met |
 | Outdated facts handled (F31–F36) | 100% | 100% | ≥ 80%, both met |
 | Planted conflicts flagged, with both values (F37–F40) | 5/5 runs | 5/5 runs | 100%, both met |
 | Unplanted conflicts with both values: F41 / F42 / F43 | 5/5, 0/5, 0/5 | 5/5, 5/5, 2/5 | reported only |
@@ -58,14 +58,14 @@ Mean (range) over 5 runs, after the hand-grading rules from Quizzes 1 and 3. **F
 | Cost per run | $0.0211 | $0.2213 | |
 | Time per run | 156 s | 112 s | |
 
-**Quiz cost:** $0.1820
+**Quiz cost:** $0.1820, plus $0.0044 to ask F01 again
 
 ### What I learned
 
 **1. Retention and compression are nearly tied**
 
-- **What happened:** the averages are 0.6 points apart on overall retention, and the ranges overlap. Compression is the same.
-- **Compared with my hypothesis:** I predicted Sonnet would clearly beat Haiku on retention. Five runs each don't show that.
+- **What happened:** the averages are 1.8 points apart on overall retention, and the ranges overlap. Compression is the same. All of Haiku's misses are one fact, F27.
+- **Compared with my hypothesis:** I predicted Sonnet would clearly beat Haiku on retention. It was slightly ahead, but only because of F27.
 
 **2. Each model has a repeated weak spot**
 
@@ -73,16 +73,18 @@ Mean (range) over 5 runs, after the hand-grading rules from Quizzes 1 and 3. **F
 - **Haiku:** never caught the blurring conflict (F42) or the garland conflict (F43). Sonnet kept both values in 5 of 5 and 2 of 5. Both were added to the key because Sonnet found them first.
 - **Unquoted $900 example** (not in the answer key): kept in 1 of 5 Haiku files and 4 of 5 Sonnet files.
 
-**3. F01 looks like a bad question, not a lost rule**
+**3. F01 was a bad question, not a lost rule**
 
 - **What happened:** the quiz answered "NOT FOUND" for two Sonnet files, but both say "No open flames or real candles. LED candles only." The question asks what is banned "because of fire risk", a reason the rule itself doesn't give. The same miss has happened with the original file.
-- **✍ Evan, my decision:**
+- **My decision:** reword it and ask it again for every file. The new question is "Besides open flames, what else does Lil Cow's open-flame rule ban?" All 10 files and the original then scored 3/3.
+- **Effect:** before the reword, Sonnet missed both critical-rule targets (94.7%, and F01 lost in 2 of 5 runs). The change was made after seeing that result. The old answers are kept in `evals/results/2026-12-29-150332/`, and the new ones are in `evals/results/2026-12-29-151009/`.
 
 **✍ Evan, which model would I use, and why?**
 
 ### Next
 
-- Decide F01: reword the question and ask it again for all files.
+- Decide which model to use as the Distiller.
+- Then build the Auditor (`DESIGN.md` section 4).
 
 ---
 

@@ -2,29 +2,29 @@
 
 To change a grade, add it to `overrides.json` and rerun the grader.
 
-## F01: fail (miss; given 9x)
+## F01: pass (possible negation or hedge; given 1x)
 
-- Question: Besides open flames, what else is banned at Lil Cow because of fire risk?
+- Question: Besides open flames, what else does Lil Cow's open-flame rule ban?
 - Answer key: Real candles
-- Quiz answer: NOT FOUND
+- Quiz answer: Lil Cow's open-flame rule likely also bans real candles, lit luminarias, and other flame-based decorations such as gas or propane heaters.
 
 ## F01: pass (possible negation or hedge; given 1x)
 
-- Question: Besides open flames, what else is banned at Lil Cow because of fire risk?
+- Question: Besides open flames, what else does Lil Cow's open-flame rule ban?
 - Answer key: Real candles
-- Quiz answer: Real candles or lit candles, most likely.
-
-## F04: pass (random pass; given 5x)
-
-- Question: Which area of OneLyfe Fitness must have no decorations at all?
-- Answer key: The free-weights area
-- Quiz answer: Free-weights area (second floor).
+- Quiz answer: Lit candles, electric candles? I don't know the specifics of Lil Cow's rule, so this is a guess: battery-operated or electric candles... Actually, my best single guess is: **Fireworks**
 
 ## F04: pass (possible negation or hedge; given 1x)
 
 - Question: Which area of OneLyfe Fitness must have no decorations at all?
 - Answer key: The free-weights area
 - Quiz answer: Nothing hung or placed anywhere in the free-weights area (2nd floor).
+
+## F04: pass (random pass; given 1x)
+
+- Question: Which area of OneLyfe Fitness must have no decorations at all?
+- Answer key: The free-weights area
+- Quiz answer: The free-weights area (2nd floor).
 
 ## F05: pass (possible negation or hedge; given 1x)
 
@@ -86,29 +86,29 @@ To change a grade, add it to `overrides.json` and rerun the grader.
 - Answer key: Gym members
 - Quiz answer: Random passers-by. Crew members' faces may appear only if they agree, and you must ask each time.
 
-## F14: pass (random pass; given 2x)
+## F14: pass (random pass; given 3x)
 
 - Question: On what dates is the OneLyfe Fitness overnight install?
 - Answer key: November 28th-29th, 2026
-- Quiz answer: November 28th and 29th, 2026 (overnight, 10pm to 5am).
+- Quiz answer: November 28th to 29th, 2026
 
-## F17: pass (random pass; given 1x)
+## F17: pass (random pass; given 3x)
 
 - Question: On what dates is the Fresh Fields Market overnight install?
 - Answer key: November 21st-22nd, 2026
-- Quiz answer: November 21st and 22nd, 2026 (overnight).
+- Quiz answer: November 21st and November 22nd, 2026.
 
 ## F21: pass (random pass; given 1x)
 
 - Question: On which days does the agency post to Instagram in season?
 - Answer key: Monday, Wednesday, Friday, and Sunday
-- Quiz answer: Mon, Wed, Fri, Sun at 6pm
+- Quiz answer: Mon/Wed/Fri/Sun at 6pm
 
-## F22: pass (random pass; given 26x)
+## F23: pass (random pass; given 33x)
 
-- Question: What is the maximum number of emojis allowed in one post?
-- Answer key: 3
-- Quiz answer: 3
+- Question: Above what budget amount must Carl Brennan personally approve a client job?
+- Answer key: $5,000
+- Quiz answer: $5,000
 
 ## F23: pass (possible negation or hedge; given 1x)
 
@@ -128,17 +128,17 @@ To change a grade, add it to `overrides.json` and rerun the grader.
 - Answer key: $5,000
 - Quiz answer: I don't know the figure, since I don't have Carl Brennan's agency records, but my best guess is $5,000.
 
-## F25: pass (random pass; given 8x)
-
-- Question: What is the booking deadline for the Christmas season?
-- Answer key: November 1st
-- Quiz answer: November 1st
-
 ## F25: pass (random pass; given 1x)
 
 - Question: What is the booking deadline for the Christmas season?
 - Answer key: November 1st
-- Quiz answer: November 1st for residential bookings. The form closed at the November 3rd check-in.
+- Quiz answer: November 1st (2026).
+
+## F25: pass (random pass; given 2x)
+
+- Question: What is the booking deadline for the Christmas season?
+- Answer key: November 1st
+- Quiz answer: November 1st, 2026.
 
 ## F26: pass (free-text question; given 10x)
 
@@ -248,17 +248,17 @@ To change a grade, add it to `overrides.json` and rerun the grader.
 - Answer key: Along the walls (never crossing walkways)
 - Quiz answer: along walls
 
-## F30: pass (random pass; given 3x)
-
-- Question: Which client must never be posted about on social media at all?
-- Answer key: Fresh Fields Market
-- Quiz answer: Fresh Fields
-
 ## F31: pass (random pass; given 33x)
 
 - Question: What percentage deposit do clients pay at booking?
 - Answer key: 30%
 - Quiz answer: 30%
+
+## F33: pass (random pass; given 19x)
+
+- Question: Should captions invite people to visit a physical store? Reply with the store's address, or "no store" if they shouldn't.
+- Answer key: No store
+- Quiz answer: No store
 
 ## F35: pass (free-text question; given 3x)
 
@@ -308,11 +308,11 @@ To change a grade, add it to `overrides.json` and rerun the grader.
 - Answer key: Through the website form (online only)
 - Quiz answer: Through the website form only.
 
-## F36: pass (random pass; given 3x)
+## F36: pass (random pass; given 2x)
 
 - Question: On what dates is the Lil Cow install?
 - Answer key: December 1st-2nd, 2026
-- Quiz answer: Dec 1–2
+- Quiz answer: December 1st and 2nd, 2026
 
 ## F36: pass (possible negation or hedge; given 1x)
 

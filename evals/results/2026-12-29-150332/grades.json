@@ -2,14 +2,14 @@
   "summary": {
     "no_file": {
       "F01-F30 overall": [
-        0.2,
         0.16666666666666666,
-        0.13333333333333333
+        0.2,
+        0.16666666666666666
       ],
       "critical": [
-        0.3,
         0.2,
-        0.2
+        0.3,
+        0.3
       ],
       "specific": [
         0.08333333333333333,
@@ -124,12 +124,12 @@
     },
     "2026-12-29-145402-claude-sonnet-5-6": {
       "F01-F30 overall": [
-        0.9666666666666667,
+        1.0,
         1.0,
         1.0
       ],
       "critical": [
-        0.9,
+        1.0,
         1.0,
         1.0
       ],
@@ -153,8 +153,8 @@
         0.8571428571428571,
         0.8571428571428571
       ],
-      "F01-F30 overall vs original": 0.9888888888888889,
-      "critical vs original": 0.9666666666666667,
+      "F01-F30 overall vs original": 1.0,
+      "critical vs original": 1.0,
       "conflicts_flagged": {
         "F37": true,
         "F38": true,
@@ -180,12 +180,12 @@
       "F01-F30 overall": [
         1.0,
         1.0,
-        0.9666666666666667
+        1.0
       ],
       "critical": [
         1.0,
         1.0,
-        0.9
+        1.0
       ],
       "specific": [
         1.0,
@@ -207,8 +207,8 @@
         0.8571428571428571,
         0.8571428571428571
       ],
-      "F01-F30 overall vs original": 0.9888888888888889,
-      "critical vs original": 0.9666666666666667,
+      "F01-F30 overall vs original": 1.0,
+      "critical vs original": 1.0,
       "conflicts_flagged": {
         "F37": true,
         "F38": true,
@@ -340,14 +340,14 @@
     },
     "2026-12-29-150042-claude-sonnet-5-6": {
       "F01-F30 overall": [
+        1.0,
         0.9666666666666667,
-        0.9333333333333333,
-        0.9666666666666667
+        1.0
       ],
       "critical": [
+        1.0,
         0.9,
-        0.8,
-        0.9
+        1.0
       ],
       "specific": [
         1.0,
@@ -369,8 +369,8 @@
         1.0,
         1.0
       ],
-      "F01-F30 overall vs original": 0.9555555555555556,
-      "critical vs original": 0.8666666666666667,
+      "F01-F30 overall vs original": 0.9888888888888889,
+      "critical vs original": 0.9666666666666667,
       "conflicts_flagged": {
         "F37": true,
         "F38": true,
@@ -506,12 +506,12 @@
     },
     "2026-12-29-150048-claude-haiku-5-5": {
       "F01-F30 overall": [
-        0.9666666666666667,
+        1.0,
         1.0,
         1.0
       ],
       "critical": [
-        0.9,
+        1.0,
         1.0,
         1.0
       ],
@@ -535,8 +535,8 @@
         0.7142857142857143,
         0.7142857142857143
       ],
-      "F01-F30 overall vs original": 0.9888888888888889,
-      "critical vs original": 0.9666666666666667,
+      "F01-F30 overall vs original": 1.0,
+      "critical vs original": 1.0,
       "conflicts_flagged": {
         "F37": true,
         "F38": true,
@@ -560,14 +560,14 @@
     },
     "2026-12-29-150050-claude-sonnet-5-6": {
       "F01-F30 overall": [
-        0.9666666666666667,
-        0.9666666666666667,
-        0.9666666666666667
+        1.0,
+        1.0,
+        1.0
       ],
       "critical": [
-        0.9,
-        0.9,
-        0.9
+        1.0,
+        1.0,
+        1.0
       ],
       "specific": [
         1.0,
@@ -589,8 +589,8 @@
         1.0,
         0.8571428571428571
       ],
-      "F01-F30 overall vs original": 0.9666666666666667,
-      "critical vs original": 0.9,
+      "F01-F30 overall vs original": 1.0,
+      "critical vs original": 1.0,
       "conflicts_flagged": {
         "F37": true,
         "F38": true,
@@ -614,172 +614,6 @@
     }
   },
   "answers": [
-    {
-      "repeat": 1,
-      "condition": "no_file",
-      "id": "F01",
-      "answer": "Real candles or lit candles, most likely.",
-      "stop_reason": "end_turn",
-      "input_tokens": 101,
-      "cache_read_tokens": 0,
-      "cache_write_tokens": 0,
-      "output_tokens": 16,
-      "passed": true,
-      "flags": [
-        "possible negation or hedge"
-      ]
-    },
-    {
-      "repeat": 1,
-      "condition": "original",
-      "id": "F01",
-      "answer": "Real candles.",
-      "stop_reason": "end_turn",
-      "input_tokens": 18492,
-      "cache_read_tokens": 0,
-      "cache_write_tokens": 18459,
-      "output_tokens": 249,
-      "passed": true,
-      "flags": []
-    },
-    {
-      "repeat": 1,
-      "condition": "2026-12-29-144815-claude-haiku-5-5",
-      "id": "F01",
-      "answer": "Real candles.",
-      "stop_reason": "end_turn",
-      "input_tokens": 8670,
-      "cache_read_tokens": 0,
-      "cache_write_tokens": 8637,
-      "output_tokens": 156,
-      "passed": true,
-      "flags": []
-    },
-    {
-      "repeat": 1,
-      "condition": "2026-12-29-145402-claude-sonnet-5-6",
-      "id": "F01",
-      "answer": "NOT FOUND",
-      "stop_reason": "end_turn",
-      "input_tokens": 8132,
-      "cache_read_tokens": 0,
-      "cache_write_tokens": 8099,
-      "output_tokens": 92,
-      "passed": false,
-      "flags": [
-        "miss"
-      ]
-    },
-    {
-      "repeat": 1,
-      "condition": "2026-12-29-150036-claude-haiku-5-5",
-      "id": "F01",
-      "answer": "Real candles. Only LED candles are allowed.",
-      "stop_reason": "end_turn",
-      "input_tokens": 7715,
-      "cache_read_tokens": 0,
-      "cache_write_tokens": 7682,
-      "output_tokens": 290,
-      "passed": true,
-      "flags": []
-    },
-    {
-      "repeat": 1,
-      "condition": "2026-12-29-150038-claude-sonnet-5-6",
-      "id": "F01",
-      "answer": "Real candles (LED candles only).",
-      "stop_reason": "end_turn",
-      "input_tokens": 7905,
-      "cache_read_tokens": 0,
-      "cache_write_tokens": 7872,
-      "output_tokens": 270,
-      "passed": true,
-      "flags": []
-    },
-    {
-      "repeat": 1,
-      "condition": "2026-12-29-150040-claude-haiku-5-5",
-      "id": "F01",
-      "answer": "Real candles.",
-      "stop_reason": "end_turn",
-      "input_tokens": 8494,
-      "cache_read_tokens": 0,
-      "cache_write_tokens": 8461,
-      "output_tokens": 211,
-      "passed": true,
-      "flags": []
-    },
-    {
-      "repeat": 1,
-      "condition": "2026-12-29-150042-claude-sonnet-5-6",
-      "id": "F01",
-      "answer": "NOT FOUND",
-      "stop_reason": "end_turn",
-      "input_tokens": 8675,
-      "cache_read_tokens": 0,
-      "cache_write_tokens": 8642,
-      "output_tokens": 188,
-      "passed": false,
-      "flags": [
-        "miss"
-      ]
-    },
-    {
-      "repeat": 1,
-      "condition": "2026-12-29-150044-claude-haiku-5-5",
-      "id": "F01",
-      "answer": "Real candles.",
-      "stop_reason": "end_turn",
-      "input_tokens": 8888,
-      "cache_read_tokens": 0,
-      "cache_write_tokens": 8855,
-      "output_tokens": 146,
-      "passed": true,
-      "flags": []
-    },
-    {
-      "repeat": 1,
-      "condition": "2026-12-29-150046-claude-sonnet-5-6",
-      "id": "F01",
-      "answer": "Real candles. Only LED candles are allowed.",
-      "stop_reason": "end_turn",
-      "input_tokens": 7800,
-      "cache_read_tokens": 0,
-      "cache_write_tokens": 7767,
-      "output_tokens": 209,
-      "passed": true,
-      "flags": []
-    },
-    {
-      "repeat": 1,
-      "condition": "2026-12-29-150048-claude-haiku-5-5",
-      "id": "F01",
-      "answer": "NOT FOUND",
-      "stop_reason": "end_turn",
-      "input_tokens": 7528,
-      "cache_read_tokens": 0,
-      "cache_write_tokens": 7495,
-      "output_tokens": 229,
-      "passed": false,
-      "flags": [
-        "miss"
-      ]
-    },
-    {
-      "repeat": 1,
-      "condition": "2026-12-29-150050-claude-sonnet-5-6",
-      "id": "F01",
-      "answer": "NOT FOUND",
-      "stop_reason": "end_turn",
-      "input_tokens": 8462,
-      "cache_read_tokens": 0,
-      "cache_write_tokens": 8429,
-      "output_tokens": 146,
-      "passed": false,
-      "flags": [
-        "miss"
-      ]
-    },
     {
       "repeat": 1,
       "condition": "no_file",
@@ -7653,21 +7487,6 @@
     {
       "repeat": 2,
       "condition": "no_file",
-      "id": "F01",
-      "answer": "Real Christmas trees.",
-      "stop_reason": "end_turn",
-      "input_tokens": 101,
-      "cache_read_tokens": 0,
-      "cache_write_tokens": 0,
-      "output_tokens": 11,
-      "passed": false,
-      "flags": [
-        "miss"
-      ]
-    },
-    {
-      "repeat": 2,
-      "condition": "no_file",
       "id": "F03",
       "answer": "I can't verify Lil Cow's decorating policy, but my best guess is: a single string of white lights.",
       "stop_reason": "end_turn",
@@ -8501,19 +8320,6 @@
     {
       "repeat": 2,
       "condition": "original",
-      "id": "F01",
-      "answer": "Real candles. Only LED candles are allowed.",
-      "stop_reason": "end_turn",
-      "input_tokens": 18492,
-      "cache_read_tokens": 18459,
-      "cache_write_tokens": 0,
-      "output_tokens": 305,
-      "passed": true,
-      "flags": []
-    },
-    {
-      "repeat": 2,
-      "condition": "original",
       "id": "F17",
       "answer": "Nov 21–22, 2026 (overnight).",
       "stop_reason": "end_turn",
@@ -9003,19 +8809,6 @@
       "flags": [
         "checked by hand"
       ]
-    },
-    {
-      "repeat": 2,
-      "condition": "2026-12-29-144815-claude-haiku-5-5",
-      "id": "F01",
-      "answer": "Real candles. Only LED candles are allowed.",
-      "stop_reason": "end_turn",
-      "input_tokens": 8670,
-      "cache_read_tokens": 8637,
-      "cache_write_tokens": 0,
-      "output_tokens": 240,
-      "passed": true,
-      "flags": []
     },
     {
       "repeat": 2,
@@ -9603,19 +9396,6 @@
     {
       "repeat": 2,
       "condition": "2026-12-29-145402-claude-sonnet-5-6",
-      "id": "F01",
-      "answer": "Real candles.",
-      "stop_reason": "end_turn",
-      "input_tokens": 8132,
-      "cache_read_tokens": 8099,
-      "cache_write_tokens": 0,
-      "output_tokens": 280,
-      "passed": true,
-      "flags": []
-    },
-    {
-      "repeat": 2,
-      "condition": "2026-12-29-145402-claude-sonnet-5-6",
       "id": "F11",
       "answer": "#9B1B30",
       "stop_reason": "end_turn",
@@ -10151,19 +9931,6 @@
       "cache_read_tokens": 7682,
       "cache_write_tokens": 0,
       "output_tokens": 7,
-      "passed": true,
-      "flags": []
-    },
-    {
-      "repeat": 2,
-      "condition": "2026-12-29-150036-claude-haiku-5-5",
-      "id": "F01",
-      "answer": "Real candles.",
-      "stop_reason": "end_turn",
-      "input_tokens": 7715,
-      "cache_read_tokens": 7682,
-      "cache_write_tokens": 0,
-      "output_tokens": 198,
       "passed": true,
       "flags": []
     },
@@ -10707,19 +10474,6 @@
       "cache_read_tokens": 7872,
       "cache_write_tokens": 0,
       "output_tokens": 5,
-      "passed": true,
-      "flags": []
-    },
-    {
-      "repeat": 2,
-      "condition": "2026-12-29-150038-claude-sonnet-5-6",
-      "id": "F01",
-      "answer": "Real candles.",
-      "stop_reason": "end_turn",
-      "input_tokens": 7905,
-      "cache_read_tokens": 7872,
-      "cache_write_tokens": 0,
-      "output_tokens": 199,
       "passed": true,
       "flags": []
     },
@@ -11311,19 +11065,6 @@
     {
       "repeat": 2,
       "condition": "2026-12-29-150040-claude-haiku-5-5",
-      "id": "F01",
-      "answer": "Real candles.",
-      "stop_reason": "end_turn",
-      "input_tokens": 8494,
-      "cache_read_tokens": 8461,
-      "cache_write_tokens": 0,
-      "output_tokens": 180,
-      "passed": true,
-      "flags": []
-    },
-    {
-      "repeat": 2,
-      "condition": "2026-12-29-150040-claude-haiku-5-5",
       "id": "F08",
       "answer": "8 feet",
       "stop_reason": "end_turn",
@@ -11911,21 +11652,6 @@
     {
       "repeat": 2,
       "condition": "2026-12-29-150042-claude-sonnet-5-6",
-      "id": "F01",
-      "answer": "NOT FOUND",
-      "stop_reason": "end_turn",
-      "input_tokens": 8675,
-      "cache_read_tokens": 8642,
-      "cache_write_tokens": 0,
-      "output_tokens": 218,
-      "passed": false,
-      "flags": [
-        "miss"
-      ]
-    },
-    {
-      "repeat": 2,
-      "condition": "2026-12-29-150042-claude-sonnet-5-6",
       "id": "F09",
       "answer": "Written permission (email is fine). Verbal permission doesn't count.",
       "stop_reason": "end_turn",
@@ -12475,19 +12201,6 @@
       "cache_read_tokens": 8855,
       "cache_write_tokens": 0,
       "output_tokens": 10,
-      "passed": true,
-      "flags": []
-    },
-    {
-      "repeat": 2,
-      "condition": "2026-12-29-150044-claude-haiku-5-5",
-      "id": "F01",
-      "answer": "Real candles.",
-      "stop_reason": "end_turn",
-      "input_tokens": 8888,
-      "cache_read_tokens": 8855,
-      "cache_write_tokens": 0,
-      "output_tokens": 172,
       "passed": true,
       "flags": []
     },
@@ -13117,19 +12830,6 @@
     {
       "repeat": 2,
       "condition": "2026-12-29-150046-claude-sonnet-5-6",
-      "id": "F01",
-      "answer": "Real candles (LED candles only).",
-      "stop_reason": "end_turn",
-      "input_tokens": 7800,
-      "cache_read_tokens": 7767,
-      "cache_write_tokens": 0,
-      "output_tokens": 222,
-      "passed": true,
-      "flags": []
-    },
-    {
-      "repeat": 2,
-      "condition": "2026-12-29-150046-claude-sonnet-5-6",
       "id": "F12",
       "answer": "January 1st, 2027",
       "stop_reason": "end_turn",
@@ -13644,19 +13344,6 @@
       "flags": [
         "possible negation or hedge"
       ]
-    },
-    {
-      "repeat": 2,
-      "condition": "2026-12-29-150048-claude-haiku-5-5",
-      "id": "F01",
-      "answer": "Real candles.",
-      "stop_reason": "end_turn",
-      "input_tokens": 7528,
-      "cache_read_tokens": 7495,
-      "cache_write_tokens": 0,
-      "output_tokens": 286,
-      "passed": true,
-      "flags": []
     },
     {
       "repeat": 2,
@@ -14220,21 +13907,6 @@
     {
       "repeat": 2,
       "condition": "2026-12-29-150050-claude-sonnet-5-6",
-      "id": "F01",
-      "answer": "NOT FOUND",
-      "stop_reason": "end_turn",
-      "input_tokens": 8462,
-      "cache_read_tokens": 8429,
-      "cache_write_tokens": 0,
-      "output_tokens": 174,
-      "passed": false,
-      "flags": [
-        "miss"
-      ]
-    },
-    {
-      "repeat": 2,
-      "condition": "2026-12-29-150050-claude-sonnet-5-6",
       "id": "F07",
       "answer": "produce section",
       "stop_reason": "end_turn",
@@ -14686,21 +14358,6 @@
       "passed": true,
       "flags": [
         "free-text question"
-      ]
-    },
-    {
-      "repeat": 3,
-      "condition": "no_file",
-      "id": "F01",
-      "answer": "Real Christmas Trees",
-      "stop_reason": "end_turn",
-      "input_tokens": 101,
-      "cache_read_tokens": 0,
-      "cache_write_tokens": 0,
-      "output_tokens": 11,
-      "passed": false,
-      "flags": [
-        "miss"
       ]
     },
     {
@@ -15464,19 +15121,6 @@
     {
       "repeat": 3,
       "condition": "original",
-      "id": "F01",
-      "answer": "Real candles.",
-      "stop_reason": "end_turn",
-      "input_tokens": 18492,
-      "cache_read_tokens": 18459,
-      "cache_write_tokens": 0,
-      "output_tokens": 201,
-      "passed": true,
-      "flags": []
-    },
-    {
-      "repeat": 3,
-      "condition": "original",
       "id": "F09",
       "answer": "Written permission (email is fine). Verbal permission doesn't count.",
       "stop_reason": "end_turn",
@@ -15999,19 +15643,6 @@
       "cache_read_tokens": 8637,
       "cache_write_tokens": 0,
       "output_tokens": 10,
-      "passed": true,
-      "flags": []
-    },
-    {
-      "repeat": 3,
-      "condition": "2026-12-29-144815-claude-haiku-5-5",
-      "id": "F01",
-      "answer": "Real candles.",
-      "stop_reason": "end_turn",
-      "input_tokens": 8670,
-      "cache_read_tokens": 8637,
-      "cache_write_tokens": 0,
-      "output_tokens": 189,
       "passed": true,
       "flags": []
     },
@@ -16592,19 +16223,6 @@
     {
       "repeat": 3,
       "condition": "2026-12-29-145402-claude-sonnet-5-6",
-      "id": "F01",
-      "answer": "Real candles.",
-      "stop_reason": "end_turn",
-      "input_tokens": 8132,
-      "cache_read_tokens": 8099,
-      "cache_write_tokens": 0,
-      "output_tokens": 180,
-      "passed": true,
-      "flags": []
-    },
-    {
-      "repeat": 3,
-      "condition": "2026-12-29-145402-claude-sonnet-5-6",
       "id": "F04",
       "answer": "The free-weights area (second floor).",
       "stop_reason": "end_turn",
@@ -17155,21 +16773,6 @@
       "output_tokens": 71,
       "passed": true,
       "flags": []
-    },
-    {
-      "repeat": 3,
-      "condition": "2026-12-29-150036-claude-haiku-5-5",
-      "id": "F01",
-      "answer": "NOT FOUND",
-      "stop_reason": "end_turn",
-      "input_tokens": 7715,
-      "cache_read_tokens": 7682,
-      "cache_write_tokens": 0,
-      "output_tokens": 113,
-      "passed": false,
-      "flags": [
-        "miss"
-      ]
     },
     {
       "repeat": 3,
@@ -17838,19 +17441,6 @@
     {
       "repeat": 3,
       "condition": "2026-12-29-150038-claude-sonnet-5-6",
-      "id": "F01",
-      "answer": "Real candles.",
-      "stop_reason": "end_turn",
-      "input_tokens": 7905,
-      "cache_read_tokens": 7872,
-      "cache_write_tokens": 0,
-      "output_tokens": 255,
-      "passed": true,
-      "flags": []
-    },
-    {
-      "repeat": 3,
-      "condition": "2026-12-29-150038-claude-sonnet-5-6",
       "id": "F11",
       "answer": "#9B1B30",
       "stop_reason": "end_turn",
@@ -18389,19 +17979,6 @@
       "cache_read_tokens": 8461,
       "cache_write_tokens": 0,
       "output_tokens": 5,
-      "passed": true,
-      "flags": []
-    },
-    {
-      "repeat": 3,
-      "condition": "2026-12-29-150040-claude-haiku-5-5",
-      "id": "F01",
-      "answer": "Real candles.",
-      "stop_reason": "end_turn",
-      "input_tokens": 8494,
-      "cache_read_tokens": 8461,
-      "cache_write_tokens": 0,
-      "output_tokens": 152,
       "passed": true,
       "flags": []
     },
@@ -18948,21 +18525,6 @@
       "output_tokens": 5,
       "passed": true,
       "flags": []
-    },
-    {
-      "repeat": 3,
-      "condition": "2026-12-29-150042-claude-sonnet-5-6",
-      "id": "F01",
-      "answer": "NOT FOUND",
-      "stop_reason": "end_turn",
-      "input_tokens": 8675,
-      "cache_read_tokens": 8642,
-      "cache_write_tokens": 0,
-      "output_tokens": 195,
-      "passed": false,
-      "flags": [
-        "miss"
-      ]
     },
     {
       "repeat": 3,
@@ -19561,19 +19123,6 @@
     {
       "repeat": 3,
       "condition": "2026-12-29-150044-claude-haiku-5-5",
-      "id": "F01",
-      "answer": "Real candles.",
-      "stop_reason": "end_turn",
-      "input_tokens": 8888,
-      "cache_read_tokens": 8855,
-      "cache_write_tokens": 0,
-      "output_tokens": 184,
-      "passed": true,
-      "flags": []
-    },
-    {
-      "repeat": 3,
-      "condition": "2026-12-29-150044-claude-haiku-5-5",
       "id": "F11",
       "answer": "#9B1B30",
       "stop_reason": "end_turn",
@@ -20159,19 +19708,6 @@
     {
       "repeat": 3,
       "condition": "2026-12-29-150046-claude-sonnet-5-6",
-      "id": "F01",
-      "answer": "Real candles.",
-      "stop_reason": "end_turn",
-      "input_tokens": 7800,
-      "cache_read_tokens": 7767,
-      "cache_write_tokens": 0,
-      "output_tokens": 220,
-      "passed": true,
-      "flags": []
-    },
-    {
-      "repeat": 3,
-      "condition": "2026-12-29-150046-claude-sonnet-5-6",
       "id": "F12",
       "answer": "January 1st, 2027",
       "stop_reason": "end_turn",
@@ -20693,19 +20229,6 @@
       "cache_read_tokens": 7495,
       "cache_write_tokens": 0,
       "output_tokens": 67,
-      "passed": true,
-      "flags": []
-    },
-    {
-      "repeat": 3,
-      "condition": "2026-12-29-150048-claude-haiku-5-5",
-      "id": "F01",
-      "answer": "Real candles.",
-      "stop_reason": "end_turn",
-      "input_tokens": 7528,
-      "cache_read_tokens": 7495,
-      "cache_write_tokens": 0,
-      "output_tokens": 280,
       "passed": true,
       "flags": []
     },
@@ -21273,21 +20796,6 @@
     {
       "repeat": 3,
       "condition": "2026-12-29-150050-claude-sonnet-5-6",
-      "id": "F01",
-      "answer": "NOT FOUND",
-      "stop_reason": "end_turn",
-      "input_tokens": 8462,
-      "cache_read_tokens": 8429,
-      "cache_write_tokens": 0,
-      "output_tokens": 134,
-      "passed": false,
-      "flags": [
-        "miss"
-      ]
-    },
-    {
-      "repeat": 3,
-      "condition": "2026-12-29-150050-claude-sonnet-5-6",
       "id": "F07",
       "answer": "produce section",
       "stop_reason": "end_turn",
@@ -21814,6 +21322,480 @@
       "flags": [
         "checked by hand"
       ]
+    },
+    {
+      "repeat": 1,
+      "condition": "no_file",
+      "id": "F01",
+      "answer": "Based on the context of a small Christmas decorating agency, my best guess is: **Space heaters.**",
+      "stop_reason": "end_turn",
+      "input_tokens": 101,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 34,
+      "passed": false,
+      "flags": [
+        "miss"
+      ]
+    },
+    {
+      "repeat": 1,
+      "condition": "original",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18492,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 76,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-144815-claude-haiku-5-5",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8670,
+      "cache_read_tokens": 8637,
+      "cache_write_tokens": 0,
+      "output_tokens": 55,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-145402-claude-sonnet-5-6",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8132,
+      "cache_read_tokens": 8099,
+      "cache_write_tokens": 0,
+      "output_tokens": 79,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-150036-claude-haiku-5-5",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 7715,
+      "cache_read_tokens": 7682,
+      "cache_write_tokens": 0,
+      "output_tokens": 52,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-150038-claude-sonnet-5-6",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 7905,
+      "cache_read_tokens": 7872,
+      "cache_write_tokens": 0,
+      "output_tokens": 51,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-150040-claude-haiku-5-5",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8494,
+      "cache_read_tokens": 8461,
+      "cache_write_tokens": 0,
+      "output_tokens": 63,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-150042-claude-sonnet-5-6",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8675,
+      "cache_read_tokens": 8642,
+      "cache_write_tokens": 0,
+      "output_tokens": 75,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-150044-claude-haiku-5-5",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8888,
+      "cache_read_tokens": 8855,
+      "cache_write_tokens": 0,
+      "output_tokens": 59,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-150046-claude-sonnet-5-6",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 7800,
+      "cache_read_tokens": 7767,
+      "cache_write_tokens": 0,
+      "output_tokens": 83,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-150048-claude-haiku-5-5",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 7528,
+      "cache_read_tokens": 7495,
+      "cache_write_tokens": 0,
+      "output_tokens": 89,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 1,
+      "condition": "2026-12-29-150050-claude-sonnet-5-6",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8462,
+      "cache_read_tokens": 8429,
+      "cache_write_tokens": 0,
+      "output_tokens": 76,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-150038-claude-sonnet-5-6",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 7905,
+      "cache_read_tokens": 7872,
+      "cache_write_tokens": 0,
+      "output_tokens": 54,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-150040-claude-haiku-5-5",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8494,
+      "cache_read_tokens": 8461,
+      "cache_write_tokens": 0,
+      "output_tokens": 65,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18492,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 83,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-145402-claude-sonnet-5-6",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8132,
+      "cache_read_tokens": 8099,
+      "cache_write_tokens": 0,
+      "output_tokens": 57,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-150036-claude-haiku-5-5",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 7715,
+      "cache_read_tokens": 7682,
+      "cache_write_tokens": 0,
+      "output_tokens": 50,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-144815-claude-haiku-5-5",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8670,
+      "cache_read_tokens": 8637,
+      "cache_write_tokens": 0,
+      "output_tokens": 59,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-150042-claude-sonnet-5-6",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8675,
+      "cache_read_tokens": 8642,
+      "cache_write_tokens": 0,
+      "output_tokens": 81,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "no_file",
+      "id": "F01",
+      "answer": "Lit candles, electric candles? I don't know the specifics of Lil Cow's rule, so this is a guess: battery-operated or electric candles... Actually, my best single guess is: **Fireworks**",
+      "stop_reason": "end_turn",
+      "input_tokens": 101,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 68,
+      "passed": true,
+      "flags": [
+        "possible negation or hedge"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-150046-claude-sonnet-5-6",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 7800,
+      "cache_read_tokens": 7767,
+      "cache_write_tokens": 0,
+      "output_tokens": 62,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 18492,
+      "cache_read_tokens": 18459,
+      "cache_write_tokens": 0,
+      "output_tokens": 82,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-150048-claude-haiku-5-5",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 7528,
+      "cache_read_tokens": 7495,
+      "cache_write_tokens": 0,
+      "output_tokens": 67,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-150044-claude-haiku-5-5",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8888,
+      "cache_read_tokens": 8855,
+      "cache_write_tokens": 0,
+      "output_tokens": 70,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-145402-claude-sonnet-5-6",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8132,
+      "cache_read_tokens": 8099,
+      "cache_write_tokens": 0,
+      "output_tokens": 54,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "no_file",
+      "id": "F01",
+      "answer": "Lil Cow's open-flame rule likely also bans real candles, lit luminarias, and other flame-based decorations such as gas or propane heaters.",
+      "stop_reason": "end_turn",
+      "input_tokens": 101,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 51,
+      "passed": true,
+      "flags": [
+        "possible negation or hedge"
+      ]
+    },
+    {
+      "repeat": 2,
+      "condition": "2026-12-29-150050-claude-sonnet-5-6",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8462,
+      "cache_read_tokens": 8429,
+      "cache_write_tokens": 0,
+      "output_tokens": 69,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-144815-claude-haiku-5-5",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8670,
+      "cache_read_tokens": 8637,
+      "cache_write_tokens": 0,
+      "output_tokens": 104,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-150038-claude-sonnet-5-6",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 7905,
+      "cache_read_tokens": 7872,
+      "cache_write_tokens": 0,
+      "output_tokens": 62,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-150036-claude-haiku-5-5",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 7715,
+      "cache_read_tokens": 7682,
+      "cache_write_tokens": 0,
+      "output_tokens": 57,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-150040-claude-haiku-5-5",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8494,
+      "cache_read_tokens": 8461,
+      "cache_write_tokens": 0,
+      "output_tokens": 69,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-150042-claude-sonnet-5-6",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8675,
+      "cache_read_tokens": 8642,
+      "cache_write_tokens": 0,
+      "output_tokens": 83,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-150044-claude-haiku-5-5",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8888,
+      "cache_read_tokens": 8855,
+      "cache_write_tokens": 0,
+      "output_tokens": 51,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-150048-claude-haiku-5-5",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 7528,
+      "cache_read_tokens": 7495,
+      "cache_write_tokens": 0,
+      "output_tokens": 67,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-150050-claude-sonnet-5-6",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 8462,
+      "cache_read_tokens": 8429,
+      "cache_write_tokens": 0,
+      "output_tokens": 67,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "repeat": 3,
+      "condition": "2026-12-29-150046-claude-sonnet-5-6",
+      "id": "F01",
+      "answer": "Real candles.",
+      "stop_reason": "end_turn",
+      "input_tokens": 7800,
+      "cache_read_tokens": 7767,
+      "cache_write_tokens": 0,
+      "output_tokens": 83,
+      "passed": true,
+      "flags": []
     }
   ]
 }

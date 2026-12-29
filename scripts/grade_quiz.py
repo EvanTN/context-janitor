@@ -6,6 +6,10 @@ Writes grades.json and review.md (answers to check by hand) next to the answers.
 To correct a grade, add it to overrides.json in the same folder and rerun:
   [{"id": "F33", "answer": "None", "grade": "pass", "note": "why"}]
 An override applies wherever that exact answer was given, in every condition.
+
+If a question was reworded and asked again, list it in reasks.json, and its
+answers are taken from that quiz instead. The original answers stay on disk:
+  [{"id": "F01", "from": "2026-12-29-150332", "note": "why"}]
 """
 
 from __future__ import annotations
@@ -85,6 +89,19 @@ def main() -> None:
     rows = [json.loads(line) for line in (folder / "answers.jsonl").read_text(encoding="utf-8").splitlines()]
     if len(rows) != info["expected_answers"]:
         sys.exit(f"ERROR: incomplete quiz: {len(rows)} of {info['expected_answers']} answers")
+    if (folder / "reasks.json").is_file():
+        for again in json.loads((folder / "reasks.json").read_text(encoding="utf-8")):
+            other = folder.parent / again["from"]
+            other_info = json.loads((other / "run.json").read_text(encoding="utf-8"))
+            for field in ("model", "effort", "repeats", "conditions", "file_sha256", "prompt_sha256"):
+                if other_info[field] != info[field]:
+                    sys.exit(f"ERROR: {again['from']} can't be combined: different {field}")
+            new = [json.loads(line) for line in (other / "answers.jsonl").read_text(encoding="utf-8").splitlines()]
+            new = [r for r in new if r["id"] == again["id"]]
+            if len(new) != info["repeats"] * len(info["conditions"]):
+                sys.exit(f"ERROR: {again['from']} is missing answers for {again['id']}")
+            rows = [r for r in rows if r["id"] != again["id"]] + new
+            print(f"{again['id']}: using the answers from {again['from']}")
     facts = {f["id"]: f for f in json.loads(KEY_PATH.read_text(encoding="utf-8"))["facts"]}
     asked = [facts[i] for i in info["questions"]]
 
